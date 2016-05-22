@@ -1,5 +1,5 @@
 The diagram below is a high level representation of how the application works.  
-![](https://drive.google.com/file/d/0B5h15x3FVg7rZGp2dGd5UE03dGc/view?usp=sharing)
+https://drive.google.com/file/d/0B5h15x3FVg7rZGp2dGd5UE03dGc/view?usp=sharing
 
 
 # Components
@@ -8,7 +8,7 @@ The application has 5 main components:
 2. MySQL server to store scores.   
 3. Web Server which acts as UI and controls submission requests alongside lab management.  
 4. Execution nodes to evaluate the submission and return the score.  
-5. Load Balancer which assigns an execution node to be used for a submission.  
+5. Load Balancer which assigns an execution node to be used for a submission.
 
 # Workflow
 1. The Web Server reads the configuration file which has information regarding the lab like lab name, start time etc. and initializes relevant tables in the database.
