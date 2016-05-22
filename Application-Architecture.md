@@ -10,7 +10,7 @@ The application has 5 main components:
 4. Execution nodes to evaluate the submission and return the score.  
 5. Load Balancer which assigns an execution node to be used for a submission.
 
-# Workflow
+# Description
 1. The Web Server reads the configuration file which has information regarding the lab like lab name, start time etc. and initializes relevant tables in the database.
 2. The student pushes code to the GitLab server. 
 3. The student selects the lab in the web server and the enters ID number to  start the evaluation. 
