@@ -9,7 +9,7 @@
 * All GitLab users have to be approved by `root`
 
 # Installing Docker
-Follow this link:1
+Follow this link:
 https://docs.docker.com/engine/installation/linux/ubuntulinux/
 
 # Building Docker Images
