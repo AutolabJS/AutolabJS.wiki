@@ -60,3 +60,7 @@ Copy-paste the key to the 'My SSH Keys' section under the 'SSH' tab in root prof
 #Docker installation for MySQL and GitLab
 * https://hub.docker.com/_/mysql/
 * http://docs.gitlab.com/omnibus/docker/
+
+#Generating HTTPS keys and certificates using openssl:
+* $ openssl req -x509 -newkey rsa:2048 -keyout key.pem -out cert.pem 
+* $ openssl rsa -in key.pem -out key.pem
