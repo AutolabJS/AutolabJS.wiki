@@ -1,0 +1,62 @@
+**This pages assumes a non docker installation of MySQL and GitLab.** 
+
+* Install MySQL.
+* Create a database named `Autolab`
+* Install GitLab CE edition. https://about.gitlab.com/downloads/#ubuntu1404
+* Create a GitLab user as `root` with an empty repository as `test`.
+* Create a GitLab user as `lab_author`.
+* Create GitLab user for students as `2013B2A7866G`
+* All GitLab users have to be approved by `root`
+
+# Installing Docker
+Follow this link:1
+https://docs.docker.com/engine/installation/linux/ubuntulinux/
+
+# Building Docker Images
+* Clone this repo: `https://github.com/prasadtalasila/JavaAutolab`
+* Change directory to the desired microservice. For execution node: `cd execution_nodes`  
+* Build the image using `sudo docker build -t rajat/execution .` Please note that `rajat/execution` is the unique name for this image of this microservice. Feel free to change it.
+
+#Deploying Load Balancer
+* Build load balancer image - `sudo docker build -t rajat/load_balancer .`
+* To start the container, specify the full path of directory to store the submissions. It will be mapped to `/load_balancer/submissions` of the container. Example: `sudo docker run --net=host -v /home/rajat/Desktop/JavaAutolab/load_balancer/submissions:/load_balancer/submissions -d -i -t rajat/load_balancer`
+* To access the bash shell of the container `sudo docker exec -it <container id> bash`
+* Generate SSH key for GitLab: `ssh-keygen -t rsa -C "admin@example.com"`
+This command will prompt you for a location and filename to store the key pair and for a password. When prompted for the location and filename, just press enter to use the default.
+* Add SSH Key to GitLab `root` user `cat ~/.ssh/id_rsa.pub`
+Copy-paste the key to the 'My SSH Keys' section under the 'SSH' tab in root profile at GitLab. Please copy the complete key starting with ssh-rsa and ending with your username and host.
+* Clone dummy repo for ssh init `git clone git@<gitlab_ip>:root/test.git`
+* Define parameters in `nodes_data_config.json`: `cd load_balancer` `vi nodes_data_config.json`
+* Run the server: `nohup nodejs load_balancer.js &`
+* Press enter and exit.
+
+#Deploying Execution Node
+* Build execution node image.
+* `sudo docker run --net=host -d -i -t rajat/execution` will give a container id.
+* To access the bash shell of the container `sudo docker exec -it <container id> bash`
+* Generate SSH key for GitLab: `ssh-keygen -t rsa -C "admin@example.com"`
+This command will prompt you for a location and filename to store the key pair and for a password. When prompted for the location and filename, just press enter to use the default.
+* Add SSH Key to GitLab `root` user `cat ~/.ssh/id_rsa.pub`
+Copy-paste the key to the 'My SSH Keys' section under the 'SSH' tab in root profile at GitLab. Please copy the complete key starting with ssh-rsa and ending with your username and host.
+* Clone dummy repo for ssh init `git clone git@<gitlab_ip>:root/test.git`
+* Define parameters in `conf.json` and `scores.json`: `cd execution_nodes` `vi conf.json` `vi scores.json`
+* Before proceeding further, make sure the load balancer is running.
+* Run the server: `nohup nodejs execute_node.js &`
+* Press enter and exit
+* Now add the container Port and IP in `nodes_data_conf.json` file in the load balancer.
+
+#Deploying Main Server
+* Build main server image.
+* `sudo docker run --net=host -d -i -t rajat/main_server` will give a container id.
+* To access the bash shell of the container `sudo docker exec -it <container id> bash`
+* Define parameters in `conf.json` and `labs.json`: `cd main_server` `vi conf.json` `vi labs.json`
+* Run the server: `nohup nodejs execute_node.js &`
+* Press enter and exit
+
+#Stopping and Removing Containers
+* To stop all containers: `sudo docker stop $(sudo docker ps -a -q)`
+* To remove all containers: `sudo docker rm $(sudo docker ps -a -q)`
+
+#Docker installation for MySQL and GitLab
+* https://hub.docker.com/_/mysql/
+* http://docs.gitlab.com/omnibus/docker/
