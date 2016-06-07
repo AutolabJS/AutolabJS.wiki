@@ -1,3 +1,14 @@
+Sample Repository Structure: https://github.com/prasadtalasila/JavaAutolab/tree/master/Test
+#Writing Tests
+
+* Remove `student_solution`.
+* `execute.sh`, `Driver.java` should not be changed under any circumstances.
+* `test_cases/`, `info_file.txt` should have the same format as followed in the files in the sample link.
+* Test only one class in each test case.
+* While writing a test case i.e. in a class called `Test` in `test_cases/Test<test_no>.java` in function `public int test()`, check only for the correctness of a value and return the marks. All other cases will be handled by the framework.
+* Add a new line corresponding to the test in `info_file.txt`. The first parameter is the test file, followed by the class to be tested and the timelimit in seconds. 
+* The pushed code should have only `author_solution/`, `test_cases/`, `Driver.java`, `execute.sh`, `info_file.txt` as in the sample link.
+
 # Procedure
 * Push the testing code to GitLab in repository `lab_author/<lab_name>`
 * After pushing the code, open the `labs.json` file in the main server.
@@ -24,12 +35,3 @@
     }`
 
 * Restart the web server.
-
-#Writing Tests
-
-* `execute.sh`, `Driver.java` should not be changed under any circumstances.
-* `test_cases/`, `info_file.txt` should have the same format as followed in the files in the `Test` folder of this repository.
-* Test only one class in each test case.
-* While writing a test case i.e. in a class called `Test` in `test_cases/Test<test_no>.java` in function `public int test()`, check only for the correctness of a value and return the marks. All other cases will be handled by the framework.
-* Add a new line corresponding to the test in `info_file.txt`. The first parameter is the test file, followed by the class to be tested and the timelimit in seconds. 
-* The pushed code must have `author_solution/`, `test_cases/`, `Driver.java`, `execute.sh`, `info_file.txt` as in the `Test` folder of the repository.
