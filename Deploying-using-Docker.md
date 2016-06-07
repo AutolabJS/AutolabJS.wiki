@@ -50,7 +50,7 @@ Copy-paste the key to the 'My SSH Keys' section under the 'SSH' tab in root prof
 * `sudo docker run --net=host -d -i -t rajat/main_server` will give a container id.
 * To access the bash shell of the container `sudo docker exec -it <container id> bash`
 * Define parameters in `conf.json` and `labs.json`: `cd main_server` `vi conf.json` `vi labs.json`
-* Run the server: `nohup nodejs execute_node.js &`
+* Run the server: `nohup nodejs main_server.js &`
 * Press enter and exit
 
 #Stopping and Removing Containers
