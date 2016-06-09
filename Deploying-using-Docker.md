@@ -12,6 +12,14 @@
 Follow this link:
 https://docs.docker.com/engine/installation/linux/ubuntulinux/
 
+`sudo apt-get install -y docker.io`
+
+`systemctl start docker`
+
+
+
+
+
 # Building Docker Images
 * Clone this repo: `https://github.com/prasadtalasila/JavaAutolab`
 * Change directory to the desired microservice. For execution node: `cd execution_nodes`  
