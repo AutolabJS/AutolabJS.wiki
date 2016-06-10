@@ -12,8 +12,6 @@
 * Enter `create database Autolab` in the mysql console.
 * Exit from container.
 
-### Caution: Never remove the MySQL container as it will remove all the scores. 
-
 #Setting up GitLab using Docker
 `sudo docker run --detach \
     --net=host \
