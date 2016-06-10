@@ -1,10 +1,3 @@
-
-* Install GitLab CE edition. https://about.gitlab.com/downloads/#ubuntu1404
-* Create a GitLab user as `root` with an empty repository as `test`.
-* Create a GitLab user as `lab_author`.
-* Create GitLab user for students as `2013B2A7866G`
-* All GitLab users have to be approved by `root`
-
 # Installing Docker
 
 `sudo apt-get install -y docker.io`
@@ -12,13 +5,27 @@
 `systemctl start docker`
 
 # Setting up MySQL using Docker
-* `sudo docker run --name autolab-db --net=host -e MYSQL_ROOT_PASSWORD=my-secret-pw -d mysql:latest`
+* Start a docker container mapping a location (e.g. `/home/autolab/JavaAutolab/sqldata`) for storing MySQL data: 
+`sudo docker run --name autolab-db --net=host -v /home/autolab/JavaAutolab/sqldata:/var/lib/mysql -e MYSQL_ROOT_PASSWORD=your_password_here -d mysql:latest`
 * `sudo docker exec -it autolab-db bash` to enter bash of mysql
 * `mysql -u root -p` and enter password.
 * Enter `create database Autolab` in the mysql console.
 * Exit from container.
 
 ### Caution: Never remove the MySQL container as it will remove all the scores. 
+
+#Setting up GitLab using Docker
+`sudo docker run --detach \
+    --net=host \
+    --name gitlab \
+    --restart always \
+    --volume /srv/gitlab/config:/etc/gitlab \
+    --volume /srv/gitlab/logs:/var/log/gitlab \
+    --volume /srv/gitlab/data:/var/opt/gitlab \
+    gitlab/gitlab-ce:latest`
+* Create a GitLab user as `root` with an empty repository as `test`.
+* Create a GitLab user as `lab_author`.
+* Create GitLab user for students as `2013B2A7866G`
 
 # Building Docker Images
 * Clone this repo: `https://github.com/prasadtalasila/JavaAutolab`
@@ -27,8 +34,8 @@
 
 #Deploying Load Balancer
 * Build load balancer image - `sudo docker build -t rajat/load_balancer .`
-* To start the container, specify the full path of directory to store the submissions. It will be mapped to `/load_balancer/submissions` of the container. Example: `sudo docker run --net=host -v /home/rajat/Desktop/JavaAutolab/load_balancer/submissions:/load_balancer/submissions -d -i -t rajat/load_balancer`
-* To access the bash shell of the container `sudo docker exec -it <container id> bash`
+* To start the container, specify the full path of directory to store the submissions. It will be mapped to `/load_balancer/submissions` of the container. Example: `sudo docker run --name load_balancer --net=host -v /home/rajat/Desktop/JavaAutolab/load_balancer/submissions:/load_balancer/submissions -d -i -t rajat/load_balancer`
+* To access the bash shell of the container `sudo docker exec -it load_balancer bash`
 * Generate SSH key for GitLab: `ssh-keygen -t rsa -C "admin@example.com"`
 This command will prompt you for a location and filename to store the key pair and for a password. When prompted for the location and filename, just press enter to use the default.
 * Add SSH Key to GitLab `root` user `cat ~/.ssh/id_rsa.pub`
@@ -55,8 +62,8 @@ Copy-paste the key to the 'My SSH Keys' section under the 'SSH' tab in root prof
 
 #Deploying Main Server
 * Build main server image.
-* `sudo docker run --net=host -d -i -t rajat/main_server` will give a container id.
-* To access the bash shell of the container `sudo docker exec -it <container id> bash`
+* `sudo docker run --net=host --name main_server -d -i -t rajat/main_server` will give a container id.
+* To access the bash shell of the container `sudo docker exec -it main-server bash`
 * Define parameters in `conf.json` and `labs.json`: `cd main_server` `vi conf.json` `vi labs.json`
 * Run the server: `nohup nodejs main_server.js &`
 * Press enter and exit
