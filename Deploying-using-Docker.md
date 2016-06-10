@@ -1,7 +1,4 @@
-**This pages assumes a non docker installation of MySQL and GitLab.** 
 
-* Install MySQL.
-* Create a database named `Autolab`
 * Install GitLab CE edition. https://about.gitlab.com/downloads/#ubuntu1404
 * Create a GitLab user as `root` with an empty repository as `test`.
 * Create a GitLab user as `lab_author`.
@@ -9,16 +6,19 @@
 * All GitLab users have to be approved by `root`
 
 # Installing Docker
-Follow this link:
-https://docs.docker.com/engine/installation/linux/ubuntulinux/
 
 `sudo apt-get install -y docker.io`
 
 `systemctl start docker`
 
+# Setting up MySQL using Docker
+* `sudo docker run --name autolab-db -e MYSQL_ROOT_PASSWORD=my-secret-pw -d mysql:latest`
+* `sudo docker exec -it autolab-db bash` to enter bash of mysql
+* `mysql -u root -p` and enter password.
+* Enter `create database Autolab` in the mysql console.
+* Exit from container.
 
-
-
+### Caution: Never remove the MySQL container as it will remove all the scores. 
 
 # Building Docker Images
 * Clone this repo: `https://github.com/prasadtalasila/JavaAutolab`
@@ -61,13 +61,14 @@ Copy-paste the key to the 'My SSH Keys' section under the 'SSH' tab in root prof
 * Run the server: `nohup nodejs main_server.js &`
 * Press enter and exit
 
-#Stopping and Removing Containers
+#Stopping and Removing All Containers
 * To stop all containers: `sudo docker stop $(sudo docker ps -a -q)`
 * To remove all containers: `sudo docker rm $(sudo docker ps -a -q)`
 
-#Docker installation for MySQL and GitLab
+#References
 * https://hub.docker.com/_/mysql/
 * http://docs.gitlab.com/omnibus/docker/
+* https://docs.docker.com/engine/installation/linux/ubuntulinux/
 
 #Generating HTTPS keys and certificates using openssl:
 * $ openssl req -x509 -newkey rsa:2048 -keyout key.pem -out cert.pem 
