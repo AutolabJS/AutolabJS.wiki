@@ -1,7 +1,6 @@
 [Home](https://github.com/prasadtalasila/JavaAutolab/wiki)
    
-##Tutorials for Administrators##
-###Deployment###
+###Deployment Tutorial###
 + [On Localhost (Single Machine)](https://github.com/prasadtalasila/JavaAutolab/wiki/Local-Host-(Single-Machine))   
 + [On Two Machines](https://github.com/prasadtalasila/JavaAutolab/wiki/Two-Machines)   
 + [On Azure Cloud](https://github.com/prasadtalasila/JavaAutolab/wiki/On-Azure-Cloud)
