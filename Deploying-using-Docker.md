@@ -13,14 +13,7 @@
 * Exit from container.
 
 #Setting up GitLab using Docker
-`sudo docker run --detach \
-    --net=host \
-    --name gitlab \
-    --restart always \
-    --volume /srv/gitlab/config:/etc/gitlab \
-    --volume /srv/gitlab/logs:/var/log/gitlab \
-    --volume /srv/gitlab/data:/var/opt/gitlab \
-    gitlab/gitlab-ce:latest`
+`sudo docker run --detach --net=host  --publish 443:443 --publish 80:80 --publish 22:22 --name gitlab --restart always --volume /srv/gitlab/config:/etc/gitlab --volume /srv/gitlab/logs:/var/log/gitlab --volume /srv/gitlab/data:/var/opt/gitlab gitlab/gitlab-ce:latest`
 * Create a GitLab user as `root` with an empty repository as `test`.
 * Create a GitLab user as `lab_author`.
 * Create GitLab user for students as `2013B2A7866G`
