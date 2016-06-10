@@ -12,7 +12,7 @@
 `systemctl start docker`
 
 # Setting up MySQL using Docker
-* `sudo docker run --name autolab-db -e MYSQL_ROOT_PASSWORD=my-secret-pw -d mysql:latest`
+* `sudo docker run --name autolab-db --net=host -e MYSQL_ROOT_PASSWORD=my-secret-pw -d mysql:latest`
 * `sudo docker exec -it autolab-db bash` to enter bash of mysql
 * `mysql -u root -p` and enter password.
 * Enter `create database Autolab` in the mysql console.
