@@ -12,14 +12,26 @@
 * Enter `create database Autolab` in the mysql console.
 * Exit from container.
 
-#Setting up GitLab using Docker (not working)
-`sudo docker run --detach --net=host  --publish 443:443 --publish 80:80 --publish 22:22 --name gitlab --restart always --volume /srv/gitlab/config:/etc/gitlab --volume /srv/gitlab/logs:/var/log/gitlab --volume /srv/gitlab/data:/var/opt/gitlab gitlab/gitlab-ce:latest`
-* Create a GitLab user as `root` with an empty repository as `test`.
-* Create a GitLab user as `lab_author`.
-* Create GitLab user for students as `2013B2A7866G`
+#Setting up GitLab using Docker
+* Change SSH port of the machine to 2222: `sudo vi /etc/ssh/sshd_config` 
 
-#Setting up GitLab without Docker (working)
-* Install GitLab CE edition. https://about.gitlab.com/downloads/#ubuntu1404
+`# What ports, IPs and protocols we listen for` 
+
+`Port 22` 
+
+Change this to 2222
+* Listen to the new port by restarting SSH - `/etc/init.d/ssh restart`
+* Download and start GitLab Docker image. It will be started at port `80`.
+ 
+`sudo docker run --detach \
+    --hostname gitlab.example.com \
+    --publish 443:443 --publish 80:80 --publish 22:22 \
+    --name gitlab \
+    --restart always \
+    --volume /srv/gitlab/config:/etc/gitlab \
+    --volume /srv/gitlab/logs:/var/log/gitlab \
+    --volume /srv/gitlab/data:/var/opt/gitlab \
+    gitlab/gitlab-ce:latest`
 * Create a GitLab user as `root` with an empty repository as `test`.
 * Create a GitLab user as `lab_author`.
 * Create GitLab user for students as `2013B2A7866G`
@@ -37,7 +49,7 @@
 This command will prompt you for a location and filename to store the key pair and for a password. When prompted for the location and filename, just press enter to use the default.
 * Add SSH Key to GitLab `root` user `cat ~/.ssh/id_rsa.pub`
 Copy-paste the key to the 'My SSH Keys' section under the 'SSH' tab in root profile at GitLab. Please copy the complete key starting with ssh-rsa and ending with your username and host.
-* Clone dummy repo for ssh init `git clone git@<gitlab_ip>:root/test.git`
+* Clone dummy repo for ssh init `git clone git@<gitlab_ip_without_port>:root/test.git`
 * Define parameters in `nodes_data_config.json`: `cd load_balancer` `vi nodes_data_config.json`
 * Run the server: `nohup nodejs load_balancer.js &`
 * Press enter and exit.
@@ -50,7 +62,7 @@ Copy-paste the key to the 'My SSH Keys' section under the 'SSH' tab in root prof
 This command will prompt you for a location and filename to store the key pair and for a password. When prompted for the location and filename, just press enter to use the default.
 * Add SSH Key to GitLab `root` user `cat ~/.ssh/id_rsa.pub`
 Copy-paste the key to the 'My SSH Keys' section under the 'SSH' tab in root profile at GitLab. Please copy the complete key starting with ssh-rsa and ending with your username and host.
-* Clone dummy repo for ssh init `git clone git@<gitlab_ip>:root/test.git`
+* Clone dummy repo for ssh init `git clone git@<gitlab_ip_without_port>:root/test.git`
 * Define parameters in `conf.json` and `scores.json`: `cd execution_nodes` `vi conf.json` `vi scores.json`
 * Before proceeding further, make sure the load balancer is running.
 * Run the server: `nohup nodejs execute_node.js &`
