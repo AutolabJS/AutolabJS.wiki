@@ -1,7 +1,7 @@
 [Home](https://github.com/prasadtalasila/JavaAutolab/wiki)
    
 ###Deployment Tutorial###
-+ [On Localhost (Single Machine)](https://github.com/prasadtalasila/JavaAutolab/wiki/Local-Host-(Single-Machine))   
++ [On Localhost (Single Machine)](https://github.com/prasadtalasila/JavaAutolab/wiki/Deploying-using-Docker)   
 + [On Two Machines](https://github.com/prasadtalasila/JavaAutolab/wiki/Two-Machines)   
 + [On Azure Cloud](https://github.com/prasadtalasila/JavaAutolab/wiki/On-Azure-Cloud)
 
