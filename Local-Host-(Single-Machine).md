@@ -1,1 +1,0 @@
-Installation instructions for localhost deployment.
