@@ -77,6 +77,10 @@ Copy-paste the key to the 'My SSH Keys' section under the 'SSH' tab in root prof
 * Run the server: `nohup nodejs main_server.js &`
 * Press enter and exit
 
+# Checking Deployment:
+* GitLab should be accessible on `http://localhost`
+* Visit `https://localhost:<main_server_port>/status` to see the status of all microservices.
+
 #Stopping and Removing All Containers
 * To stop all containers: `sudo docker stop $(sudo docker ps -a -q)`
 * To remove all containers: `sudo docker rm $(sudo docker ps -a -q)`
