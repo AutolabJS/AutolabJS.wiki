@@ -4,6 +4,7 @@
 + [On Localhost (Single Machine)](https://github.com/prasadtalasila/JavaAutolab/wiki/Deploying-using-Docker)   
 + [On Two Machines](https://github.com/prasadtalasila/JavaAutolab/wiki/Two-Machines)   
 + [On Azure Cloud](https://github.com/prasadtalasila/JavaAutolab/wiki/On-Azure-Cloud)
++ [JSON details](https://github.com/prasadtalasila/JavaAutolab/wiki/JSON-files-documetation)
 
 
 ###Tutorials for Lab Authors###
