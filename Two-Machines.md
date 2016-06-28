@@ -37,7 +37,9 @@ Change this to 2222
  
 `sudo docker run --detach --hostname gitlab.example.com --publish 443:443 --publish 80:80 --publish 22:22 --name gitlab --restart always --volume /srv/gitlab/config:/etc/gitlab --volume /srv/gitlab/logs:/var/log/gitlab --volume /srv/gitlab/data:/var/opt/gitlab gitlab/gitlab-ce:latest`
 * Visit localhost in the browser.
-* Create a GitLab user as `root` with an empty repository as `test`.
+* Reset 'root' password of GitLab as follows:
+http://docs.gitlab.com/ce/security/reset_root_password.html 
+* In GitLab user as `root` with an empty repository as `test`.
 * Create a GitLab user as `lab_author`.
 * Create GitLab user for students as `2013B2A7866G` and other ID numbers.
 
