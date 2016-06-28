@@ -45,8 +45,8 @@ http://docs.gitlab.com/ce/security/reset_root_password.html
 
 #Deploying Load Balancer on Machine 1
 * Clone this repo: `https://github.com/prasadtalasila/JavaAutolab`
-* Change the directory to load_balancer and build load balancer image - `sudo docker build -t rajat/load_balancer .`
-* To start the container, specify the full path of directory to store the submissions. It will be mapped to `/load_balancer/submissions` of the container. Example: `sudo docker run --name load_balancer --net=host -v /home/rajat/Desktop/JavaAutolab/load_balancer/submissions:/load_balancer/submissions -d -i -t rajat/load_balancer`
+* Change the directory to load_balancer and build load balancer image - `sudo docker build -t load_balancer .`
+* To start the container, specify the full path of the directory to store the submissions. It will be mapped to `/load_balancer/submissions` of the container. Example: `sudo docker run --name load_balancer --net=host -v /home/autolab/JavaAutolab/load_balancer/submissions:/load_balancer/submissions -d -i -t load_balancer`
 * To access the bash shell of the container `sudo docker exec -it load_balancer bash`
 * Generate SSH key for GitLab: `ssh-keygen -t rsa -C "admin@example.com"`
 This command will prompt you for a location and filename to store the key pair and for a password. When prompted for the location and filename, just press enter to use the default.
@@ -58,8 +58,8 @@ Copy-paste the key to the 'My SSH Keys' section under the 'SSH' tab in root prof
 * Press enter and exit.
 
 #Deploying Main Server on Machine 1
-* Change the directory to main_server and build main server image - `sudo docker build -t rajat/main_server .`.
-* `sudo docker run --net=host --name main_server -d -i -t rajat/main_server` will give a container id.
+* Change the directory to main_server and build main server image - `sudo docker build -t main_server .`.
+* `sudo docker run --net=host --name main_server -d -i -t main_server` will give a container id.
 * To access the bash shell of the container `sudo docker exec -it main_server bash`
 * Define parameters in `conf.json` and `labs.json`: `cd main_server` `vi conf.json` `vi labs.json`
 * Run the server: `nohup nodejs main_server.js &`
@@ -67,8 +67,8 @@ Copy-paste the key to the 'My SSH Keys' section under the 'SSH' tab in root prof
 
 #Deploying Execution Node on Machine 2
 * Clone this repo: `https://github.com/prasadtalasila/JavaAutolab`
-* Build execution node image - Change the directory to execution_node and build main server image - `sudo docker build -t rajat/execution .`
-* `sudo docker run --net=host -d -i -t rajat/execution` will give a container id.
+* Build execution node image - Change the directory to execution_node and build main server image - `sudo docker build -t execution .`
+* `sudo docker run --net=host -d -i -t execution` will give a container id.
 * To access the bash shell of the container `sudo docker exec -it <container id> bash`
 * Generate SSH key: `ssh-keygen -t rsa -C "admin@example.com"`
 This command will prompt you for a location and filename to store the key pair and for a password. When prompted for the location and filename, just press enter to use the default.
