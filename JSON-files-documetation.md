@@ -4,6 +4,16 @@
                        Name of the database used in MYSQL= Autolab
     - host_port     -> The port at which the Main server can be accessed. 
 
+## /main_server/labs.json
+    - Labs -> An array of objects with each element describing the propeties:-
+                 1. Lab Number
+                 2. Start Date and Time of the lab
+                 3. End Date and Time of the lab
+                 4. Hard deadlie for lab submission
+                 5. Penalty
+             NOTE:- Upon submission between the End time of the lab and the hard deadline penalty will be imposed.
+                    And after the hard deadline, no submissions will be accepted.
+
 ## /load_balancer/nodes_data_conf.json
     - Nodes       -> An array of objects in which element provides the URL ('https://' + hostname + ':' +  port = URL) of 
                      an execution nodes currently online and connected to the load balancer.
