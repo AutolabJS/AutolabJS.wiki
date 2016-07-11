@@ -1,6 +1,14 @@
 https://github.com/openHPI/codeocean    
+http://web-cat.org/cta13     
+http://web-cat.org/    
+http://web-cat.org/group/web-cat    
+    
+http://marmoset.cs.umd.edu/index.shtml    
+https://code.google.com/archive/p/marmoset/source/default/source    
+https://github.com/matale/marmoset    
+    
 http://inginious.org/    
-https://mooshak.dcc.fc.up.pt/    
+https://mooshak.dcc.fc.up.pt/ (supports Java)    
 https://about.gitlab.com/    
 https://github.com/autolab/Autolab    
 http://www.autolabproject.com/    
