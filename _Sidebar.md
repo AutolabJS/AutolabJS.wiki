@@ -18,5 +18,6 @@
 + [Architecture](https://github.com/prasadtalasila/JavaAutolab/wiki/Application-Architecture)   
 
 ###Miscellaneous###
++ [Feature Requests](https://github.com/prasadtalasila/JavaAutolab/wiki/Feature-Requests)
 + [CMU AutoLab](https://github.com/prasadtalasila/JavaAutolab/wiki/Setting-up-Autolab)   
 + [References](https://github.com/prasadtalasila/JavaAutolab/wiki/References)    
