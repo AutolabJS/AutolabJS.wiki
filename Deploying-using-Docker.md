@@ -36,7 +36,11 @@ http://docs.gitlab.com/ce/security/reset_root_password.html
 * In GitLab user as `root` with an empty repository as `test`.
 * Create a GitLab user as `lab_author`.
 * Create GitLab user for students as `2013B2A7866G` and other ID numbers.
-
+* To redirect HTTP requests to HTTPS replace the gitlab.rb,localhost.key,localhost.crt files in the main directory in the container using -
+          docker cp ./gitlab.rb gitlab:/etc/gitlab/gitlab.rb
+          docker exec -it gitlab mkdir /etc/gitlab/ssl
+          docker cp ./localhost.key gitlab/etc/gitlab/ssl/
+          docker cp ./localhost.crt gitlab/etc/gitlab/ssl/
 #Deploying Load Balancer
 * Clone this repo: `https://github.com/prasadtalasila/JavaAutolab`
 * Change the directory to load_balancer and build load balancer image - `sudo docker build -t load_balancer .`
