@@ -59,9 +59,9 @@
 
 
 # Note   
-1. Wroking directory id '/Autolab/misc' folder.
-2. The userList file has to be consistant before running 'createUsers.jar'.      
-3. All the IDs in the userList will get an account each time 'createUsers.jar' is run.    
+1. Wroking directory is '/Autolab/misc' folder.
+2. The userList file has to be consistent before running 'createUsers.jar'.      
+3. All the IDs in the 'userList' file will get an account each time 'createUsers.jar' is run.    
 4. 'gitlab_config' has to have the correct details before running any command from the 'autolab.sh' script.    
 5. A copy of the the lab will appear in the 'misc' folder.     
 6. When a project is created all the users from the 'userList' will be added as members to the project and will be given     
