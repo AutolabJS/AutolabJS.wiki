@@ -23,21 +23,21 @@
 
 - run the command -> `sudo bash autolab.sh add testcase <lab-name> <path-to-dir>`       
   --**lab-name** is the name of the lab to which testcase will be added.     
-  --**path-to-dir** id the path(relative to misc folder/absolute) to the folder containing testcases.    
+  --**path-to-dir** is the path(relative to misc folder/absolute) to the folder containing testcases.    
 
 ## **Add solutions**   
 ***   
 
 - run the command -> `sudo bash autolab.sh add solutions <lab-name> <path-to-dir>`       
   --**lab-name** is the name of the lab to which solutions will be added.     
-  --**path-to-dir** id the path(relative to misc folder/absolute) to the folder containing solutions.    
+  --**path-to-dir** is the path(relative to misc folder/absolute) to the folder containing solutions.    
 
 ## **Add skeleton-code**   
 ***   
 
 - run the command -> `sudo bash autolab.sh add skeleton_code <lab-name> <path-to-dir>`       
   --**lab-name** is the name of the lab to which skeleton_code will be added.     
-  --**path-to-dir** id the path(relative to misc folder/absolute) to the folder containing the skeleton_code.    
+  --**path-to-dir** is the path(relative to misc folder/absolute) to the folder containing the skeleton_code.    
 
 ## **Remove testcases**   
 ***   
