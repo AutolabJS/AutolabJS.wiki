@@ -6,7 +6,7 @@
   -- First line -> hostname      
   -- Second line -> gitlab Administrator username    
   -- Third line -> gitlab Administrator password     
-- Type the command `java -jar createUsers`      
+- Type the command `java -jar createUsers.jar`      
 
 ## **Create Lab**   
 ***   
