@@ -7,6 +7,8 @@
   -- Second line -> gitlab Administrator username    
   -- Third line -> gitlab Administrator password     
 - Type the command `java -jar createUsers.jar`      
+- Email of the user will be the BITS mail 
+- Username and password of the new accounts created will be their BITS IDs
 
 ## **Create Lab**   
 ***   
