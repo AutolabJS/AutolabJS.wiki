@@ -42,7 +42,7 @@
 ## **Remove testcases**   
 ***   
 
-- run the command -> `sudo bash autolab.sh add remove <lab-name>`       
+- run the command -> `sudo bash autolab.sh add remove testcase <lab-name>`       
   --**lab-name** is the name of the lab from which testcase will be removed.         
 
 ## **Remove solutions**   
