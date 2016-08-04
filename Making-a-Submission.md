@@ -15,7 +15,7 @@
 `git commit -m 'code commit message'`
 * Push the code to the GitLab server.    
 `git push -u origin master`
-* Go to the Main server and click on submit for the lab1.
+* Go to the Main server(https://autolab.bits-goa.ac.in:9000) and click on submit for the lab1.
 * Enter you 12 character BITS ID and commit hash (optional). Commit hash is to evaluate any particular commit you made in the past or if you are working on a branch other than `master`. If you want to evaluate your latest commit on master - leave this field blank.
 * Click submit.
 * Debug and repeat, if necessary! 
