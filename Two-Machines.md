@@ -109,6 +109,7 @@ Copy-paste the key to the 'My SSH Keys' section under the 'SSH' tab in root prof
 * http://docs.gitlab.com/omnibus/docker/
 * https://docs.docker.com/engine/installation/linux/ubuntulinux/
 * https://github.com/wsargent/docker-cheat-sheet
+* http://stackoverflow.com/questions/19456129/how-to-change-url-of-a-working-gitlab-install/28005168#28005168
 
 #Generating HTTPS keys and certificates using openssl:
 * $ openssl req -x509 -newkey rsa:2048 -keyout key.pem -out cert.pem 
