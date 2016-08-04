@@ -5,9 +5,9 @@
 `git config --global user.email "2015A7PS001G@localhost"`
 * Execute `export GIT_SSL_NO_VERIFY=1` in terminal.
 * Clone this repo to your machine.   
-`git clone https://10.2.2.36/2015A7PS001G/lab1.git`
+`git clone https://autolab.bits-goa.ac.in/2015A7PS001G/lab1.git`
 * Download skeleton code (if any) and lab question by cloning this repo - lab_author/lab_source/    
-`git clone https://10.2.2.36/lab_author/lab_source.git`    
+`git clone https://autolab.bits-goa.ac.in/lab_author/lab_source.git`    
 * Move/copy the skeleton code of lab1 (if any) to your repo.
 * Code!
 * Stage and commit the latest files to local repository.    
