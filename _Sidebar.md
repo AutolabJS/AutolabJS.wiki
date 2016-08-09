@@ -13,6 +13,7 @@
 
 ###Tutorials for Students###
 + [Making a Submission](https://github.com/prasadtalasila/JavaAutolab/wiki/Making-a-Submission)
++ [Post lab self evaluation](https://github.com/prasadtalasila/JavaAutolab/wiki/Post-lab-self-evaluation)      
 
 ###Design Documents###
 + [Requirements](https://github.com/prasadtalasila/JavaAutolab/wiki/Ground-Level-Solution)    
