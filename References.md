@@ -19,8 +19,10 @@ https://about.gitlab.com/
 https://github.com/autolab/Autolab    
 http://www.autolabproject.com/    
    
+##Test Generators##
 https://randoop.github.io/randoop/    
-   
+http://www.evosuite.org/    
+[Stackoverflow comparison](http://stackoverflow.com/questions/2131935/automatic-generation-of-unit-tests-for-java)
    
 ## Docker, Vagrant##
 http://stackoverflow.com/questions/16647069/should-i-use-vagrant-or-docker-for-creating-an-isolated-environment
