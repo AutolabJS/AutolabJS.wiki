@@ -7,12 +7,19 @@ http://marmoset.cs.umd.edu/index.shtml
 https://code.google.com/archive/p/marmoset/source/default/source    
 https://github.com/matale/marmoset    
     
+https://github.com/cs50    
+http://cs.harvard.edu/malan/sandbox50/readme.html    
+
+http://cloudcoder.org/    
+https://github.com/cloudcoderdotorg/CloudCoder    
+
 http://inginious.org/    
 https://mooshak.dcc.fc.up.pt/ (supports Java)    
 https://about.gitlab.com/    
 https://github.com/autolab/Autolab    
 http://www.autolabproject.com/    
    
+https://randoop.github.io/randoop/    
    
    
 ## Docker, Vagrant##
