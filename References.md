@@ -20,3 +20,9 @@ http://stackoverflow.com/questions/16647069/should-i-use-vagrant-or-docker-for-c
 
 ##Node##
 [process manager for node apps](https://github.com/keymetrics/pm2)
+
+##JS Libraries##
+[Grunt - Task Runner](http://gruntjs.com/)    
+[Mocha - Testing framework](https://mochajs.org/)    
+[Async](http://caolan.github.io/async/)    
+[HTTP request client](https://github.com/request/request)
