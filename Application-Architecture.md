@@ -22,3 +22,6 @@ The application has 5 main components:
 9. The load balancer pulls the submission from the GitLab server and makes a copy of the final solution with maximum score.
 10. The scores are forwarded to the Web Sever to be displayed to the user.
 11. The scores are shown on the frontend.
+
+# Notes
+1. Load balancer pushes the scores in the database instead of the main server. This is because scores reach the main server by a route `/results` and a user can mock that request and update scores in the database.
