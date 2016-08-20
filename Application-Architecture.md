@@ -1,6 +1,5 @@
 The diagram below is a high level representation of how the application works.  
-https://drive.google.com/file/d/0B5h15x3FVg7rZGp2dGd5UE03dGc/view?usp=sharing
-
+[[images/architecture.png]]
 
 # Components
 The application has 5 main components:  
