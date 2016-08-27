@@ -10,7 +10,7 @@ The desirable features for the AutoLab software are listed below in the descendi
 1. Integrate [GitLab runner](https://about.gitlab.com/gitlab-ci/) to replace the execution nodes.    
 1. Provide support for different testing strategies using testing libraries like JUnit, Mockito and Cucumber.    
 1. Provide support for multiple programming languages. Next languages to be supported are **C** / **CPP** .    
-
+1. Select an architecture (either MVC) or microservices and refactor the code appropriately. Before refactoring the architecture, select appropriate ER model for the database and move to a lighter, scalable database than MySQL.
 
 # Date -- 10 August 2016     
 ## High priority bug fixes and enchancements-      
