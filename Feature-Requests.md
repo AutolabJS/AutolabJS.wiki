@@ -6,7 +6,7 @@ The desirable features for the AutoLab software are listed below in the descendi
 1. Script to initialize course, instructor, students and projects for a course. The script can use GitLab API to complete this step.    
 1. Unit, integration, functional and load tests for autolab components.    
 1. Log support with various log-levels using [winston library](https://github.com/winstonjs/winston).
-1. Have a separate module to detect and mitigate DoS attacks. This module acts as a application firewall for the AutoLab web application.    
+1. Have a separate module to detect and mitigate DoS attacks. This module acts as a application firewall for the AutoLab web application. Any DoS protection module must review the best practices of application firewalls. One of the requirements here would be to translate high-level administrator directives to low-level packet-level firewall filter rules.        
 1. Integrate [GitLab runner](https://about.gitlab.com/gitlab-ci/) to replace the execution nodes.    
 1. Provide support for different testing strategies using testing libraries like JUnit, Mockito and Cucumber.    
 1. Provide support for multiple programming languages. Next languages to be supported are **C** / **CPP** .    
