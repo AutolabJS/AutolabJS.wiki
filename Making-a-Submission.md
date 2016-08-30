@@ -19,3 +19,11 @@
 * Enter you 12 character BITS ID and commit hash (optional). Commit hash is to evaluate any particular commit you made in the past or if you are working on a branch other than `master`. If you want to evaluate your latest commit on master - leave this field blank.
 * Click submit.
 * Debug and repeat, if necessary! 
+
+
+###git help   
+Caching passwords - [why passwords?](https://help.github.com/articles/why-is-git-always-asking-for-my-password/), [cache](https://help.github.com/articles/caching-your-github-password-in-git)    
+
+reset commits - [reset on a branch](http://stackoverflow.com/questions/1338728/delete-commits-from-a-branch-in-git)	
+
+managing multiple remotes - [GitHub](https://help.github.com/categories/managing-remotes/)    
