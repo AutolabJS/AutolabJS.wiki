@@ -22,6 +22,7 @@
 
 
 ###git help   
+Setup git - [GitHub](https://help.github.com/articles/set-up-git/)    
 Caching passwords - [why passwords?](https://help.github.com/articles/why-is-git-always-asking-for-my-password/), [cache](https://help.github.com/articles/caching-your-github-password-in-git)    
 
 reset commits - [reset on a branch](http://stackoverflow.com/questions/1338728/delete-commits-from-a-branch-in-git)	
