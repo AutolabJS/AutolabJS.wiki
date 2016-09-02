@@ -25,3 +25,10 @@ The desirable features for the AutoLab software are listed below in the descendi
 1. Write unit tests using mocha for Autolab.      
 1. Prevent repeated submissions of the same code.      
 1. Keep track of autolab services using [ELK Stack](http://logz.io/learn/complete-guide-elk-stack/).
+
+
+# Date -- 1 September 2016     
+Following are a few articles discussing the pros and cons of AJAX and Nodejs Socket.io .      
+1. https://dzone.com/articles/nodejs-speed-dilemma-ajax-or     
+2. https://www.quora.com/Is-Socket-IO-more-scalable-than-AJAX      
+3. http://stackoverflow.com/questions/7193033/nodejs-ajax-vs-socket-io-pros-and-cons       
