@@ -7,6 +7,7 @@ The desirable features for the AutoLab software are listed below in the descendi
 1. Security audit of the application.
 1. Unit, integration, functional and load tests for autolab components.    
 1. Log support with various log-levels using [winston library](https://github.com/winstonjs/winston).
+1. Refactor the execution.sh script into template approach. Provide a webpage to administrator for composing changing parts of the execution.sh. The newly created execution.sh gets committed to the lab_author/lab# repository. By default, support unit testing strategy. We may also think about migration scripts in execution nodes to a javascript/python environment.
 1. Have a separate module to detect and mitigate DoS attacks. This module acts as a application firewall for the AutoLab web application. Any DoS protection module must review the best practices of application firewalls. One of the requirements here would be to translate high-level administrator directives to low-level packet-level firewall filter rules.        
 1. Integrate [GitLab runner](https://about.gitlab.com/gitlab-ci/) to replace the execution nodes.    
 1. Provide support for different testing strategies using testing libraries like JUnit, Mockito and Cucumber.    
