@@ -29,6 +29,21 @@ The desirable features for the AutoLab software are listed below in the descendi
 1. Keep track of autolab services using [ELK Stack](http://logz.io/learn/complete-guide-elk-stack/).
 1. Package the application with a Vagrant box.  I think we can complement either of the approaches with a Vagrant template. The idea would be to give a Vagrant template similar to [Didit](https://github.com/maxg/didit) project, and let Ansible/Python packaging installer run inside the Vagrant VM. All the containers we are spawning can run in the Vagrant box. Since, we preallocate the memory to a vagrant virtualbox, all the containers get dedicated memory as well.
 
+##one-step submission in autolab
+
+Submission script does the following:
+
+1. caches the credentials of the user
+1. commits local changes with user provided commit message
+1. commits to remote repository using multiple remotes feature of git
+1. executes ajax request to webapp front end for evaluation
+1. execution node pulls commit from gitlab and evaluates
+1. score and logs are committed to eval/ directory of gitlab repo
+1. latest commit is pulled from gitlab remote; thus logs become available to user
+1. ajax reply is shown to user in nice format
+
+
+
 
 # Date -- 1 September 2016     
 Following are a few articles discussing the pros and cons of AJAX and Nodejs Socket.io .      
