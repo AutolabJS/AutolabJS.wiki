@@ -28,6 +28,7 @@ The desirable features for the AutoLab software are listed below in the descendi
 1. Prevent repeated submissions of the same code.      
 1. Keep track of autolab services using [ELK Stack](http://logz.io/learn/complete-guide-elk-stack/).
 1. Package the application with a Vagrant box.  I think we can complement either of the approaches with a Vagrant template. The idea would be to give a Vagrant template similar to [Didit](https://github.com/maxg/didit) project, and let Ansible/Python packaging installer run inside the Vagrant VM. All the containers we are spawning can run in the Vagrant box. Since, we preallocate the memory to a vagrant virtualbox, all the containers get dedicated memory as well.
+1. Refactor load balancer as suggested in [this](https://github.com/prasadtalasila/JavaAutolab/issues/35) issue.
 
 ##one-step submission in autolab
 
