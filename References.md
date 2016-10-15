@@ -2,6 +2,11 @@ https://github.com/openHPI/codeocean
 http://web-cat.org/cta13     
 http://web-cat.org/    
 http://web-cat.org/group/web-cat    
+https://github.com/Coding/WebIDE, https://coding.net/    
+http://www.tutorialspoint.com/codingground.htm    
+https://github.com/c9    
+https://github.com/ajaxorg/ace    
+https://wiki.eclipse.org/Orion    
     
 http://marmoset.cs.umd.edu/index.shtml    
 https://code.google.com/archive/p/marmoset/source/default/source    
