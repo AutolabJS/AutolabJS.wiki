@@ -1,8 +1,8 @@
 [Home](https://github.com/prasadtalasila/JavaAutolab/wiki)
 
-### [v0.1](https://github.com/prsadtalasila/JavaAutolab/wiki/v0.1) ###
+### [v0.1](https://github.com/prasadtalasila/JavaAutolab/wiki/v0.1) ###
 
-### [v0.2-beta](https://github.com/prsadtalasila/JavaAutolab/wiki/v0.2-beta) ###
+### [v0.2-beta](https://github.com/prasadtalasila/JavaAutolab/wiki/v0.2-beta) ###
 
 ###Design Documents###
 + [Requirements](https://github.com/prasadtalasila/JavaAutolab/wiki/Ground-Level-Solution)    
