@@ -10,5 +10,6 @@
 
 ###Miscellaneous###
 + [Feature Requests](https://github.com/prasadtalasila/JavaAutolab/wiki/Feature-Requests)
++ [Testing](https://github.com/prasadtalasila/JavaAutolab/wiki/Testing)
 + [CMU AutoLab](https://github.com/prasadtalasila/JavaAutolab/wiki/Setting-up-Autolab)   
 + [References](https://github.com/prasadtalasila/JavaAutolab/wiki/References)    
