@@ -1,3 +1,6 @@
+NOTE: This page exists for historic reference. We have abandoned the deployment of CMU Autolab in favor of group up solution that is being developed now.
+
+
 1. Install `ruby 2.0.0` from `https://www.ruby-lang.org/en/downloads/`
 
 2. Install `bundler` by `sudo gem install bundler`
