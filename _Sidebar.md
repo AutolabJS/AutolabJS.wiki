@@ -5,11 +5,10 @@
 ### [v0.2-beta](https://github.com/prasadtalasila/JavaAutolab/wiki/v0.2-beta) ###
 
 ###Design Documents###
-+ [Requirements](https://github.com/prasadtalasila/JavaAutolab/wiki/Ground-Level-Solution)    
++ [Product Features](https://github.com/prasadtalasila/JavaAutolab/wiki/Product-Features)    
++ [Feature Requests](https://github.com/prasadtalasila/JavaAutolab/wiki/Feature-Requests)
 + [Architecture](https://github.com/prasadtalasila/JavaAutolab/wiki/Application-Architecture)   
++ [Testing](https://github.com/prasadtalasila/JavaAutolab/wiki/Testing)
 
 ###Miscellaneous###
-+ [Feature Requests](https://github.com/prasadtalasila/JavaAutolab/wiki/Feature-Requests)
-+ [Testing](https://github.com/prasadtalasila/JavaAutolab/wiki/Testing)
-+ [CMU AutoLab](https://github.com/prasadtalasila/JavaAutolab/wiki/Setting-up-Autolab)   
 + [References](https://github.com/prasadtalasila/JavaAutolab/wiki/References)    
