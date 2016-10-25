@@ -1,5 +1,6 @@
 List of tests to be implemented
 
+1. Unit, integration, functional and load tests for autolab components.    
 1. Unit tests for all the functions in the existing code using [mocha](https://mochajs.org/). The tests are to be done on nodejs and browsers. The browsers to be supported are: firefox and chrome browsers.
 1. Use [npm](https://www.npmjs.com/) to create a build script; ignore tools such as Grunt, Gulp or Webpack for now. Make sure the npm script supports [JSHint](http://jshint.com/docs/cli/), [JSLint](http://jslint.com/function.html) and [JSLint Errors](http://jslinterrors.com/) checking. There might be scope for minifying the javascripts as well in the npm script.    
 1. Write travis integration script and set up github integration with travis-ci.org    
