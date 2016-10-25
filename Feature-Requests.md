@@ -2,9 +2,9 @@ The desirable features for the AutoLab software are listed below in the descendi
 
 1. Automated option to uninstall AutoLab. This would ideally be an ansible package.    
 1. Single script for start/stop/restart the Autolab components on all machines.    
-1. Unit, integration, functional and load tests for autolab components.    
 1. Log support with various log-levels using [winston library](https://github.com/winstonjs/winston).
-1. Automated update script. The script would have option to uninstall AutoLab as well. Again, this would ideally be a deb package.    
+1. Automated update script. Again, this would ideally be an Ansible package.
+1. Provide support for multiple programming languages. Next languages to be supported are **C** / **CPP** / **Python**.        
 1. Have a separate module to detect and mitigate DoS attacks. This module acts as a application firewall for the AutoLab web application. Any DoS protection module must review the best practices of application firewalls. One of the requirements here would be to translate high-level administrator directives to low-level packet-level firewall filter rules.        
 1. Refactor the execution.sh script into template approach. Provide a webpage to administrator for composing changing parts of the execution.sh. The newly created execution.sh gets committed to the lab_author/lab# repository. By default, support unit testing strategy. We may also think about migration scripts in execution nodes to a javascript/python environment.
 1. Script to initialize course, instructor, students and projects for a course. The script can use GitLab API to complete this step.    
@@ -13,7 +13,6 @@ The desirable features for the AutoLab software are listed below in the descendi
 1. Integrate [GitLab runner](https://about.gitlab.com/gitlab-ci/) to replace the execution nodes.    
 1. Provide support for different testing strategies using testing libraries like JUnit, Mockito and Cucumber.    
 1. Right now, each test requires separate compilation and run. If all tests belong to JUnit, we can use/refactor [JUnit](https://github.com/junit-team/junit) and [JUnitParams](https://github.com/Pragmatists/JUnitParams) to complete testing much more quickly. See JUnit runners, theories and results classes/packages. They are enormously helpful in cutting down the Java testing time by at least 80%.
-1. Provide support for multiple programming languages. Next languages to be supported are **C** / **CPP** .    
 1. Select an architecture (either MVC) or microservices and refactor the code appropriately. Before refactoring the architecture, select appropriate ER model for the database and move to a lighter, scalable database than MySQL. While doing this, we need to keep in mind the need to distribute the execution node to the student. We also need to think about the possibility of refactoring load balancer into two sub-components: one is load balancer which can be taken care of by HAProxy and other is the controller which is application specific.
 1. Producing a signed and verifiable run-time tests for each lab would be of enormous use. In an ideal case, student / execution agent on the students' laptop should be able to download a signed jar file, securely execute the tests and export the results back to server.
 
