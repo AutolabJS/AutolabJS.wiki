@@ -1,28 +1,28 @@
-https://github.com/openHPI/codeocean    
+##Reference Architectures##
 http://web-cat.org/cta13     
 http://web-cat.org/    
 http://web-cat.org/group/web-cat    
+http://marmoset.cs.umd.edu/index.shtml    
+https://code.google.com/archive/p/marmoset/source/default/source    
+https://github.com/matale/marmoset    
+https://github.com/cs50    
+http://cs.harvard.edu/malan/sandbox50/readme.html    
+http://inginious.org/    
+https://mooshak.dcc.fc.up.pt/ (supports Java)    
+https://github.com/autolab/Autolab    
+http://www.autolabproject.com/    
+
+
+##Complementary Code Components##
+https://github.com/openHPI/codeocean    
 https://github.com/Coding/WebIDE, https://coding.net/    
 http://www.tutorialspoint.com/codingground.htm    
 https://github.com/c9    
 https://github.com/ajaxorg/ace    
 https://wiki.eclipse.org/Orion    
-    
-http://marmoset.cs.umd.edu/index.shtml    
-https://code.google.com/archive/p/marmoset/source/default/source    
-https://github.com/matale/marmoset    
-    
-https://github.com/cs50    
-http://cs.harvard.edu/malan/sandbox50/readme.html    
-
 http://cloudcoder.org/    
 https://github.com/cloudcoderdotorg/CloudCoder    
-
-http://inginious.org/    
-https://mooshak.dcc.fc.up.pt/ (supports Java)    
 https://about.gitlab.com/    
-https://github.com/autolab/Autolab    
-http://www.autolabproject.com/    
 http://alternativeto.net/software/gitlab/    
    
 ##Test Generators##
