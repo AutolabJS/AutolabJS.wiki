@@ -10,11 +10,12 @@ The desirable features for the AutoLab software are listed below in the descendi
 1. Script to initialize course, instructor, students and projects for a course. The script can use GitLab API to complete this step.    
 1. Subject submission to plagiarism check using [jplag](https://github.com/jplag/jplag).
 1. Security audit of the application.
-1. Integrate [GitLab runner](https://about.gitlab.com/gitlab-ci/) to replace the execution nodes.    
 1. Provide support for different testing strategies using testing libraries like JUnit, Mockito and Cucumber.    
 1. Right now, each test requires separate compilation and run. If all tests belong to JUnit, we can use/refactor [JUnit](https://github.com/junit-team/junit) and [JUnitParams](https://github.com/Pragmatists/JUnitParams) to complete testing much more quickly. See JUnit runners, theories and results classes/packages. They are enormously helpful in cutting down the Java testing time by at least 80%.
 1. Select an architecture (either MVC) or microservices and refactor the code appropriately. Before refactoring the architecture, select appropriate ER model for the database and move to a lighter, scalable database than MySQL. While doing this, we need to keep in mind the need to distribute the execution node to the student. We also need to think about the possibility of refactoring load balancer into two sub-components: one is load balancer which can be taken care of by HAProxy and other is the controller which is application specific.
-1. Producing a signed and verifiable run-time tests for each lab would be of enormous use. In an ideal case, student / execution agent on the students' laptop should be able to download a signed jar file, securely execute the tests and export the results back to server.
+1. An *orchestrator/agent* component in a computer that runs execution nodes. The orchestrator can create / start / stop / destroy the execution nodes on demand from load balancer.
+1. A portable *orchestrator/agent* component put on a live Linux distribution with a ready to run status. The security requirements must still be satisfied.
+
 
 # Date -- 10 August 2016     
 ## High priority bug fixes and enchancements-      
