@@ -7,7 +7,7 @@ List of tests to be implemented
 1. Use [artillery](https://artillery.io/) to perform load testing on all the application components.    
 1. Use [WebdriverIO](http://webdriver.io/) or an equivalent library for browser-based TDD and BDD testing.    
 1. Write/Modify the tests to run on the refactored code base.    
-
+1. Replicate and solve the serialization problem raised in [this issue](https://github.com/prasadtalasila/JavaAutolab/issues/19). 
 
 See this [post](http://blog.strafenet.com/2014/07/03/end-to-end-javascript-testing-is-easy-the-minimal-way-to-do-it/) by Chris. It puts all the tools together.
 
