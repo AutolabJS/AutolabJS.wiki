@@ -13,4 +13,5 @@
 + [Testing](https://github.com/prasadtalasila/JavaAutolab/wiki/Testing)
 
 ###Miscellaneous###
++ [Project Lessons](https://github.com/prasadtalasila/JavaAutolab/wiki/Project-Lessons)    
 + [References](https://github.com/prasadtalasila/JavaAutolab/wiki/References)    
