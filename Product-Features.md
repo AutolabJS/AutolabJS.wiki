@@ -9,4 +9,16 @@ A summary of project features are:
 1. On demand auto re-evaluation for instructors.
 1. Support for any unit / integration / functional testing strategies.
 
+Screenshots
+-----------
 A few screenshots of the project.
+
+###Main page###
+[[images/main_page.png]]
+
+###Evaluation Request###
+[[images/evaluation_request.png]]
+
+###Scoreboard###
+[[images/scoreboard.png]]
+
