@@ -30,9 +30,20 @@ https://randoop.github.io/randoop/
 http://www.evosuite.org/    
 [Stackoverflow comparison](http://stackoverflow.com/questions/2131935/automatic-generation-of-unit-tests-for-java)
    
-## Docker, Vagrant##
+## Docker, Vagrant, Ansible##
 http://stackoverflow.com/questions/16647069/should-i-use-vagrant-or-docker-for-creating-an-isolated-environment    
+https://www.vagrantup.com/docs/vagrantfile/ssh_settings.html    
+http://ermaker.github.io/blog/2015/11/18/change-insecure-key-to-my-own-key-on-vagrant.html    
 https://github.com/devert/vagrant-nodejs-app-starter    
+https://www.stavros.io/posts/example-provisioning-and-deployment-ansible/    
+https://www.vagrantup.com/docs/provisioning/ansible.html    
+http://stackoverflow.com/questions/30075461/how-do-i-add-my-own-public-key-to-vagrant-vm    
+https://blog.confirm.ch/deploying-ssl-private-keys-with-ansible/    
+http://docs.ansible.com/ansible/playbooks_vault.html    
+https://dantehranian.wordpress.com/2015/07/24/managing-secrets-with-ansible-vault-the-missing-guide-part-1-of-2/    
+https://github.com/fjsanpedro/vagrant-nodemaster    
+https://github.com/fjsanpedro/vagrant-node    
+https://github.com/catedrasaes-umu/vagrantweb/    
 
 
 ##Node##
