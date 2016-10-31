@@ -31,7 +31,9 @@ http://www.evosuite.org/
 [Stackoverflow comparison](http://stackoverflow.com/questions/2131935/automatic-generation-of-unit-tests-for-java)
    
 ## Docker, Vagrant##
-http://stackoverflow.com/questions/16647069/should-i-use-vagrant-or-docker-for-creating-an-isolated-environment
+http://stackoverflow.com/questions/16647069/should-i-use-vagrant-or-docker-for-creating-an-isolated-environment    
+https://github.com/devert/vagrant-nodejs-app-starter    
+
 
 ##Node##
 [process manager for node apps](https://github.com/keymetrics/pm2)
@@ -41,3 +43,10 @@ http://stackoverflow.com/questions/16647069/should-i-use-vagrant-or-docker-for-c
 [Mocha - Testing framework](https://mochajs.org/)    
 [Async](http://caolan.github.io/async/)    
 [HTTP request client](https://github.com/request/request)
+
+##Secure VMs##
+https://susestudio.com/    
+https://www.turnkeylinux.org/nodejs    
+https://alpinelinux.org/    
+https://clearlinux.org/    
+
