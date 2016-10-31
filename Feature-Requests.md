@@ -22,12 +22,10 @@ The desirable features for the AutoLab software are listed below in the descendi
 1. Automatic execution of main_server.js,load_balancer.js and execution_nodes.js when the container runs (by altering the init.d file).   
 1. Prevent concurrent submissions of the same code (Issue #19).       
       
-## Low priority bug fixes and enchancements-    
-1. NodeJS wrapper to create new course and get course details from the lab author.       
-1. On-commit evaluations (using Gitlab Webhooks / Gitlab Runners).      
+## Low priority bug fixes and enhancements-    
+1. NodeJS wrapper to complete the initial configuration at install time. Moodle installation setup is a good example to emulate here.           
+1. On-commit evaluations from command-line using one-step submission script.      
 1. After revaluation, storing the revaluation scores in the database and displaying the same on the scoreboard.    
-1. Use Grunt with Jenkins to automate the build process.      
-1. Write unit tests using mocha for Autolab.      
 1. Prevent repeated submissions of the same code.      
 1. Keep track of autolab services using [ELK Stack](http://logz.io/learn/complete-guide-elk-stack/).
 1. Package the application with a Vagrant box.  I think we can complement either of the approaches with a Vagrant template. The idea would be to give a Vagrant template similar to [Didit](https://github.com/maxg/didit) project, and let Ansible/Python packaging installer run inside the Vagrant VM. All the containers we are spawning can run in the Vagrant box. Since, we preallocate the memory to a vagrant virtualbox, all the containers get dedicated memory as well.
