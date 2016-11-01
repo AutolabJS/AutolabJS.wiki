@@ -62,6 +62,7 @@ Docker swarm mode will be useful in deploying execution nodes
 [Mocha - Testing framework](https://mochajs.org/)    
 [Async](http://caolan.github.io/async/)    
 [HTTP request client](https://github.com/request/request)
+[Delivery](https://www.npmjs.com/package/delivery) for file transfer to and from clients    
 
 ##Secure VMs##
 https://susestudio.com/    
