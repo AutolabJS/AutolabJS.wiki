@@ -63,6 +63,8 @@ Docker swarm mode will be useful in deploying execution nodes
 [Async](http://caolan.github.io/async/)    
 [HTTP request client](https://github.com/request/request)
 [Delivery](https://www.npmjs.com/package/delivery) for file transfer to and from clients    
+[forever](https://www.npmjs.com/package/forever) node.js library    
+[Top Node Packages](https://colorlib.com/wp/npm-packages-node-js/)    
 
 ##Secure VMs##
 https://susestudio.com/    
