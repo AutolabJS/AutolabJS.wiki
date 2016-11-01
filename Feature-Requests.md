@@ -5,6 +5,7 @@ The desirable features for the AutoLab software are listed below in the descendi
 1. Log support with various log-levels using [winston library](https://github.com/winstonjs/winston).
 1. Automated update script. Again, this would ideally be an Ansible package.
 1. Provide support for multiple programming languages. Next languages to be supported are **C** / **CPP** / **Python**.        
+1. Transfer the _stdout_ and _stderr_ streams to the web browser along with the evaluation results. The simplest kind of transfer would be to perform base64 encoding of both the files and embed the result as two additional fields in json evaluation response.    
 1. Have a separate module to detect and mitigate DoS attacks. This module acts as a application firewall for the AutoLab web application. Any DoS protection module must review the best practices of application firewalls. One of the requirements here would be to translate high-level administrator directives to low-level packet-level firewall filter rules.        
 1. Refactor the execution.sh script into template approach. Provide a webpage to administrator for composing changing parts of the execution.sh. The newly created execution.sh gets committed to the lab_author/lab# repository. By default, support unit testing strategy. We may also think about migration scripts in execution nodes to a javascript/python environment.
 1. Script to initialize course, instructor, students and projects for a course. The script can use GitLab API to complete this step.    
