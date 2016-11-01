@@ -1,7 +1,7 @@
 The desirable features for the AutoLab software are listed below in the descending order of priority.    
 
 1. Automated option to uninstall AutoLab. This would ideally be an ansible package.    
-1. Single script for start/stop/restart the Autolab components on all machines.    
+1. Single script for start/stop/restart the Autolab components on all machines. [CS50 approach](https://github.com/cs50/server/blob/master/Makefile) approach seems good and worth emulating.   
 1. Log support with various log-levels using [winston library](https://github.com/winstonjs/winston).
 1. Automated update script. Again, this would ideally be an Ansible package.
 1. Provide support for multiple programming languages. Next languages to be supported are **C** / **CPP** / **Python**.        
@@ -46,6 +46,8 @@ Submission script does the following:
 1. latest commit is pulled from gitlab remote; thus logs become available to user
 1. ajax reply is shown to user in nice format
 
+####references####
+CS50 approach - [Ruby RPM](http://mirror.cs50.net/submit50/), [Shell script](https://github.com/cs50/submit50)    
 
 
 
