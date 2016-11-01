@@ -5,7 +5,7 @@ Right now, the architecture of CS50 course software is best illustrated using th
 
 [[images/cs50-architecture.png]]
 
-
+On the server side, the crucial components are *CS50 Sandbox* which also contains *CS50 Check* component. Both *CS50 Sandbox* and *CS50 Check* provide REST API for interaction. CS50 Sandbox is responsible for executing user code in a temporary sandbox. User code is sent to the sandbox via a JSON HTTP request and a request for evaluation is submitted. The Sandbox setups temporary root permissions, sets limits on resource usage with the help of security enhanced Linux module (see strace, seunshare, pam_limits). CS50 check runs a series of tests on the sandboxed code. The tests themselves are specified in json file as a set of chained tests with strict ordering. If test1 precedes test2 in order, then test1 must pass before test2 can be applied. This chaining has been implemented using javascript call backs.
 
 
 ####CS50 References####
