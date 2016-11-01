@@ -14,7 +14,6 @@ http://www.autolabproject.com/
 
 
 ##Complementary Code Components##
-Install gedit plug-ins; enable sidebar and bottom bar (commandline terminal)    
 https://github.com/openHPI/codeocean    
 https://github.com/Coding/WebIDE, https://coding.net/    
 http://www.tutorialspoint.com/codingground.htm    
@@ -69,3 +68,6 @@ https://www.turnkeylinux.org/nodejs
 https://alpinelinux.org/    
 https://clearlinux.org/    
 
+##Useful Tools##
+[Teamviewer](https://www.teamviewer.com/en/download/linux/) for remote help during labs and office hours    
+Install gedit plug-ins; enable sidebar and bottom bar (commandline terminal)    
