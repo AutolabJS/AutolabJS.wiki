@@ -38,6 +38,7 @@ http://www.evosuite.org/
 [Stackoverflow comparison](http://stackoverflow.com/questions/2131935/automatic-generation-of-unit-tests-for-java)
    
 ## Docker, Vagrant, Ansible##
+https://docs.docker.com/engine/reference/commandline/    
 http://stackoverflow.com/questions/16647069/should-i-use-vagrant-or-docker-for-creating-an-isolated-environment    
 https://www.vagrantup.com/docs/vagrantfile/ssh_settings.html    
 http://ermaker.github.io/blog/2015/11/18/change-insecure-key-to-my-own-key-on-vagrant.html    
@@ -51,7 +52,7 @@ https://dantehranian.wordpress.com/2015/07/24/managing-secrets-with-ansible-vaul
 https://github.com/fjsanpedro/vagrant-nodemaster    
 https://github.com/fjsanpedro/vagrant-node    
 https://github.com/catedrasaes-umu/vagrantweb/    
-
+Docker swarm mode will be useful in deploying execution nodes
 
 ##Node##
 [process manager for node apps](https://github.com/keymetrics/pm2)
