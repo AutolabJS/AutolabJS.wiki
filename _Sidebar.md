@@ -9,8 +9,9 @@
 ###Design Documentation###
 + [Product Features](https://github.com/prasadtalasila/JavaAutolab/wiki/Product-Features)    
 + [Feature Requests](https://github.com/prasadtalasila/JavaAutolab/wiki/Feature-Requests)
-+ [Architecture](https://github.com/prasadtalasila/JavaAutolab/wiki/Application-Architecture)   
 + [Testing](https://github.com/prasadtalasila/JavaAutolab/wiki/Testing)
++ [Architecture](https://github.com/prasadtalasila/JavaAutolab/wiki/Application-Architecture)   
++ [Research Survey](https://github.com/prasadtalasila/JavaAutolab/wiki/Research-Survey)    
 
 ###Miscellaneous###
 + [Project Lessons](https://github.com/prasadtalasila/JavaAutolab/wiki/Project-Lessons)    
