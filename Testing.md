@@ -8,6 +8,11 @@ List of tests to be implemented
 1. Use [WebdriverIO](http://webdriver.io/) or an equivalent library for browser-based TDD and BDD testing.    
 1. Write/Modify the tests to run on the refactored code base.    
 1. Replicate and solve the serialization problem raised in [this issue](https://github.com/prasadtalasila/JavaAutolab/issues/19). 
+1. Load / stress testing
+1. Use OverlayFS for Docker containers
+1. Containers have problems with files containing non-ascii characters. The reasons need to be known.
+1. After every evaluation in an execution node, the *results/* directory need to be committed back to the student repository.
+
 
 See this [post](http://blog.strafenet.com/2014/07/03/end-to-end-javascript-testing-is-easy-the-minimal-way-to-do-it/) by Chris. It puts all the tools together.
 
