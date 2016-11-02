@@ -14,5 +14,6 @@
 + [Research Survey](https://github.com/prasadtalasila/JavaAutolab/wiki/Research-Survey)    
 
 ###Miscellaneous###
++ [Coding Standards](https://github.com/prasadtalasila/JavaAutolab/wiki/Coding-Standards)
 + [Project Lessons](https://github.com/prasadtalasila/JavaAutolab/wiki/Project-Lessons)    
 + [References](https://github.com/prasadtalasila/JavaAutolab/wiki/References)    
