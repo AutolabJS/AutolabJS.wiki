@@ -72,6 +72,10 @@ https://www.turnkeylinux.org/nodejs
 https://alpinelinux.org/    
 https://clearlinux.org/    
 
+
+##Java Libraries##
+[List of open source Java tools / libraries](https://java-source.net/), see [Code Analyzers](https://java-source.net/open-source/code-analyzers), [Code Beautifiers](https://java-source.net/open-source/code-beautifiers), [Code Coverage Tools](https://java-source.net/open-source/code-coverage), [Profilers](https://java-source.net/open-source/profilers)    
+
 ##Useful Tools##
 [Teamviewer](https://www.teamviewer.com/en/download/linux/) for remote help during labs and office hours    
 Install gedit plug-ins; enable sidebar and bottom bar (commandline terminal)    
