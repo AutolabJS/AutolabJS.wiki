@@ -1,11 +1,8 @@
 The desirable features for the AutoLab software are listed below in the descending order of priority.    
 
-1. Automated option to uninstall AutoLab. This would ideally be an ansible package.    
 1. Single script for start/stop/restart the Autolab components on all machines. [CS50 approach](https://github.com/cs50/server/blob/master/Makefile) approach is not as flexible as shell script. We will use shell script for doing this.       
-1. Add _time of submission_ column to scoreboard.    
-1. Transfer the _stdout_ and _stderr_ streams / log.txt file to the web browser along with the evaluation results. The simplest kind of transfer would be to perform base64 encoding of both the files and embed the result as two additional fields in json evaluation response. Please see [issue #32](https://github.com/prasadtalasila/JavaAutolab/issues/32).    
+1. Add _time of submission_ column to scoreboard.      
 1. Provision for explicit specification of author solutions repository. See [issue #46](https://github.com/prasadtalasila/JavaAutolab/issues/46).
-1. Provide support for multiple programming languages. Next languages to be supported are **C** / **CPP** / **Python**.        
 1. Use ORM module in load balancer to interact with DB. A good use of ORM module would also protect the software against SQL injection attacks. See Sequelize.js.
 1. Log support with various log-levels using [winston library](https://github.com/winstonjs/winston).
 1. Provision for environment variables where ever needed. No hard coding of filenames. Even magic constants, if any, will become environment variables.
