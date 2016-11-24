@@ -1,11 +1,14 @@
 A summary of project features are:
 
-1. Auto-evaluation support for Java programming labs.
+1. Auto-evaluation support for programming labs.
+1. Support for multiple languages. The languages supported are: C, C++, Java, Python.
 1. Automated score board listing maximum marks for each of students.
 1. Uses Gitlab to provide *git* version control to students.
 1. Uses Docker containers to separate the Autolab components.
 1. On demand auto re-evaluation for instructors.
-1. Support for any unit / integration / functional testing strategies.
+1. Support for unit / integration / functional testing strategies.
+1. Ansible-based auto configuration and installation procedure.
+
 
 Screenshots
 -----------
