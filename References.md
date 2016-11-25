@@ -56,15 +56,36 @@ Docker swarm mode will be useful in deploying execution nodes
 
 ##Node##
 [process manager for node apps](https://github.com/keymetrics/pm2)
+[Node.js tutorial](https://www.tutorialspoint.com/nodejs/index.htm)    
+
 
 ##JS Libraries##
-[Grunt - Task Runner](http://gruntjs.com/)    
-[Mocha - Testing framework](https://mochajs.org/)    
+[Commander - commandline interfaces in node.js](https://github.com/tj/commander.js)    
+[Node.js REPL module](https://nodejs.org/api/repl.html)    
+[Shelljs - portable UNIX shell in JS](https://www.npmjs.com/package/shelljs)    
+[execa - child process mgmt](https://www.npmjs.com/package/execa)    
+[Nesh - Node.js interactive shell](http://danielgtaylor.github.io/nesh/)    
+[nitro - file and shell utils](https://github.com/nitrojs/nitro)    
+[pm2 - process manager](https://github.com/Unitech/pm2)    
+[lodash](https://lodash.com/) - functional programming library; successor to [underscore](http://underscorejs.org/), see [lodash review](http://kitcambridge.be/blog/say-hello-to-lo-dash/), [lodash documentation](https://github.com/lodash/lodash/wiki/Resources)    
+[express-session](https://github.com/expressjs/session) - session manager for express.js server    
+[forever](https://www.npmjs.com/package/forever) node.js library    
+[chalk - colored text on terminal](https://www.npmjs.com/package/chalk)    
+[karma](http://karma-runner.github.io/1.0/index.html) - test runner; wrapper around Mocha    
+[Mocha - unit testing framework](https://mochajs.org/)    
+[chai - assertion library](http://chaijs.com/)    
+[node logging basics](https://www.loggly.com/ultimate-guide/node-logging-basics/), [log libraries comparison](https://www.loggly.com/blog/a-benchmark-of-five-node-js-logging-libraries/)    
+[winston](https://github.com/winstonjs/winston) - multi-transport logger    
+[express-winston](https://github.com/bithavoc/express-winston) - winston logger for express server    
+[morgan - HTTP request logger](https://www.npmjs.com/package/morgan)    
 [Async](http://caolan.github.io/async/)    
 [HTTP request client](https://github.com/request/request)
 [Delivery](https://www.npmjs.com/package/delivery) for file transfer to and from clients    
-[forever](https://www.npmjs.com/package/forever) node.js library    
+[yargs - option parser](http://yargs.js.org/)    
 [Top Node Packages](https://colorlib.com/wp/npm-packages-node-js/)    
+[Most admired npm packages](https://www.npmjs.com/browse/star)    
+[npmtrends](http://www.npmtrends.com/) - package popularity comparator    
+
 
 ##Secure VMs##
 https://susestudio.com/    
