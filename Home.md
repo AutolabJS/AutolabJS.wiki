@@ -8,4 +8,4 @@ Want to contribute?, you are highly welcome. But, please follow the [coding stan
 ##Contributors##
 This project benefited from contributions of the following developers. The names are given in alphabetical order.
 
-Gaurav Narula, [Prasad Talasila](http://prasad.talasila.in), [Rajat Agarwal](http://rajatagarwal.me/), Tejas Sangol
+[Gaurav Narula](https://gnarula.com/), [Prasad Talasila](http://prasad.talasila.in), [Rajat Agarwal](http://rajatagarwal.me/), Tejas Sangol
