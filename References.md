@@ -53,6 +53,7 @@ https://dantehranian.wordpress.com/2015/07/24/managing-secrets-with-ansible-vaul
 https://github.com/fjsanpedro/vagrant-nodemaster    
 https://github.com/fjsanpedro/vagrant-node    
 https://github.com/catedrasaes-umu/vagrantweb/    
+https://about.gitlab.com/2016/04/11/tutorial-securing-your-gitlab-pages-with-tls-and-letsencrypt/    
 Docker swarm mode will be useful in deploying execution nodes
 
 ##Node##
