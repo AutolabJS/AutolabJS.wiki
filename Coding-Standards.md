@@ -1,6 +1,7 @@
 Adherence to the following coding standards would be good.
 
 1. What counts finally are the **Tested Features in Use**. 
+1. Three values of any software are: features, simple design and feedback. Testing is the only way to simplify the design. So consider improvement in all the three values.    
 1. Adherence to java script coding standards as prescribed by Java Script : The Good Parts, [Douglas Crockford](http://javascript.crockford.com/)    
 Before each commit, a committer runs [JSHint](http://jshint.com/docs/cli/), [JSLint](http://jslint.com/function.html) and [JSLint Errors](http://jslinterrors.com/) on the code-base and fixes all the error and warning messages.
 1. Creation and adherence to coding standard checklist. At the moment, we are following the [project checklist](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-170-software-studio-spring-2013/projects/MIT6_170S13_proj-chklst.pdf) from MIT course, [6.170 Software Studio](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-170-software-studio-spring-2013/index.htm)
