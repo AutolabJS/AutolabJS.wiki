@@ -53,7 +53,7 @@ Submission script does the following:
 
 ####references####
 CS50 approach - [Ruby RPM](http://mirror.cs50.net/submit50/), [Shell script](https://github.com/cs50/submit50)    
-
+[Similar work](https://www.sitepoint.com/javascript-command-line-interface-cli-node-js/) by Lukas White    
 
 
 # Date -- 1 September 2016     
