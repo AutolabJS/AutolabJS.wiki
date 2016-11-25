@@ -16,3 +16,4 @@ Before each commit, a committer runs [JSHint](http://jshint.com/docs/cli/), [JSL
 1. [Agile Manifesto](http://agilemanifesto.org/principles.html)    
 1. [Software project best practices checklist](https://kkovacs.eu/software-project-best-practices-checklist), Kristóf KOVÁCS
 1. Development process - [Mike Perks @ IBM](http://www.ibm.com/developerworks/websphere/library/techarticles/0306_perks/perks2.html)     
+1. [An introduction to Agile Software Development](https://www.youtube.com/watch?v=oT-5eIsRixA) - JB Rainsberger
