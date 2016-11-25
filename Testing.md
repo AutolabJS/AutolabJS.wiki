@@ -15,7 +15,7 @@ List of tests to be implemented
 1. Containers have problems with files containing non-ascii characters. The reasons need to be known.
 
 
-See this [post](http://blog.strafenet.com/2014/07/03/end-to-end-javascript-testing-is-easy-the-minimal-way-to-do-it/) by Chris. It puts all the tools together.
+See this [post](http://blog.strafenet.com/2014/07/03/end-to-end-javascript-testing-is-easy-the-minimal-way-to-do-it/) by Chris. It puts all the tools together. Another [comprehensive post](https://www.codementor.io/javascript/tutorial/javascript-testing-framework-comparison-jasmine-vs-mocha) by David Tang.
 
 
 ###References
@@ -24,3 +24,7 @@ https://www.keithcirkel.co.uk/why-we-should-stop-using-grunt/
 https://www.keithcirkel.co.uk/how-to-use-npm-as-a-build-tool/    
 https://www.npmjs.com/browse/keyword/load%20test    
 https://www.npmjs.com/package/karma    
+http://thejsguy.com/2015/01/12/jasmine-vs-mocha-chai-and-sinon.html    
+https://www.codementor.io/nodejs/tutorial/unit-testing-nodejs-tdd-mocha-sinon    
+https://www.codementor.io/nodejs/tutorial/unit-testing-tdd-node-js-nockjs-part-2    
+http://thejsguy.com/2015/02/28/end-to-end-testing-with-phantomsjs-and-casperjs.html    
