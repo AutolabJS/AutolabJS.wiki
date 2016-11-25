@@ -74,10 +74,12 @@ Docker swarm mode will be useful in deploying execution nodes
 [karma](http://karma-runner.github.io/1.0/index.html) - test runner; wrapper around Mocha    
 [Mocha - unit testing framework](https://mochajs.org/)    
 [chai - assertion library](http://chaijs.com/)    
+mocking libraries - [jsmockito](http://jsmockito.org/), [sinon](http://sinonjs.org/), [mock-socket](https://github.com/thoov/mock-socket)    
 [node logging basics](https://www.loggly.com/ultimate-guide/node-logging-basics/), [log libraries comparison](https://www.loggly.com/blog/a-benchmark-of-five-node-js-logging-libraries/)    
 [winston](https://github.com/winstonjs/winston) - multi-transport logger    
 [express-winston](https://github.com/bithavoc/express-winston) - winston logger for express server    
 [morgan - HTTP request logger](https://www.npmjs.com/package/morgan)    
+[dotenv](https://github.com/motdotla/dotenv), [dotenv-safe](https://github.com/rolodato/dotenv-safe) - load environment variables from config file    
 [Async](http://caolan.github.io/async/)    
 [HTTP request client](https://github.com/request/request)
 [Delivery](https://www.npmjs.com/package/delivery) for file transfer to and from clients    
