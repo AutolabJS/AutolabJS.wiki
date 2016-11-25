@@ -27,7 +27,8 @@ http://cloudcoder.org/
 https://github.com/cloudcoderdotorg/CloudCoder    
 https://about.gitlab.com/    
 http://alternativeto.net/software/gitlab/    
-https://github.com/turnkeylinux-apps    
+https://github.com/turnkeylinux-apps        
+[libsodium](https://github.com/jedisct1/libsodium), [sodium announcement](https://blog.opendns.com/2013/03/06/announcing-sodium-a-new-cryptographic-library/)    
 
 
 
@@ -61,10 +62,17 @@ Docker swarm mode will be useful in deploying execution nodes
 
 ##JS Libraries##
 [Commander - commandline interfaces in node.js](https://github.com/tj/commander.js)    
+[inquirer](https://github.com/sboudrias/Inquirer.js) - A collection of common interactive command line user interfaces.    
 [Node.js REPL module](https://nodejs.org/api/repl.html)    
 [Shelljs - portable UNIX shell in JS](https://www.npmjs.com/package/shelljs)    
 [execa - child process mgmt](https://www.npmjs.com/package/execa)    
 [Nesh - Node.js interactive shell](http://danielgtaylor.github.io/nesh/)    
+[liftoff](https://github.com/js-cli/js-liftoff) - Launch your command line tool with ease.    
+[history](Manage session history with JavaScript) - Manage session history with javascript    
+[simple-git](https://github.com/steveukx/git-js) - light weight interface for running git commands in any node.js application.    
+[gitlab])(https://github.com/repo-utils/gitlab) - Gitlab nodejs API Client; not an npm package    
+gitlab - [npm](https://www.npmjs.com/package/gitlab), [code](https://github.com/node-gitlab/node-gitlab)  gitlab api nodejs library    
+[cli-gitlab](https://github.com/mdsb100/cli-gitlab) - a GitLab CLI library; *can learn much from this library code base*    
 [nitro - file and shell utils](https://github.com/nitrojs/nitro)    
 [pm2 - process manager](https://github.com/Unitech/pm2)    
 [lodash](https://lodash.com/) - functional programming library; successor to [underscore](http://underscorejs.org/), see [lodash review](http://kitcambridge.be/blog/say-hello-to-lo-dash/), [lodash documentation](https://github.com/lodash/lodash/wiki/Resources)    
@@ -74,16 +82,26 @@ Docker swarm mode will be useful in deploying execution nodes
 [karma](http://karma-runner.github.io/1.0/index.html) - test runner; wrapper around Mocha    
 [Mocha - unit testing framework](https://mochajs.org/)    
 [chai - assertion library](http://chaijs.com/)    
-mocking libraries - [jsmockito](http://jsmockito.org/), [sinon](http://sinonjs.org/), [mock-socket](https://github.com/thoov/mock-socket)    
+mocking libraries - [jsmockito](http://jsmockito.org/), [sinon](http://sinonjs.org/), [mock-socket](https://github.com/thoov/mock-socket), [nock](https://github.com/node-nock/nock), [json-server](https://github.com/typicode/json-server)    
+[phantomjs](http://phantomjs.org/) - headless webkit based browser    
+[casperjs](http://casperjs.org/) - junit-like wrapper around phantomjs    
+[selenium server](http://www.seleniumhq.org/) - real browser automation tool    
+[webdriverIO](http://webdriver.io/) - selenium driver for nodejs    
+cucumber [github](https://github.com/cucumber/cucumber-js) [website](https://cucumber.io/) - BDD tests written in plain english    
 [node logging basics](https://www.loggly.com/ultimate-guide/node-logging-basics/), [log libraries comparison](https://www.loggly.com/blog/a-benchmark-of-five-node-js-logging-libraries/)    
 [winston](https://github.com/winstonjs/winston) - multi-transport logger    
 [express-winston](https://github.com/bithavoc/express-winston) - winston logger for express server    
 [morgan - HTTP request logger](https://www.npmjs.com/package/morgan)    
+[sequelize](http://docs.sequelizejs.com/en/v3/) - ORM library    
 [dotenv](https://github.com/motdotla/dotenv), [dotenv-safe](https://github.com/rolodato/dotenv-safe) - load environment variables from config file    
+[crypto-js](https://github.com/brix/crypto-js) - javascript library of crypto standards    
+[node-sodium](https://github.com/paixaop/node-sodium), [libsodium](https://github.com/jedisct1/libsodium.js) - nodejs wrappers for NaCl library    
+[validator.js](https://github.com/chriso/validator.js) - input validation library    
 [Async](http://caolan.github.io/async/)    
 [HTTP request client](https://github.com/request/request)
 [Delivery](https://www.npmjs.com/package/delivery) for file transfer to and from clients    
 [yargs - option parser](http://yargs.js.org/)    
+[Flightplan](https://github.com/pstadler/flightplan) - Run sequences of shell commands against local and remote hosts. Flightplan is a node.js library for streamlining application deployment or systems administration tasks.    
 [Top Node Packages](https://colorlib.com/wp/npm-packages-node-js/)    
 [Most admired npm packages](https://www.npmjs.com/browse/star)    
 [npmtrends](http://www.npmtrends.com/) - package popularity comparator    
