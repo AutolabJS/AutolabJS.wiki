@@ -12,5 +12,6 @@ Before each commit, a committer runs [JSHint](http://jshint.com/docs/cli/), [JSL
 1. [Measuring Agile Projects Using Running Tested Features Metrics](https://www.scrumalliance.org/community/articles/2016/august/measuring-agile-projects-using-running-tested-feat), Priyanjana Deb and Abhik Datta
 1. [The Joel Test: 12 steps to Better Code](http://www.joelonsoftware.com/articles/fog0000000043.html), Joel Spolsky    
 1. [Twelve-factor apps](https://12factor.net/)    
+1. [Agile Manifesto](http://agilemanifesto.org/principles.html)    
 1. [Software project best practices checklist](https://kkovacs.eu/software-project-best-practices-checklist), Kristóf KOVÁCS
 1. Development process - [Mike Perks @ IBM](http://www.ibm.com/developerworks/websphere/library/techarticles/0306_perks/perks2.html)     
