@@ -11,6 +11,7 @@
 + [Feature Requests](https://github.com/prasadtalasila/JavaAutolab/wiki/Feature-Requests)
 + [Testing](https://github.com/prasadtalasila/JavaAutolab/wiki/Testing)
 + [Architecture](https://github.com/prasadtalasila/JavaAutolab/wiki/Application-Architecture)   
++ [Design Notes](https://github.com/prasadtalasila/JavaAutolab/wiki/Design-Notes)   
 + [Research Survey](https://github.com/prasadtalasila/JavaAutolab/wiki/Research-Survey)    
 
 ###Miscellaneous###
