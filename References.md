@@ -11,7 +11,12 @@ http://inginious.org/
 https://mooshak.dcc.fc.up.pt/ (supports Java)    
 https://github.com/autolab/Autolab    
 http://www.autolabproject.com/    
-
+http://etherpad.org/    
+MIT tools:    
+&nbsp;&nbsp;&nbsp;&nbsp;didit - [github](https://github.com/maxg/didit), [web](http://maxg.github.io/didit/) a classroom continuous build server    
+&nbsp;&nbsp;&nbsp;&nbsp;collabode - [github](https://github.com/uid/collabode), [web](http://groups.csail.mit.edu/uid/collabode/) Collabode is a web-based Java IDE for close, synchronous collaboration between programmers.    
+&nbsp;&nbsp;&nbsp;&nbsp;caesar - [github](https://github.com/uid/caesar-web) Collaborative code review    
+ 
 
 ##Complementary Code Components##
 https://github.com/openHPI/codeocean    
