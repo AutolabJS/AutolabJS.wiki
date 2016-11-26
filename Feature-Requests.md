@@ -13,6 +13,7 @@ The desirable features for the AutoLab software are listed below in the descendi
 1. Change the encryption library to libsodium (NaCl). All communication between web application / load balancer / execution nodes must be using symmetric session key.
 1. Script to initialize course, instructor, students and projects for a course. The script can use GitLab API to complete this step.    
 1. Add valid SSL certificates from [letsencrypt](https://letsencrypt.org/).    
+1. The email integration can make the GitLab setup work better. Please see the documentation [here](http://docs.gitlab.com/omnibus/settings/smtp.html).    
 1. Subnet access control restriction for each lab.    
 1. Access logs at one place for both web application / client front end and gitlab.    
 1. Subject submission to plagiarism check using [jplag](https://github.com/jplag/jplag).
