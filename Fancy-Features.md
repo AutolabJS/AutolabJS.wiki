@@ -1,0 +1,32 @@
+The following features would be nice to have, but are not a high priority right now.
+
+
+1. Fast submission procedure:    
+People were either slowed down by the two-step submission procedure or because of unavailability of logs. There could be multiple ways to make the submission faster:    
+    1. Parallelization:    
+    We could pursue the idea of dynamically changing the number of execution nodes. Also, we could look at evaluating the test cases in a submission in parallel (on a single or multiple nodes) and then aggregating the results.
+
+    1. Online in-browser IDE    
+    This could really useful in solving directory structure based problems and would help people who don't want version control modify and submit code faster. We would need to add support for multiple tabs for multiple files - like in standard text editors. Interestingly, HackerRank also allows in-browser version control. The backend of this submission can be over GitLab.
+
+    1. Auto-commit and evaluate request script on the client side
+
+    1. BlueJ / Eclipse plugin:    
+    This would involve some more work but would help in submission without leaving the coding window. I guess this can be an add-on over the evaluate script on the client-side.
+
+    1. Event listener on GitLab:    
+    Auto-evaluate on receiving a commit on GitLab. Not in the best spirit of version control though.
+
+
+1. Submitting in pair-programming:
+    Both students should be able to submit together. Although this is possible using Git, making the feature more explicit enhances the user-experience.
+
+1. Scoreboard and Statistics:
+I guess we should add names (a feature request) on the scoreboard and also a feature to turn the scoreboard off if the instructor wants. Another interesting and engaging feature would be to add statistics for a lab and across labs in a course - not only the average marks, but also total across labs, the number of submissions by a user, average completion time and other such things. We have all the data and creating views should be easy enough.  
+
+1. Misc:
+    1. In-built plagiarism checker.    
+    1. Minor UI fixes - back button takes you out of Autolab.    
+    1. Accepting submission requests from non-existing usernames - I'm not sure if this bug has been fixed.   
+
+
