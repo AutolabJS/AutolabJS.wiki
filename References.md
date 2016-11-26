@@ -126,3 +126,4 @@ https://clearlinux.org/
 ##Useful Tools##
 [Teamviewer](https://www.teamviewer.com/en/download/linux/) for remote help during labs and office hours    
 Install gedit plug-ins; enable sidebar and bottom bar (commandline terminal)    
+[GitHub markdown help](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)    
