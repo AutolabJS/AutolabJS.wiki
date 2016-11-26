@@ -2,3 +2,41 @@
 ###Secure Execution###
 We must strive to undertake secure execution of user code with bare minimal privileges. We initially thought of containers as a cost effective way of achieving the effect. The idea is to create a container in advance, keep the container running in anticipation of user request. Once an evaluation request comes, the user files are copied into the container via mapped volumes, evaluated inside the container, and the results are left in the mapped volume itself. At the end of the evaluation work, the container is stopped and deleted. Done this way, one users code evaluation has no way of influencing subsequent code evaluations. We can take advantage of Docker API and wrapper clients to perform the fast life cycle management of containers.
 
+The overall code isolation should be better than achieved by SELinux-based user jail method used by CS50 check component.
+
+###Resource Usage Statistics###
+In order to be truly useful to algorithms courses, the execution node must collect the resource usage statistics of the user code after completion of evaluation.
+
+
+##Load Balancer##
+
+###Refactor Load Balancer###
+The load balancer can be broken down into 2 conponents(LB1 and LB2) . One would handle communications with the main server, mysql and execution nodes.
+The second would schedule the process and dynamically change the number of execution nodes.
+
+Assumptions when devising a mechanism for addition/removal of nodes -   
+
+1. The amount of time taken for execution of one submission is 5 seconds.
+2. Out of all the pending jobs, each node gets a maximum of 5 submissions to execute.
+3. Hence the maximum waiting time for each submission is 25 seconds.
+
+The second component of the load balancer will have an array of unused ports from 8081 to 8181 from which the new nodes will be attached, one node_queue, array with all the available nodes and job_queue, array with all the pending jobs.
+
+1. When LB1 recieves from the main server, forwards the request to LB2 as per the following algorithm:-    
+`    if node is available : `    
+     &nbsp;&nbsp;&nbsp;&nbsp;   `send the job with the scheduled node to LB1`    
+    `else if number_of_jobs >= number_of_nodes*5 :`    
+     &nbsp;&nbsp;&nbsp;&nbsp;   `create a new node, send the job with the new node to LB1`    
+    `else : `    
+     &nbsp;&nbsp;&nbsp;&nbsp;   `wait for a node to complete execution.`    
+
+2. When LB1 receives a submission from one of the nodes, it forwards the score to the main server, and appends the database. The node details are sent to LB2 -    
+`    if number_of_nodes*5 >= number_of_jobs :`    
+     &nbsp;&nbsp;&nbsp;&nbsp;   `remove node`    
+    `else :`    
+     &nbsp;&nbsp;&nbsp;&nbsp;   `if job is pending :`    
+           &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `send the job with the node_details to LB1 for execution`    
+        &nbsp;&nbsp;&nbsp;&nbsp; `else :`    
+             &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `add node to queue`    
+
+
