@@ -8,6 +8,7 @@ The desirable features for the AutoLab software are listed below in the descendi
 1. Provision for environment variables where ever needed. No hard coding of filenames. Even magic constants, if any, will become environment variables.
 1. Automated update script. Again, this would ideally be an Ansible package.
 1. _commit hash_ column in scoreboard. The scoreboard would also have title showing the lab name.
+1. Document source code using [jsdoc](http://usejsdoc.org/).
 1. Refactor the execution.sh script into template approach. Provide a webpage to administrator for composing changing parts of the execution.sh. The newly created execution.sh gets committed to the lab_author/lab# repository. By default, support unit testing strategy. We may also think about migration scripts in execution nodes to a javascript/python environment.
 1. Refactor load balancer into two sub-components. One is responsible for communication with other components. Another one is responsible for scheduling and dynamic provisioning of execution nodes. [See issue #35](https://github.com/prasadtalasila/JavaAutolab/issues/35).
 1. Change the encryption library to libsodium (NaCl). All communication between web application / load balancer / execution nodes must be using symmetric session key.
