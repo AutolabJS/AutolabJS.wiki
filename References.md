@@ -46,6 +46,7 @@ http://www.evosuite.org/
    
 ## Docker, Vagrant, Ansible##
 https://docs.docker.com/engine/reference/commandline/    
+[Docker Remote API](https://docs.docker.com/engine/reference/api/docker_remote_api/) - helpful for lifecycle management of docker containers    
 http://stackoverflow.com/questions/16647069/should-i-use-vagrant-or-docker-for-creating-an-isolated-environment    
 https://www.vagrantup.com/docs/vagrantfile/ssh_settings.html    
 http://ermaker.github.io/blog/2015/11/18/change-insecure-key-to-my-own-key-on-vagrant.html    
@@ -102,6 +103,8 @@ cucumber [github](https://github.com/cucumber/cucumber-js) [website](https://cuc
 [dotenv](https://github.com/motdotla/dotenv), [dotenv-safe](https://github.com/rolodato/dotenv-safe) - load environment variables from config file    
 [crypto-js](https://github.com/brix/crypto-js) - javascript library of crypto standards    
 [node-sodium](https://github.com/paixaop/node-sodium), [libsodium](https://github.com/jedisct1/libsodium.js) - nodejs wrappers for NaCl library    
+[jsdoc](http://usejsdoc.org/) - Javascript documentation generator    
+[Comparison of documentation tools](http://www.fusioncharts.com/blog/2013/12/jsdoc-vs-yuidoc-vs-doxx-vs-docco-choosing-a-javascript-documentation-generator/)    
 [validator.js](https://github.com/chriso/validator.js) - input validation library    
 [Async](http://caolan.github.io/async/)    
 [HTTP request client](https://github.com/request/request)
