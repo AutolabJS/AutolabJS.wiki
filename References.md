@@ -121,7 +121,10 @@ https://susestudio.com/
 https://www.turnkeylinux.org/nodejs    
 https://alpinelinux.org/    
 https://clearlinux.org/    
-
+[Secure Remote Password](http://srp.stanford.edu/) - key negotiation from password, SRP6a is the latest version    
+[RFC5054](https://tools.ietf.org/html/rfc5054) - Using the Secure Remote Password (SRP) Protocol for TLS Authentication    
+Also see chapter 14 of Cyptography Engineering, Bruce Schneier et al., 2010.    
+Stanford Javascript Crypto Library - [website](http://bitwiseshiftleft.github.io/sjcl/), [github](https://github.com/bitwiseshiftleft/sjcl), [paper](http://bitwiseshiftleft.github.io/sjcl/acsac.pdf)    
 
 ##Java Libraries##
 [List of open source Java tools / libraries](https://java-source.net/), see [Code Analyzers](https://java-source.net/open-source/code-analyzers), [Code Beautifiers](https://java-source.net/open-source/code-beautifiers), [Code Coverage Tools](https://java-source.net/open-source/code-coverage), [Profilers](https://java-source.net/open-source/profilers)    
