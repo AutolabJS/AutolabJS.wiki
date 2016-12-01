@@ -103,6 +103,8 @@ cucumber [github](https://github.com/cucumber/cucumber-js) [website](https://cuc
 [dotenv](https://github.com/motdotla/dotenv), [dotenv-safe](https://github.com/rolodato/dotenv-safe) - load environment variables from config file    
 [crypto-js](https://github.com/brix/crypto-js) - javascript library of crypto standards    
 [node-sodium](https://github.com/paixaop/node-sodium), [libsodium](https://github.com/jedisct1/libsodium.js) - nodejs wrappers for NaCl library    
+OpenPGP in JS - [code](https://github.com/openpgpjs/openpgpjs), [website](https://openpgpjs.org/)    
+Stanford Javascript Crypto Library - [website](http://bitwiseshiftleft.github.io/sjcl/), [github](https://github.com/bitwiseshiftleft/sjcl), [paper](http://bitwiseshiftleft.github.io/sjcl/acsac.pdf)    
 [jsdoc](http://usejsdoc.org/) - Javascript documentation generator    
 [Comparison of documentation tools](http://www.fusioncharts.com/blog/2013/12/jsdoc-vs-yuidoc-vs-doxx-vs-docco-choosing-a-javascript-documentation-generator/)    
 [validator.js](https://github.com/chriso/validator.js) - input validation library    
