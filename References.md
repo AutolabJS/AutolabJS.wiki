@@ -135,6 +135,9 @@ Stanford Javascript Crypto Library - [website](http://bitwiseshiftleft.github.io
 [Nimbus SRP](http://connect2id.com/products/nimbus-srp) - SRP implementation in Java and Javascript    
 Recommended ciphers and configuration for popular web servers - [Cypher List](https://cipherli.st/), [SSL Labs](https://github.com/ssllabs/research/wiki/SSL-and-TLS-Deployment-Best-Practices#23-use-secure-cipher-suites), [OWASP](https://www.owasp.org/index.php/Transport_Layer_Protection_Cheat_Sheet), [stackoverflow](http://security.stackexchange.com/questions/76993/now-that-it-is-2015-what-ssl-tls-cipher-suites-should-be-used-in-a-high-securit), [Mozilla](https://wiki.mozilla.org/Security/Server_Side_TLS#Recommended_configurations)    
 libsodium - [doc](https://download.libsodium.org/doc/)    
+https://www.indolering.com/dnschain-is-harmful    
+https://www.indolering.com/okturtles-dnschain-unblock-us    
+
 
 ##Java Libraries##
 [List of open source Java tools / libraries](https://java-source.net/), see [Code Analyzers](https://java-source.net/open-source/code-analyzers), [Code Beautifiers](https://java-source.net/open-source/code-beautifiers), [Code Coverage Tools](https://java-source.net/open-source/code-coverage), [Profilers](https://java-source.net/open-source/profilers)    
