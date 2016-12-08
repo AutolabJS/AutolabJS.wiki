@@ -1,6 +1,7 @@
 List of tests to be implemented
 
 1. After every evaluation in an execution node, the *results/* directory need to be committed back to the student repository.
+1. Make the C driver (Driver.c) use exception handling using _setjmp()_ and _longjmp()_ functions. For concrete implementation ideas, see Chapter 13: Exceptions, [Object Oriented Programming with ANSI-C](https://www.cs.rit.edu/~ats/books/ooc.pdf), Prof. Axel Tobias Schreiner.
 1. Use [npm](https://www.npmjs.com/) to create a build script; ignore tools such as Grunt, Gulp or Webpack for now. Make sure the npm script supports [JSHint](http://jshint.com/docs/cli/), [JSLint](http://jslint.com/function.html) and [JSLint Errors](http://jslinterrors.com/) checking. There might be scope for minifying the javascripts as well in the npm script. (complete)    
 1. Replicate and solve the serialization problem raised in [this issue](https://github.com/prasadtalasila/JavaAutolab/issues/19). 
 1. Write travis integration script and set up github integration with travis-ci.org    
