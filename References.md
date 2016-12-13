@@ -147,3 +147,8 @@ https://www.indolering.com/okturtles-dnschain-unblock-us
 Install gedit plug-ins; enable sidebar and bottom bar (commandline terminal)    
 [GitHub markdown help](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)    
 [Rosetta Code](http://rosettacode.org/wiki/Rosetta_Code) - implementations of same problem in different programming languages    
+
+##Books##
+[Eloquent JavaScript](http://eloquentjavascript.net/)    
+JavaScript: The Good Parts - [Crawford website](http://javascript.crockford.com/), [video](https://www.youtube.com/watch?v=v2ifWcnQs6M&list=PL62E185BB8577B63D)    
+Pro Javascript Performance Monitoring and Visualization, Tom Barker    
