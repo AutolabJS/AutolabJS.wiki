@@ -117,7 +117,7 @@ Node.js [crypto](https://nodejs.org/api/crypto.html) module
 [Top Node Packages](https://colorlib.com/wp/npm-packages-node-js/)    
 [Most admired npm packages](https://www.npmjs.com/browse/star)    
 [npmtrends](http://www.npmtrends.com/) - package popularity comparator    
-
+[microservices](https://github.com/mfornos/awesome-microservices#nodejs) - microservices libraries for node js    
 
 ##Secure VMs##
 https://susestudio.com/    
