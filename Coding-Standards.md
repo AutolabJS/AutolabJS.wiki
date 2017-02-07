@@ -17,3 +17,4 @@ Before each commit, a committer runs [JSHint](http://jshint.com/docs/cli/), [JSL
 1. [Software project best practices checklist](https://kkovacs.eu/software-project-best-practices-checklist), Kristóf KOVÁCS
 1. Development process - [Mike Perks @ IBM](http://www.ibm.com/developerworks/websphere/library/techarticles/0306_perks/perks2.html)     
 1. JB Rainsberger - [An introduction to Agile Software Development](https://www.youtube.com/watch?v=oT-5eIsRixA), [Economics of Software Design](https://www.youtube.com/watch?v=7HecgbghFTk)    
+1. [CI best practices check list - Piotr Oktaba](http://continuousdev.com/2015/07/continuous-integration-best-practices-checklist/)    
