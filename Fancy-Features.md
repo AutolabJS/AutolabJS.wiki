@@ -29,4 +29,4 @@ I guess we should add names (a feature request) on the scoreboard and also a fea
     1. Minor UI fixes - back button takes you out of Autolab.    
     1. Accepting submission requests from non-existing usernames - I'm not sure if this bug has been fixed.   
 
-
+1. Hacker Rank compatibility mode: the instructor only provides input and output files. The instructor does not have to write the language-specific test scripts.    
