@@ -25,12 +25,11 @@ The desirable features for the AutoLab software are listed below in the descendi
 1. Select an architecture (either MVC) or microservices and refactor the code appropriately. Before refactoring the architecture, select appropriate ER model for the database and move to a lighter, scalable database than MySQL. While doing this, we need to keep in mind the need to distribute the execution node to the student. We also need to think about the possibility of refactoring load balancer into two sub-components: one is load balancer which can be taken care of by HAProxy and other is the controller which is application specific.
 1. An *orchestrator/agent* component in a computer that runs execution nodes. The orchestrator can create / start / stop / destroy the execution nodes on demand from load balancer.
 1. A portable *orchestrator/agent* component put on a live Linux distribution with a ready to run status. The security requirements must still be satisfied.    
-1. Hacker Rank compatibility mode: the instructor only provides input and output files. The instructor does not have to write the language-specific test scripts.    
+
 
 
 # Date -- 10 August 2016     
 ## High priority bug fixes and enchancements-      
-1. Automatic execution of main_server.js,load_balancer.js and execution_nodes.js when the container runs (by altering the init.d file).   
 1. Prevent concurrent submissions of the same code (Issue #19).       
       
 ## Low priority bug fixes and enhancements-    
@@ -43,24 +42,6 @@ The desirable features for the AutoLab software are listed below in the descendi
 1. Refactor load balancer as suggested in [this](https://github.com/prasadtalasila/JavaAutolab/issues/35) issue.    
 1. Refactor view part of web application using react and redux libraries.    
 1. Integrate [GitHub classroom](https://classroom.github.com/) into the web application part of Autolab.    
-
-##one-step submission in autolab
-
-Submission script does the following:
-
-1. caches the credentials of the user
-1. commits local changes with user provided commit message
-1. commits to remote repository using multiple remotes feature of git
-1. executes ajax request to webapp front end for evaluation
-1. execution node pulls commit from gitlab and evaluates
-1. score and logs are committed to eval/ directory of gitlab repo
-1. latest commit is pulled from gitlab remote; thus logs become available to user
-1. ajax reply is shown to user in nice format
-
-####references####
-CS50 approach - [Ruby RPM](http://mirror.cs50.net/submit50/), [Shell script](https://github.com/cs50/submit50)    
-[Similar work](https://www.sitepoint.com/javascript-command-line-interface-cli-node-js/) by Lukas White    
-
 
 # Date -- 1 September 2016     
 Following are a few articles discussing the pros and cons of AJAX and Nodejs Socket.io .      
