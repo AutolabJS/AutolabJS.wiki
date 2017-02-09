@@ -35,7 +35,7 @@ http://alternativeto.net/software/gitlab/
 https://github.com/turnkeylinux-apps        
 [libsodium](https://github.com/jedisct1/libsodium), [sodium announcement](https://blog.opendns.com/2013/03/06/announcing-sodium-a-new-cryptographic-library/)    
 https://about.gitlab.com/2016/04/11/tutorial-securing-your-gitlab-pages-with-tls-and-letsencrypt/    
-
+docker - [survey](https://www.datadoghq.com/docker-adoption/)
 
 
    
