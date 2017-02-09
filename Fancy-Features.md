@@ -33,4 +33,6 @@ I guess we should add names (a feature request) on the scoreboard and also a fea
 
 1. Create an execution cluster with one load balancer (NGINX or HAProxy) and N execution nodes. Based on install script, the number of execution nodes in the cluster (N) can change. Treat the execution cluster as one hot plug ready to install and use module. We can use the docker compose to clear the hot plug execution cluster. See the relevant documentation - [1](https://www.keithcirkel.co.uk/load-balancing-node-js/), [2](https://www.nginx.com/blog/5-performance-tips-for-node-js-applications/), [3](https://docs.docker.com/compose/)    
    For this execution cluster, it is safer to make the execution node image configurable. That way, we can continuously update the execution nodes and still have the stable execution cluster code.
+   Another potentially useful Docker platform scenarios are [docker swarm](https://docs.docker.com/engine/swarm/) and [docker cloud](https://docs.docker.com/docker-cloud/)    
 
+1. Create the docker-compatible continuous integration server for Autolab using Docker cloud.    
