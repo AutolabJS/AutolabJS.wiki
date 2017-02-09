@@ -4,7 +4,7 @@ The following features would be nice to have, but are not a high priority right 
 1. Fast submission procedure:    
 People were either slowed down by the two-step submission procedure or because of unavailability of logs. There could be multiple ways to make the submission faster:    
     1. Parallelization:    
-    We could pursue the idea of dynamically changing the number of execution nodes. Also, we could look at evaluating the test cases in a submission in parallel (on a single or multiple nodes) and then aggregating the results.
+    We could pursue the idea of dynamically changing the number of execution nodes. Also, we could look at evaluating the test cases in a submission in parallel (on a single or multiple nodes) and then aggregating the results. Execution of multiple testcases in parallel can be achieved inside one execution node using [docker-pm2](http://pm2.keymetrics.io/docs/usage/docker-pm2-nodejs/).
 
     1. Online in-browser IDE    
     This could really useful in solving directory structure based problems and would help people who don't want version control modify and submit code faster. We would need to add support for multiple tabs for multiple files - like in standard text editors. Interestingly, HackerRank also allows in-browser version control. The backend of this submission can be over GitLab.
@@ -30,3 +30,7 @@ I guess we should add names (a feature request) on the scoreboard and also a fea
     1. Accepting submission requests from non-existing usernames - I'm not sure if this bug has been fixed.   
 
 1. Hacker Rank compatibility mode: the instructor only provides input and output files. The instructor does not have to write the language-specific test scripts.    
+
+1. Create an execution cluster with one load balancer (NGINX or HAProxy) and N execution nodes. Based on install script, the number of execution nodes in the cluster (N) can change. Treat the execution cluster as one hot plug ready to install and use module. We can use the docker compose to clear the hot plug execution cluster. See the relevant documentation - [1](https://www.keithcirkel.co.uk/load-balancing-node-js/), [2](https://www.nginx.com/blog/5-performance-tips-for-node-js-applications/), [3](https://docs.docker.com/compose/)    
+   For this execution cluster, it is safer to make the execution node image configurable. That way, we can continuously update the execution nodes and still have the stable execution cluster code.
+
