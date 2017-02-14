@@ -1,14 +1,25 @@
 
 ###Coding Standards###
 
-* 
-* 
+* Use Js closures for function level scoping.
+* module private functions and objects.
+* Use PhantomJs for end to end testing
+* Unit testing using macha-chai.
+
+* Jslint in travis pipeline.
+* Use code Auto-formatter for Js.
+* Use nginx for serving static html content.
+* Use Main Server as pure-API.
+* All commits happen through PRs.
+
 
 
 ###Overall Application###
 
-* 
-* 
+* Rename "Test" folder to example.
+* Add node_modules to .gitignore
+* Reformat travis.yml as per clinical bioportal repository.
+
 
 
 
@@ -41,8 +52,20 @@
 
 ###Execution Nodes###
 
-* 
-* 
+* Removal of repeated and unused lines, along with the TESTING flags throughout the execution node.
+* Integrate PM2 module in place of "exec".
+* Proper use of path.join.
+* Replace hard-coded filenames with yaml config files.
+* Use proper JSON object and function to collect request info to avoid long code and make exec-command.(41-43)
+* Dump error,stderr,stdout to log file.
+* Figure out use of array.pop and comment.pop extra spaces.
+* Rename array variable as marks.
+* Minimize temporary variables.
+* Validate config files.
+* Move all variable declarations to the top of the file.
+* Use of lines 132-136.
+* Move server listen to top.
+* Handle all scenarios of response to the request.
 
 
 
