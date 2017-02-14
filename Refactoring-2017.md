@@ -5,7 +5,6 @@
 * module private functions and objects.
 * Use PhantomJs for end to end testing
 * Unit testing using macha-chai.
-
 * Jslint in travis pipeline.
 * Use code Auto-formatter for Js.
 * Use nginx for serving static html content.
