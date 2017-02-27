@@ -33,7 +33,8 @@
     1. An admin.js (already present) keeping in mind the limited access a normal user should have.
 * All API calls must be converted from simplex to duplex.
 * Improve Cookie Generation.
-* Rename flag and other temporary variables to something which is easier to understand. eg. var isValidLab
+* Rename flag and other temporary variables to something which is easier to understand. 
+  eg. var isValidLab
 * Verify clients using proper https/ssl certificates.
 * Refactoring double declaration of checkConnection request to a single function.
 
