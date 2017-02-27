@@ -25,10 +25,17 @@
 
 ###Main Server###
 
-* 
-* 
-
-
+* Removal of repeated and unused lines, along with the TESTING flags throughout the main server. 
+* Check the validity of all the json files used and handle the errors(if any) suitably.
+* All the functionality of the main server can be split into three parts:-
+    1. A database.js to handle sql queries and responses and wrap them in functions.
+    1. A labs.js to rename a lab, request a revaluation etc. and to show active status, penalty, scoreboard etc.(read from labs.json)
+    1. An admin.js (already present) keeping in mind the limited access a normal user should have.
+* All API calls must be converted from simplex to duplex.
+* Improve Cookie Generation.
+* Rename flag and other temporary variables to something which is easier to understand. eg. var isValidLab
+* Verify clients using proper https/ssl certificates.
+* Refactoring double declaration of checkConnection request to a single function.
 
 
 ###Load Balancer###
