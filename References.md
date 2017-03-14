@@ -118,6 +118,9 @@ Node.js [crypto](https://nodejs.org/api/crypto.html) module
 [Most admired npm packages](https://www.npmjs.com/browse/star)    
 [npmtrends](http://www.npmtrends.com/) - package popularity comparator    
 [microservices](https://github.com/mfornos/awesome-microservices#nodejs) - microservices libraries for node js    
+[ES6 modules](https://www.sitepoint.com/javascript-modules-bundling-transpiling/)    
+Babel - javascript compiler that turns the latest JS/ES code to earlier versions [website](https://babeljs.io/), [review](http://codemix.com/blog/why-babel-matters)    
+
 
 ##Secure VMs##
 https://susestudio.com/    
