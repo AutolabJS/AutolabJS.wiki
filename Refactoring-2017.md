@@ -1,5 +1,5 @@
 
-###Coding Standards###
+### Coding Standards ###
 
 * Use Js closures for function level scoping.
 * module private functions and objects.
@@ -13,7 +13,7 @@
 
 
 
-###Overall Application###
+### Overall Application ###
 
 * Rename "Test" folder to example.
 * Add node_modules to .gitignore
@@ -23,7 +23,7 @@
 
 
 
-###Main Server###
+### Main Server ###
 
 * Removal of repeated and unused lines, along with the TESTING flags throughout the main server. 
 * Check the validity of all the json files used and handle the errors(if any) suitably.
@@ -39,7 +39,7 @@
 * Refactoring double declaration of checkConnection request to a single function.
 
 
-###Load Balancer###
+### Load Balancer ###
 
 * Removal of repeated and unused lines, along with the TESTING flags throughout the load balancer.
 * Modifying the use of core modules sys and exec. 
@@ -57,7 +57,7 @@
     1. Communication with the main server and execution nodes    
     These can probably placed in three different modules.
 
-###Execution Nodes###
+### Execution Nodes ###
 
 * Removal of repeated and unused lines, along with the TESTING flags throughout the execution node.
 * Integrate PM2 module in place of "exec".
