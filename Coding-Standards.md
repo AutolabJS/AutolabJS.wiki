@@ -2,6 +2,7 @@ Adherence to the following coding standards would be good.
 
 1. What counts finally are the **Tested Features in Use**. 
 1. Three values of any software are: features, simple design and feedback. Testing is the only way to simplify the design. So consider improvement in all the three values.    
+1. A stable release is mandatory for stable and predictable end-user installation.    
 1. Adherence to java script coding standards as prescribed by eminent authorities.
     1.  Java Script : The Good Parts, [Douglas Crockford](http://javascript.crockford.com/) / [Eloquent Javascript](http://eloquentjavascript.net/), Marijn Haverbeke.    
 Before each commit, a committer runs [JSHint](http://jshint.com/docs/cli/), [JSLint](http://jslint.com/function.html) and [JSLint Errors](http://jslinterrors.com/) on the code-base and fixes all the error and warning messages. 
