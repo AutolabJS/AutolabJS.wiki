@@ -1,4 +1,4 @@
-##Reference Architectures##
+## Reference Architectures ##
 http://web-cat.org/cta13     
 http://web-cat.org/    
 http://web-cat.org/group/web-cat    
@@ -18,7 +18,7 @@ MIT tools:
 &nbsp;&nbsp;&nbsp;&nbsp;caesar - [github](https://github.com/uid/caesar-web) Collaborative code review    
  
 
-##Complementary Code Components##
+## Complementary Code Components ##
 https://github.com/openHPI/codeocean    
 https://github.com/Coding/WebIDE, https://coding.net/    
 http://www.tutorialspoint.com/codingground.htm    
@@ -39,12 +39,12 @@ docker - [survey](https://www.datadoghq.com/docker-adoption/)
 
 
    
-##Test Generators##
+## Test Generators ##
 https://randoop.github.io/randoop/    
 http://www.evosuite.org/    
 [Stackoverflow comparison](http://stackoverflow.com/questions/2131935/automatic-generation-of-unit-tests-for-java)
    
-## Docker, Vagrant, Ansible##
+## Docker, Vagrant, Ansible ##
 https://docs.docker.com/engine/reference/commandline/    
 [Docker Remote API](https://docs.docker.com/engine/reference/api/docker_remote_api/) - helpful for lifecycle management of docker containers    
 http://stackoverflow.com/questions/16647069/should-i-use-vagrant-or-docker-for-creating-an-isolated-environment    
@@ -62,12 +62,12 @@ https://github.com/fjsanpedro/vagrant-node
 https://github.com/catedrasaes-umu/vagrantweb/    
 Docker swarm mode will be useful in deploying execution nodes
 
-##Node##
+## Node ##
 [process manager for node apps](https://github.com/keymetrics/pm2)
 [Node.js tutorial](https://www.tutorialspoint.com/nodejs/index.htm)    
 
 
-##JS Libraries##
+## JS Libraries ##
 [Commander - commandline interfaces in node.js](https://github.com/tj/commander.js)    
 [inquirer](https://github.com/sboudrias/Inquirer.js) - A collection of common interactive command line user interfaces.    
 [Node.js REPL module](https://nodejs.org/api/repl.html)    
@@ -122,7 +122,7 @@ Node.js [crypto](https://nodejs.org/api/crypto.html) module
 Babel - javascript compiler that turns the latest JS/ES code to earlier versions [website](https://babeljs.io/), [review](http://codemix.com/blog/why-babel-matters)    
 
 
-##Secure VMs##
+## Secure VMs ##
 https://susestudio.com/    
 https://www.turnkeylinux.org/nodejs    
 https://alpinelinux.org/    
@@ -140,18 +140,27 @@ Recommended ciphers and configuration for popular web servers - [Cypher List](ht
 libsodium - [doc](https://download.libsodium.org/doc/)    
 https://www.indolering.com/dnschain-is-harmful    
 https://www.indolering.com/okturtles-dnschain-unblock-us    
+[david - dependency management tool](https://github.com/alanshaw/david), [the badge](https://david-dm.org/prasadtalasila/JavaAutolab.svg)    
+
+## code quality tools ##
+codeclimate - [website](https://codeclimate.com), [config](https://docs.codeclimate.com/v1.0/docs/eslint), remember to add the code coverage part to this report     
+eslint - [website](http://eslint.org), [config](http://eslint.org/docs/user-guide/configuring), [google-rule-set](https://github.com/google/eslint-config-google), [airbnb rule set](https://www.npmjs.com/package/eslint-config-airbnb)    
+[comparison of tools](https://www.sitepoint.com/comparison-javascript-linting-tools/)    
+istanbul - code coverage tool [website](https://github.com/gotwarlost/istanbul), use with [coveralls]()    
+cucumber - BDD tool [website](https://cucumber.io/), [cucumber.js](https://github.com/cucumber/cucumber-js)    
+overview - [article](https://medium.com/london-nodejs/useful-tools-for-your-node-js-projects-20fd1f7c860a#.j2tlufc36)    
 
 
-##Java Libraries##
+## Java Libraries ##
 [List of open source Java tools / libraries](https://java-source.net/), see [Code Analyzers](https://java-source.net/open-source/code-analyzers), [Code Beautifiers](https://java-source.net/open-source/code-beautifiers), [Code Coverage Tools](https://java-source.net/open-source/code-coverage), [Profilers](https://java-source.net/open-source/profilers)    
 
-##Useful Tools##
+## Useful Tools ##
 [Teamviewer](https://www.teamviewer.com/en/download/linux/) for remote help during labs and office hours    
 Install gedit plug-ins; enable sidebar and bottom bar (commandline terminal)    
 [GitHub markdown help](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)    
 [Rosetta Code](http://rosettacode.org/wiki/Rosetta_Code) - implementations of same problem in different programming languages    
 
-##Books##
+## Books ##
 [Eloquent JavaScript](http://eloquentjavascript.net/)    
 Head First JavaScript    
 JavaScript: The Good Parts - [Crawford website](http://javascript.crockford.com/), [video](https://www.youtube.com/watch?v=v2ifWcnQs6M&list=PL62E185BB8577B63D)    
