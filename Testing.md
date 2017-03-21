@@ -19,7 +19,7 @@ List of tests to be implemented
 See this [post](http://blog.strafenet.com/2014/07/03/end-to-end-javascript-testing-is-easy-the-minimal-way-to-do-it/) by Chris. It puts all the tools together. Another [comprehensive post](https://www.codementor.io/javascript/tutorial/javascript-testing-framework-comparison-jasmine-vs-mocha) by David Tang.
 
 
-###References
+### References ###    
 https://www.sitepoint.com/unit-test-javascript-mocha-chai/    
 https://www.keithcirkel.co.uk/why-we-should-stop-using-grunt/    
 https://www.keithcirkel.co.uk/how-to-use-npm-as-a-build-tool/    
