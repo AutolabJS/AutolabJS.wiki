@@ -14,12 +14,12 @@ Screenshots
 -----------
 A few screenshots of the project.
 
-###Main page###
+### Main page ###
 [[images/main_page.png]]
 
-###Evaluation Request###
+### Evaluation Request ###
 [[images/evaluation_request.png]]
 
-###Scoreboard###
+### Scoreboard ###
 [[images/scoreboard.png]]
 
