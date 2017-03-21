@@ -1,4 +1,4 @@
-##CS50##
+## CS50 ##
 CS50 is the introductory computer science course at Harvard University taught by Prof David J Malan. The instruction team historically evolved the instruction platform from a classic UNIX server cluster in University (2009). Over the next two years (2009-2011), the instruction team migrated to Amazon EC2 cluster which helped host the course for 700 students at a cost of $4665 per semester in 2011. In 2012, the instruction team released a virtual machine based on Fedora distribution. The installation scripts and `yum` packages were created for installing the needed course software. The virtual appliance gives complete administrative privileges to the students. Students can use the same VM for other CS courses and customize the VM as per their wishes.
 
 Right now, the architecture of CS50 course software is best illustrated using the following diagram.
@@ -34,7 +34,7 @@ Relevant literature is:
 1. Malan, David J. "Cs50 sandbox: secure execution of untrusted code." Proceeding of the 44th ACM technical symposium on Computer science education. ACM, 2013.
 1. Malan, David J. "From cluster to cloud to appliance." Proceedings of the 18th ACM conference on Innovation and technology in computer science education. ACM, 2013.
 
-####CS50 References####
+#### CS50 References ####
 
 | | | | | |
 |-----------------------------------------| ---------------------------------| ---------------------------------| ---------------------------------| ---------------------------------|
