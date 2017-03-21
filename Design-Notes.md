@@ -1,5 +1,5 @@
-##Execution Nodes##
-###Secure Execution###
+## Execution Nodes ##
+### Secure Execution ###
 We must strive to undertake secure execution of user code with bare minimal privileges. We initially thought of containers as a cost effective way of achieving the effect. The idea is to create a container in advance, keep the container running in anticipation of user request. Once an evaluation request comes, the user files are copied into the container via mapped volumes, evaluated inside the container, and the results are left in the mapped volume itself. At the end of the evaluation work, the container is stopped and deleted. Done this way, one users code evaluation has no way of influencing subsequent code evaluations. We can take advantage of Docker API and wrapper clients to perform the fast life cycle management of containers.
 
 The overall code isolation should be better than achieved by SELinux-based user jail method used by CS50 check component. The backend library component of [INGInious](http://inginious.org/) has a controller component that does dynamic spawing of containers that are customized to each course / assignment. We can reuse this library. For further details, see the architecture section of the [INGInious paper](https://github.com/UCL-INGI/INGInious-papers-slides/raw/master/EMOOCs%202015/Automatic%20grading%20of%20programming%20exercises%20in%20a%20MOOC%20using%20the%20INGInious%20platform.pdf).    
@@ -7,13 +7,13 @@ The overall code isolation should be better than achieved by SELinux-based user 
 See also the [Docker remote API](https://docs.docker.com/engine/reference/api/docker_remote_api/) for automating container lifecycle management.    
 
 
-###Resource Usage Statistics###
+### Resource Usage Statistics ###
 In order to be truly useful to algorithms courses, the execution node must collect the resource usage statistics of the user code after completion of evaluation.
 
 
-##Load Balancer##
+## Load Balancer ##
 
-###Refactor Load Balancer###
+### Refactor Load Balancer ###
 The load balancer can be broken down into 2 conponents(LB1 and LB2) . One would handle communications with the main server, mysql and execution nodes.
 The second would schedule the process and dynamically change the number of execution nodes.
 
