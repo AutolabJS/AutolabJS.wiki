@@ -11,7 +11,7 @@ Before each commit, a committer runs [JSHint](http://jshint.com/docs/cli/), [JSL
 1. Creation and adherence to coding standard checklist. At the moment, we are following the [project checklist](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-170-software-studio-spring-2013/projects/MIT6_170S13_proj-chklst.pdf) from MIT course, [6.170 Software Studio](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-170-software-studio-spring-2013/index.htm)
 1. An issue reported should have a detailed bug report that can help replicate the problem.
 
-####References####
+#### References ####
 
 1. [RTF : A Metric Leading to Agility](http://ronjeffries.com/xprog/articles/jatrtsmetric/), Ron Jeffries.
 1. [Measuring Agile Projects Using Running Tested Features Metrics](https://www.scrumalliance.org/community/articles/2016/august/measuring-agile-projects-using-running-tested-feat), Priyanjana Deb and Abhik Datta
