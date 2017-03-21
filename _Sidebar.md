@@ -1,12 +1,12 @@
 [Home](https://github.com/prasadtalasila/JavaAutolab/wiki)
 
 
-###User Documentation###
+### User Documentation ###
 #### [Stable (v0.1)](https://github.com/prasadtalasila/JavaAutolab/wiki/v0.1) ####
 
 #### [Development (v0.2-beta)](https://github.com/prasadtalasila/JavaAutolab/wiki/v0.2-beta) ####
 
-###Design Documentation###
+### Design Documentation ###
 + [Product Features](https://github.com/prasadtalasila/JavaAutolab/wiki/Product-Features)    
 + [Feature Requests](https://github.com/prasadtalasila/JavaAutolab/wiki/Feature-Requests)
 + [Fancy Features](https://github.com/prasadtalasila/JavaAutolab/wiki/Fancy-Features)    
@@ -16,7 +16,7 @@
 + [Refactoring-2017](https://github.com/prasadtalasila/JavaAutolab/wiki/Refactoring-2017)    
 + [Research Survey](https://github.com/prasadtalasila/JavaAutolab/wiki/Research-Survey)    
 
-###Miscellaneous###
+### Miscellaneous ###
 + [Coding Standards](https://github.com/prasadtalasila/JavaAutolab/wiki/Coding-Standards)
 + [Project Lessons](https://github.com/prasadtalasila/JavaAutolab/wiki/Project-Lessons)    
 + [References](https://github.com/prasadtalasila/JavaAutolab/wiki/References)    
