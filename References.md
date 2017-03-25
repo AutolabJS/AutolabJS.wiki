@@ -51,6 +51,7 @@ http://stackoverflow.com/questions/16647069/should-i-use-vagrant-or-docker-for-c
 https://www.vagrantup.com/docs/vagrantfile/ssh_settings.html    
 http://ermaker.github.io/blog/2015/11/18/change-insecure-key-to-my-own-key-on-vagrant.html    
 https://github.com/devert/vagrant-nodejs-app-starter    
+http://www.networkworld.com/article/2172097/virtualization/puppet-vs--chef-vs--ansible-vs--salt.html
 https://www.stavros.io/posts/example-provisioning-and-deployment-ansible/    
 https://www.vagrantup.com/docs/provisioning/ansible.html    
 http://stackoverflow.com/questions/30075461/how-do-i-add-my-own-public-key-to-vagrant-vm    
