@@ -60,7 +60,12 @@ https://dantehranian.wordpress.com/2015/07/24/managing-secrets-with-ansible-vaul
 https://github.com/fjsanpedro/vagrant-nodemaster    
 https://github.com/fjsanpedro/vagrant-node    
 https://github.com/catedrasaes-umu/vagrantweb/    
-Docker swarm mode will be useful in deploying execution nodes
+Docker swarm mode will be useful in deploying execution nodes    
+http://docs.ansible.com/ansible/test_strategies.html    
+Tests for ansible scripts - [1](https://linuxsimba.com/unit_testing_ansible_modules_part_1), [2](https://linuxsimba.com/unit_testing_ansible_modules_part_2), [3](https://linuxsimba.com/unit_testing_ansible_modules_part_3), [4](https://github.com/linuxsimba/linuxsimba/tree/master/sample_code/ansible_testing)    
+https://raymii.org/s/tutorials/Ansible_-_Playbook_Testing.html    
+https://github.com/tumf/ansible-unit-test    
+
 
 ## Node ##
 [process manager for node apps](https://github.com/keymetrics/pm2)
