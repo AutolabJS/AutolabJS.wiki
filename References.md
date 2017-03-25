@@ -65,6 +65,8 @@ http://docs.ansible.com/ansible/test_strategies.html
 Tests for ansible scripts - [1](https://linuxsimba.com/unit_testing_ansible_modules_part_1), [2](https://linuxsimba.com/unit_testing_ansible_modules_part_2), [3](https://linuxsimba.com/unit_testing_ansible_modules_part_3), [4](https://github.com/linuxsimba/linuxsimba/tree/master/sample_code/ansible_testing)    
 https://raymii.org/s/tutorials/Ansible_-_Playbook_Testing.html    
 https://github.com/tumf/ansible-unit-test    
+[Test Kitchen](http://kitchen.ci/) - testing framework for Ansible, [review article](https://dantehranian.wordpress.com/2015/06/18/testing-ansible-roles-with-test-kitchen/), [PPT](https://www.slideshare.net/MartinEtmajer/testing-ansible-roles-with-test-kitchen-serverspec-and-rspec-48185017)     [Testing in ansible discussion](https://groups.google.com/forum/#!topic/ansible-project/7VhqDDtf6Js)    
+[ServerSpec](http://serverspec.org/) - another RSpec engine for testing Ansible scripts    
 
 
 ## Node ##
