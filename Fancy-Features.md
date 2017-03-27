@@ -36,3 +36,5 @@ I guess we should add names (a feature request) on the scoreboard and also a fea
    Another potentially useful Docker platform scenarios are [docker swarm](https://docs.docker.com/engine/swarm/) and [docker cloud](https://docs.docker.com/docker-cloud/)    
 
 1. Create the docker-compatible continuous integration server for Autolab using Docker cloud.    
+
+1. Time labs: Each student gets a fixed amount of time to solve the problem. After a student starts the assignment in Gitlab by making the first commit, the student will have the a maximum time limit to finish the assignment. After the time limit, the assignment becomes inactive for that specific user.    
