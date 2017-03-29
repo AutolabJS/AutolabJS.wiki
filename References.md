@@ -173,3 +173,4 @@ Install gedit plug-ins; enable sidebar and bottom bar (commandline terminal)
 Head First JavaScript    
 JavaScript: The Good Parts - [Crawford website](http://javascript.crockford.com/), [video](https://www.youtube.com/watch?v=v2ifWcnQs6M&list=PL62E185BB8577B63D)    
 Pro Javascript Performance Monitoring and Visualization, Tom Barker    
+[ES6 features](http://es6-features.org)    
