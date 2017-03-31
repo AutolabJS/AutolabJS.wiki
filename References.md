@@ -19,6 +19,7 @@ MIT tools:
  
 
 ## Complementary Code Components ##
+[electron](https://electron.atom.io/) - cross platform desktop apps (use for installation), GUI for autolabcli    
 https://github.com/openHPI/codeocean    
 https://github.com/Coding/WebIDE, https://coding.net/    
 http://www.tutorialspoint.com/codingground.htm    
@@ -154,6 +155,7 @@ https://www.indolering.com/okturtles-dnschain-unblock-us
 ## code quality tools ##
 codeclimate - [website](https://codeclimate.com), [config](https://docs.codeclimate.com/v1.0/docs/eslint), remember to add the code coverage part to this report     
 eslint - [website](http://eslint.org), [config](http://eslint.org/docs/user-guide/configuring), [google-rule-set](https://github.com/google/eslint-config-google), [airbnb rule set](https://www.npmjs.com/package/eslint-config-airbnb)    
+[XO](https://github.com/sindresorhus/xo) - clean wrapper around eslint     
 [comparison of tools](https://www.sitepoint.com/comparison-javascript-linting-tools/)    
 istanbul - code coverage tool [website](https://github.com/gotwarlost/istanbul), use with [coveralls]()    
 cucumber - BDD tool [website](https://cucumber.io/), [cucumber.js](https://github.com/cucumber/cucumber-js)    
