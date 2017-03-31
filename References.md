@@ -98,6 +98,7 @@ gitlab - [npm](https://www.npmjs.com/package/gitlab), [code](https://github.com/
 [Mocha - unit testing framework](https://mochajs.org/)    
 [chai - assertion library](http://chaijs.com/)    
 mocking libraries - [jsmockito](http://jsmockito.org/), [sinon](http://sinonjs.org/), [mock-socket](https://github.com/thoov/mock-socket), [nock](https://github.com/node-nock/nock), [json-server](https://github.com/typicode/json-server)    
+Browser-based testing [overview](http://stackoverflow.com/questions/12710578/why-would-a-developer-ever-need-phantomjs-as-opposed-to-just-using-some-testing?rq=1)    
 [phantomjs](http://phantomjs.org/) - headless webkit based browser    
 [casperjs](http://casperjs.org/) - junit-like wrapper around phantomjs    
 [selenium server](http://www.seleniumhq.org/) - real browser automation tool    
