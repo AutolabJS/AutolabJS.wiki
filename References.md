@@ -162,6 +162,7 @@ eslint - [website](http://eslint.org), [config](http://eslint.org/docs/user-guid
 istanbul - code coverage tool [website](https://github.com/gotwarlost/istanbul), use with [coveralls]()    
 cucumber - BDD tool [website](https://cucumber.io/), [cucumber.js](https://github.com/cucumber/cucumber-js)    
 overview - [article](https://medium.com/london-nodejs/useful-tools-for-your-node-js-projects-20fd1f7c860a#.j2tlufc36)    
+[ESLint config generator](http://rapilabs.github.io/eslintrc-generator/)    
 
 
 ## Java Libraries ##
