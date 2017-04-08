@@ -19,7 +19,7 @@ People were either slowed down by the two-step submission procedure or because o
 
 
 1. Submitting in pair-programming:
-    Both students should be able to submit together. Although this is possible using Git, making the feature more explicit enhances the user-experience.
+    Both students should be able to submit together. Although this is possible using Git, making the feature more explicit enhances the user-experience. Gitlab [project members API](https://docs.gitlab.com/ce/api/members.html) allows us to do this seamlessly.
 
 1. Scoreboard and Statistics:
 I guess we should add names (a feature request) on the scoreboard and also a feature to turn the scoreboard off if the instructor wants. Another interesting and engaging feature would be to add statistics for a lab and across labs in a course - not only the average marks, but also total across labs, the number of submissions by a user, average completion time and other such things. We have all the data and creating views should be easy enough.  
