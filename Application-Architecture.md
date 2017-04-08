@@ -23,4 +23,4 @@ The application has 5 main components:
 11. The scores are shown on the frontend.
 
 # Notes
-1. Load balancer pushes the scores in the database instead of the main server. This is because scores reach the main server by a route `/results` and a user can mock that request and update scores in the database.
+1. Load balancer pushes the scores in the database instead of the main server. This is because scores reach the main server by a route `/results` and a user can mock that request and update scores in the database. We can solve this problem by using socket-level authentication with config file and SSL certificate pinning for extra measure of caution.
