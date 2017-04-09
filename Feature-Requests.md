@@ -1,7 +1,7 @@
 The desirable features for the AutoLab software are listed below in the descending order of priority.    
 
 1. Single script for start/stop/restart the Autolab components on all machines. [CS50 approach](https://github.com/cs50/server/blob/master/Makefile) approach is not as flexible as shell script. We will use shell script for doing this.       
-1. Add _time of submission_ column to scoreboard.      
+1. Correctly display _time of submission_ column on the scoreboard. See [issue #107](https://github.com/prasadtalasila/JavaAutolab/issues/107).      
 1. Provision for explicit specification of author solutions repository. See [issue #46](https://github.com/prasadtalasila/JavaAutolab/issues/46).
 1. Use ORM module in load balancer to interact with DB. A good use of ORM module would also protect the software against SQL injection attacks. See [Sequelize.js](http://docs.sequelizejs.com/en/v3/).
 1. Log support with various log-levels using [winston library](https://github.com/winstonjs/winston).
