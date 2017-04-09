@@ -38,8 +38,11 @@ https://github.com/turnkeylinux-apps
 https://about.gitlab.com/2016/04/11/tutorial-securing-your-gitlab-pages-with-tls-and-letsencrypt/    
 docker - [survey](https://www.datadoghq.com/docker-adoption/)    
 [travis-ci](https://github.com/travis-ci/travis-ci) has open-source components that are useful to our project. Especially, look at [worker](https://github.com/travis-ci/worker) and [travis-build](https://github.com/travis-ci/travis-build)    
-
+[Kong](https://github.com/Mashape/kong/) - NGNIX API Gateway with built-in authentication    
+[deployd](http://deployd.com/) - another API builder    
    
+
+
 ## Test Generators ##
 https://randoop.github.io/randoop/    
 http://www.evosuite.org/    
@@ -130,6 +133,8 @@ Node.js [crypto](https://nodejs.org/api/crypto.html) module
 [microservices](https://github.com/mfornos/awesome-microservices#nodejs) - microservices libraries for node js    
 [ES6 modules](https://www.sitepoint.com/javascript-modules-bundling-transpiling/)    
 Babel - javascript compiler that turns the latest JS/ES code to earlier versions [website](https://babeljs.io/), [review](http://codemix.com/blog/why-babel-matters)    
+API Documentation tools --> [swagger](http://swagger.io/), [APIdocs](http://apidocjs.com/), [slate](https://github.com/lord/slate)    
+[Meteor] - Pure JS Webapp framework    
 
 
 ## Secure VMs ##
