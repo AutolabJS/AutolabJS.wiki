@@ -38,3 +38,6 @@ I guess we should add names (a feature request) on the scoreboard and also a fea
 1. Create the docker-compatible continuous integration server for Autolab using Docker cloud.    
 
 1. Time labs: Each student gets a fixed amount of time to solve the problem. After a student starts the assignment in Gitlab by making the first commit, the student will have the a maximum time limit to finish the assignment. After the time limit, the assignment becomes inactive for that specific user.    
+
+1. Replace gitlab component with [gitolite](https://github.com/sitaramc/gitolite). See the gitolite [documentation](http://gitolite.com/gitolite/). Ideally we should be able to choose between gitlab and gitolite.    
+
