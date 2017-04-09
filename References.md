@@ -134,7 +134,7 @@ Node.js [crypto](https://nodejs.org/api/crypto.html) module
 [ES6 modules](https://www.sitepoint.com/javascript-modules-bundling-transpiling/)    
 Babel - javascript compiler that turns the latest JS/ES code to earlier versions [website](https://babeljs.io/), [review](http://codemix.com/blog/why-babel-matters)    
 API Documentation tools --> [swagger](http://swagger.io/), [APIdocs](http://apidocjs.com/), [slate](https://github.com/lord/slate)    
-[Meteor] - Pure JS Webapp framework    
+[Meteor](https://www.meteor.com/) - Pure JS Webapp framework    
 
 
 ## Secure VMs ##
