@@ -133,8 +133,9 @@ Node.js [crypto](https://nodejs.org/api/crypto.html) module
 [microservices](https://github.com/mfornos/awesome-microservices#nodejs) - microservices libraries for node js    
 [ES6 modules](https://www.sitepoint.com/javascript-modules-bundling-transpiling/)    
 Babel - javascript compiler that turns the latest JS/ES code to earlier versions [website](https://babeljs.io/), [review](http://codemix.com/blog/why-babel-matters)    
-API Documentation tools --> [swagger](http://swagger.io/), [APIdocs](http://apidocjs.com/), [slate](https://github.com/lord/slate)    
-[Meteor](https://www.meteor.com/) - Pure JS Webapp framework    
+API Documentation tools --> [swagger](http://swagger.io/), [APIdocs](http://apidocjs.com/), [slate](https://github.com/lord/slate), [loopback](http://loopback.io/resources/), [comparison](http://loopback.io/resources/#compare)    
+Pure JS Webapp frameworks - [Meteor](https://www.meteor.com/), [sails](http://sailsjs.com/)    
+[express-limiter](https://www.npmjs.com/package/express-limiter) - express rate limiting package    
 
 
 ## Secure VMs ##
