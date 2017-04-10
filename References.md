@@ -148,7 +148,7 @@ https://clearlinux.org/
 [RFC2945](https://tools.ietf.org/html/rfc2945) - The SRP Authentication and Key Exchange System    
 Also see chapter 14 of Cyptography Engineering, Bruce Schneier et al., 2010.    
 Stanford Javascript Crypto Library - [website](http://bitwiseshiftleft.github.io/sjcl/), [github](https://github.com/bitwiseshiftleft/sjcl), [paper](http://bitwiseshiftleft.github.io/sjcl/acsac.pdf)    
-[SRP on wiki](https://en.wikipedia.org/wiki/Secure_Remote_Password_protocol) - see the implementations section for useful node.js, client, java and other language implementations    
+[SRP on wiki](https://en.wikipedia.org/wiki/Secure_Remote_Password_protocol) - see the implementations section for useful node.js, client, java and other language implementations, [why not use SRP](http://crypto.stackexchange.com/questions/8245/why-is-srp-not-widely-used)    
 (https://github.com/bitwiseshiftleft/sjcl), [paper](http://bitwiseshiftleft.github.io/sjcl/acsac.pdf)    
 [GNU Crypto](http://www.gnu.org/software/gnu-crypto/) - A JAVA cryptographic library    
 [Nimbus SRP](http://connect2id.com/products/nimbus-srp) - SRP implementation in Java and Javascript    
