@@ -4,7 +4,8 @@ The following features would be nice to have, but are not a high priority right 
 1. Fast submission procedure:    
 People were either slowed down by the two-step submission procedure or because of unavailability of logs. There could be multiple ways to make the submission faster:    
     1. Parallelization:    
-    We could pursue the idea of dynamically changing the number of execution nodes. Also, we could look at evaluating the test cases in a submission in parallel (on a single or multiple nodes) and then aggregating the results. Execution of multiple testcases in parallel can be achieved inside one execution node using [docker-pm2](http://pm2.keymetrics.io/docs/usage/docker-pm2-nodejs/).
+    We could pursue the idea of dynamically changing the number of execution nodes. Also, we could look at evaluating the test cases in a submission in parallel (on a single or multiple nodes) and then aggregating the results. Execution of multiple testcases in parallel can be achieved inside one execution node using [docker-pm2](http://pm2.keymetrics.io/docs/usage/docker-pm2-nodejs/).    
+    [Node.js cluster](https://nodejs.org/api/cluster.html) helps provide concurrent capabilities for Node processes. We can utilize the idea to improve main server and execution nodes. See [tutorial](http://rowanmanning.com/posts/node-cluster-and-express/)    
 
     1. Online in-browser IDE    
     This could really useful in solving directory structure based problems and would help people who don't want version control modify and submit code faster. We would need to add support for multiple tabs for multiple files - like in standard text editors. Interestingly, HackerRank also allows in-browser version control. The backend of this submission can be over GitLab.
