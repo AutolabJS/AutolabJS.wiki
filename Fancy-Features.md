@@ -43,4 +43,5 @@ I guess we should add names (a feature request) on the scoreboard and also a fea
 
 1. Make Gitlab use non-standard ports for SSH, HTTP and HTTPS services so that the Autolab can be installed on a standard server setup with webserver and SSH running.    
 
-1. Rebuild main server using sails framework with a front-end Kong API gateway.    
+1. Rebuild main server using sails framework with a front-end Kong API gateway. If Kong is not used, at least have NGINX gateway terminating TLS and serving static assets. See a [review](https://www.nginx.com/blog/nginx-nodejs-websockets-socketio/)    
+
