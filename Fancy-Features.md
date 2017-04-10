@@ -42,3 +42,5 @@ I guess we should add names (a feature request) on the scoreboard and also a fea
 1. Replace gitlab component with [gitolite](https://github.com/sitaramc/gitolite). See the gitolite [documentation](http://gitolite.com/gitolite/). Ideally we should be able to choose between gitlab and gitolite.    
 
 1. Make Gitlab use non-standard ports for SSH, HTTP and HTTPS services so that the Autolab can be installed on a standard server setup with webserver and SSH running.    
+
+1. Rebuild main server using sails framework with a front-end Kong API gateway.    
