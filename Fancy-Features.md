@@ -43,5 +43,5 @@ I guess we should add names (a feature request) on the scoreboard and also a fea
 
 1. Make Gitlab use non-standard ports for SSH, HTTP and HTTPS services so that the Autolab can be installed on a standard server setup with webserver and SSH running.    
 
-1. Rebuild main server using sails framework with a front-end Kong API gateway. If Kong is not used, at least have NGINX gateway terminating TLS and serving static assets. See a [review](https://www.nginx.com/blog/nginx-nodejs-websockets-socketio/)    
+1. Rebuild main server using sails framework with a front-end Kong API gateway. If Kong is not used, at least have NGINX gateway terminating TLS and serving static assets. See reviews [1](https://www.nginx.com/blog/nginx-nodejs-websockets-socketio/), [2](https://www.nginx.com/blog/5-performance-tips-for-node-js-applications/), stackoverflow - [1](http://stackoverflow.com/questions/16770673/using-node-js-only-vs-using-node-js-with-apache-nginx), [2](http://stackoverflow.com/questions/5009324/node-js-nginx-what-now?noredirect=1&lq=1), hardening node.js with nginx - [part-2](http://blog.argteam.com/coding/hardening-node-js-for-production-part-2-using-nginx-to-avoid-node-js-load/), [part-3](http://blog.argteam.com/coding/hardening-node-js-for-production-part-3-zero-downtime-deployments-with-nginx/)    
 
