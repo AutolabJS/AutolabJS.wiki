@@ -15,10 +15,8 @@ The desirable features for the AutoLab software are listed below in the descendi
 1. Script to initialize course, instructor, students and projects for a course. The script can use GitLab API to complete this step.    
 1. Add valid SSL certificates from [letsencrypt](https://letsencrypt.org/).    
 1. The email integration can make the GitLab setup work better. Please see the documentation [here](http://docs.gitlab.com/omnibus/settings/smtp.html).    
-1. Subnet access control restriction for each lab.    
-1. Access logs at one place for both web application / client front end and gitlab.    
+1. Subnet access control restriction for each lab. Access logs at one place for both web application / client front end and gitlab. Have a separate module to detect and mitigate DoS attacks. This module acts as a application firewall for the AutoLab web application. Any DoS protection module must review the best practices of application firewalls. One of the requirements here would be to translate high-level administrator directives to low-level packet-level firewall filter rules. This is possible using API gateway module such as Kong. Before using Kong API gatway, contemplate its advantages over NGINX use case.        
 1. Subject submission to plagiarism check using [jplag](https://github.com/jplag/jplag).
-1. Have a separate module to detect and mitigate DoS attacks. This module acts as a application firewall for the AutoLab web application. Any DoS protection module must review the best practices of application firewalls. One of the requirements here would be to translate high-level administrator directives to low-level packet-level firewall filter rules.        
 1. Security audit of the application.
 1. Provide support for different testing strategies using testing libraries like JUnit, Mockito and Cucumber.    
 1. Right now, each test requires separate compilation and run. If all tests belong to JUnit, we can use/refactor [JUnit](https://github.com/junit-team/junit) and [JUnitParams](https://github.com/Pragmatists/JUnitParams) to complete testing much more quickly. See JUnit runners, theories and results classes/packages. They are enormously helpful in cutting down the Java testing time by at least 80%.
