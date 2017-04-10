@@ -1,8 +1,9 @@
 The desirable features for the AutoLab software are listed below in the descending order of priority.    
 
-1. Single script for start/stop/restart the Autolab components on all machines. [CS50 approach](https://github.com/cs50/server/blob/master/Makefile) approach is not as flexible as shell script. We will use shell script for doing this.       
+1. Single script for start/stop/restart the Autolab components on all machines. [CS50 approach](https://github.com/cs50/server/blob/master/Makefile) approach is not as flexible as shell script. We will use shell script for doing this. The shell scripts themselves can be wrappers around Ansible commands we have now on the container maintenance page.      
 1. Correctly display _time of submission_ column on the scoreboard. See [issue #107](https://github.com/prasadtalasila/JavaAutolab/issues/107).      
 1. Provision for explicit specification of author solutions repository. See [issue #46](https://github.com/prasadtalasila/JavaAutolab/issues/46).
+1. Script to initialize course, instructor, students and projects for a course. The script can use GitLab API to complete this step.    
 1. Use ORM module in load balancer to interact with DB. A good use of ORM module would also protect the software against SQL injection attacks. See [Sequelize.js](http://docs.sequelizejs.com/en/v3/).
 1. Log support with various log-levels using [winston library](https://github.com/winstonjs/winston).
 1. Provision for environment variables where ever needed. No hard coding of filenames. Even magic constants, if any, will become environment variables.
@@ -12,7 +13,6 @@ The desirable features for the AutoLab software are listed below in the descendi
 1. Refactor the execution.sh script into template approach. Provide a webpage to administrator for composing changing parts of the execution.sh. The newly created execution.sh gets committed to the lab_author/lab# repository. By default, support unit testing strategy. We may also think about migration scripts in execution nodes to a javascript/python environment.
 1. Refactor load balancer into two sub-components. One is responsible for communication with other components. Another one is responsible for scheduling and dynamic provisioning of execution nodes. [See issue #35](https://github.com/prasadtalasila/JavaAutolab/issues/35).
 1. Change the encryption library to libsodium (NaCl). All communication between web application / load balancer / execution nodes must be using symmetric session key.
-1. Script to initialize course, instructor, students and projects for a course. The script can use GitLab API to complete this step.    
 1. Add valid SSL certificates from [letsencrypt](https://letsencrypt.org/).    
 1. The email integration can make the GitLab setup work better. Please see the documentation [here](http://docs.gitlab.com/omnibus/settings/smtp.html).    
 1. Subnet access control restriction for each lab. Access logs at one place for both web application / client front end and gitlab. Have a separate module to detect and mitigate DoS attacks. This module acts as a application firewall for the AutoLab web application. Any DoS protection module must review the best practices of application firewalls. One of the requirements here would be to translate high-level administrator directives to low-level packet-level firewall filter rules. This is possible using API gateway module such as Kong. Before using Kong API gatway, contemplate its advantages over NGINX use case.        
