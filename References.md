@@ -158,6 +158,7 @@ https://www.indolering.com/dnschain-is-harmful
 https://www.indolering.com/okturtles-dnschain-unblock-us    
 [david - dependency management tool](https://github.com/alanshaw/david), [the badge](https://david-dm.org/prasadtalasila/JavaAutolab.svg)    
 suggested security settings - [keylength](https://www.keylength.com/en/compare/), [OWASP](https://www.owasp.org/index.php/Transport_Layer_Protection_Cheat_Sheet), [certificate pinning](https://www.owasp.org/index.php/Certificate_and_Public_Key_Pinning), [assessment tools for security settings](https://github.com/ssllabs/research/wiki/Assessment-Tools)    
+[HOWTO: tls on node.js](https://www.sitepoint.com/how-to-use-ssltls-with-node-js/)    
 
 
 ## code quality tools ##
