@@ -40,8 +40,8 @@ docker - [survey](https://www.datadoghq.com/docker-adoption/)
 [travis-ci](https://github.com/travis-ci/travis-ci) has open-source components that are useful to our project. Especially, look at [worker](https://github.com/travis-ci/worker) and [travis-build](https://github.com/travis-ci/travis-build)    
 [Kong](https://github.com/Mashape/kong/) - NGNIX API Gateway with built-in authentication    
 [deployd](http://deployd.com/) - another API builder    
-   
-
+GitLab may be heavily for some installations. For lightweight alternatives, see [jgit](https://eclipse.org/jgit/)-based [gitblit](http://gitblit.com/)   
+[Gitiles](https://gerrit.googlesource.com/gitiles/) - web-hosting of git repositories    
 
 ## Test Generators ##
 https://randoop.github.io/randoop/    
