@@ -3,6 +3,7 @@ The desirable features for the AutoLab software are listed below in the descendi
 1. Single script for start/stop/restart the Autolab components on all machines. [CS50 approach](https://github.com/cs50/server/blob/master/Makefile) approach is not as flexible as shell script. We will use shell script for doing this. The shell scripts themselves can be wrappers around Ansible commands we have now on the container maintenance page.      
 1. Correctly display _time of submission_ column on the scoreboard. See [issue #107](https://github.com/prasadtalasila/JavaAutolab/issues/107).      
 1. Provision for explicit specification of author solutions repository. See [issue #46](https://github.com/prasadtalasila/JavaAutolab/issues/46).
+1. Preserve the last entered form settings on the submit form page. This would reduce the submission work for the student.    
 1. Script to initialize course, instructor, students and projects for a course. The script can use GitLab API to complete this step.    
 1. Use ORM module in load balancer to interact with DB. A good use of ORM module would also protect the software against SQL injection attacks. See [Sequelize.js](http://docs.sequelizejs.com/en/v3/).
 1. Log support with various log-levels using [winston library](https://github.com/winstonjs/winston).
@@ -10,6 +11,7 @@ The desirable features for the AutoLab software are listed below in the descendi
 1. Automated update script. Again, this would ideally be an Ansible package.
 1. _commit hash_ column in scoreboard. The scoreboard would also have title showing the lab name.
 1. Document source code using [jsdoc](http://usejsdoc.org/).
+1. Give warning message to user when a browser's back button is pressed.  Inform the user of a way to go to home page. If the user still wishes to go back to a previously visited website, let the user exercise that option.
 1. Refactor the execution.sh script into template approach. Provide a webpage to administrator for composing changing parts of the execution.sh. The newly created execution.sh gets committed to the lab_author/lab# repository. By default, support unit testing strategy. We may also think about migration scripts in execution nodes to a javascript/python environment.
 1. Refactor load balancer into two sub-components. One is responsible for communication with other components. Another one is responsible for scheduling and dynamic provisioning of execution nodes. [See issue #35](https://github.com/prasadtalasila/JavaAutolab/issues/35).
 1. Change the encryption library to libsodium (NaCl). All communication between web application / load balancer / execution nodes must be using symmetric session key.
