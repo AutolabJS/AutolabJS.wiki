@@ -42,6 +42,7 @@ docker - [survey](https://www.datadoghq.com/docker-adoption/)
 [deployd](http://deployd.com/) - another API builder    
 GitLab may be heavily for some installations. For lightweight alternatives, see [jgit](https://eclipse.org/jgit/)-based [gitblit](http://gitblit.com/)   
 [Gitiles](https://gerrit.googlesource.com/gitiles/) - web-hosting of git repositories    
+loki.js - lightweight NoSQL DB for Node.js and Browser [website](https://github.com/techfort/LokiJS) and [GitHub](https://github.com/techfort/LokiJS)    
 
 ## Test Generators ##
 https://randoop.github.io/randoop/    
