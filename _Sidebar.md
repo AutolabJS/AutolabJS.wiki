@@ -18,5 +18,6 @@
 
 ### Miscellaneous ###
 + [Coding Standards](https://github.com/prasadtalasila/JavaAutolab/wiki/Coding-Standards)
-+ [Project Lessons](https://github.com/prasadtalasila/JavaAutolab/wiki/Project-Lessons)    
++ [Project Lessons](https://github.com/prasadtalasila/JavaAutolab/wiki/Project-Lessons)  
++ [Branch History](https://github.com/prasadtalasila/JavaAutolab/wiki/Branch-History)  
 + [References](https://github.com/prasadtalasila/JavaAutolab/wiki/References)    
