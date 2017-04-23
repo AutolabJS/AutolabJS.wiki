@@ -34,6 +34,7 @@ http://cloudcoder.org/
 https://github.com/cloudcoderdotorg/CloudCoder    
 https://about.gitlab.com/    
 http://alternativeto.net/software/gitlab/    
+[Buildkite](https://buildkite.com/) - OSS alternative to Gitlab CI-runner    
 https://github.com/turnkeylinux-apps        
 [libsodium](https://github.com/jedisct1/libsodium), [sodium announcement](https://blog.opendns.com/2013/03/06/announcing-sodium-a-new-cryptographic-library/)    
 https://about.gitlab.com/2016/04/11/tutorial-securing-your-gitlab-pages-with-tls-and-letsencrypt/    
