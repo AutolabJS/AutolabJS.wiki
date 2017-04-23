@@ -8,6 +8,7 @@ https://github.com/matale/marmoset
 https://github.com/cs50    
 http://cs.harvard.edu/malan/sandbox50/readme.html    
 http://inginious.org/    
+https://github.com/exercism/exercism.io    
 https://mooshak.dcc.fc.up.pt/ (supports Java)    
 https://github.com/autolab/Autolab    
 http://www.autolabproject.com/    
