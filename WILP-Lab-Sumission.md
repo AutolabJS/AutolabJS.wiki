@@ -22,14 +22,14 @@
       The command will clone an empty git repository called ec1lab in your present working directory. You need to place all your code in ec1lab directory.
     3. Code and save! Autolab supports multiple languages and expects the code to be put in the correct language-specific directory.  For example if you are choosing c language, then create directory “c” in "ec1lab" and store your file in that directory. The file name of your program should also have appropriate extension. For example, it can be somename.c. The required directory structure for other languages is given below. 
     
-        | Programming Language | Directory / Folder  |
-        |-------- |:----------:|
-        | C language | c/ |
-        | C++ 2011 language | cpp/ |
-        | C++ 2014 language | cpp14/ |
-        | Java language | java/ |
-        | Python2 language | python2/ |
-        | Python3 language | python3/ |
+    | Programming Language | Directory / Folder  |
+    |-------- |:----------:|
+    | C language | c/ |
+    | C++ 2011 language | cpp/ |
+    | C++ 2014 language | cpp14/ |
+    | Java language | java/ |
+    | Python2 language | python2/ |
+    | Python3 language | python3/ |
  
 4. **Upload your code on Gitlab server**    
     1. Stage and commit the latest files by executing the following commands in your terminal. 
