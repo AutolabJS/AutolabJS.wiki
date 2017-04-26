@@ -5,9 +5,9 @@ A summary of project features are:
 1. Automated score board listing maximum marks for each of students.
 1. Uses Gitlab to provide *git* version control to students.
 1. Uses Docker containers to separate the Autolab components.
-1. On demand auto re-evaluation for instructors.
-1. Support for unit / integration / functional testing strategies.
+1. Support for unit / integration / functional and Input-Output testing strategies.
 1. Ansible-based auto configuration and installation procedure.
+1. <s>On demand auto re-evaluation for instructors.</s> (this feature needs bug fixing)
 
 
 Screenshots
