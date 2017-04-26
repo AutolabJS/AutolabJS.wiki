@@ -4,6 +4,7 @@ The desirable features for the AutoLab software are listed below in the descendi
 1. Correctly display _time of submission_ column on the scoreboard. See [issue #107](https://github.com/prasadtalasila/JavaAutolab/issues/107).      
 1. Provision for explicit specification of author solutions repository. See [issue #46](https://github.com/prasadtalasila/JavaAutolab/issues/46).
 1. Preserve the last entered form settings on the submit form page. This would reduce the submission work for the student.    
+1. Revaluation button in admin section. Once a revaluation is requested, take the list of students from DB table, revaluate for all the commits of specified lab and add an extra column in the existing lab scores table. Once the instructor approves the suggested changes, update the lab scores column from revaluation column.    
 1. Script to initialize course, instructor, students and projects for a course. The script can use GitLab API to complete this step.    
 1. A script to check for installation problems. This verification script would be run immediately after installation, addition of new execution nodes or with reconfiguration of any of the Autolab components.    
 1. Add gitlab live check to status page.
