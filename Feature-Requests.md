@@ -7,7 +7,7 @@ The desirable features for the AutoLab software are listed below in the descendi
 1. Script to initialize course, instructor, students and projects for a course. The script can use GitLab API to complete this step.    
 1. Single script for start/stop/restart the Autolab components on all machines. [CS50 approach](https://github.com/cs50/server/blob/master/Makefile) approach is not as flexible as shell script. We will use shell script for doing this. The shell scripts themselves can be wrappers around Ansible commands we have now on the container maintenance page.      
 1. A script to check for installation problems. This verification script would be run immediately after installation, addition of new execution nodes or with reconfiguration of any of the Autolab components.    
-1. Add gitlab live check to status page.
+1. Add gitlab live check to status page. Gitlab has health check token and status check URLs for all the components available on https://<base-url>/admin/health_check    
 1. Use ORM module in load balancer to interact with DB. A good use of ORM module would also protect the software against SQL injection attacks. See [Sequelize.js](http://docs.sequelizejs.com/en/v3/).
 1. Log support with various log-levels using [winston library](https://github.com/winstonjs/winston).
 1. Provision for environment variables where ever needed. No hard coding of filenames. Even magic constants, if any, will become environment variables.
