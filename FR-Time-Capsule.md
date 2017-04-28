@@ -1,0 +1,1 @@
+Notes on the time capsule module. Time capsule allows preservation of the student submissions as they exist at deadline.
