@@ -1,7 +1,4 @@
-This feature deals with processing of incoming evaluation requests. In the normal course of events, an evaluation request comes in to main server, goes through load balancer to the execution node and gets evaluated in the execution node. The evaluation results flow back from execution node to load balancer to main server to user front end.
-
-#### Enrolled Users ####
-At the moment, Autolab acts as an open enrollment system. Anyone case register on gitlab, get evaluated on autolab and have their scores listed on the scoreboard. We can have a closed system where only enrolled students are allowed. 
+This feature deals with processing of incoming evaluation requests. In the normal course of events, an evaluation request comes in to main server, goes through load balancer to the execution node and gets evaluated in the execution node. The evaluation results flow back from execution node to load balancer to main server to user front end.    
 
 Exception cases to the normal course of action are as follows.
 
