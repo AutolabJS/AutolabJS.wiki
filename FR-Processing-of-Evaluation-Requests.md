@@ -2,9 +2,17 @@ This feature deals with processing of incoming evaluation requests. In the norma
 
 Exception cases to the normal course of action are as follows.
 
-1. User submits multiple evaluation requests    
-    When a user submits multiple evaluation requests, these requests get can be treated in one of two ways: give the pending evaluation status message of the previous evaluation request, or take the new evaluation request and push the same to job queue. I have seen cases where both choices make sense.     
-    It is better to 
-1. Autolab fails to be evaluate submitted code properly 
-1. Autolab takes too long to evaluate a submission request
-1. Bulk evaluation / revaluation
+1. **User submits multiple evaluation requests**    
+    When a user submits multiple evaluation requests, these requests get can be treated in one of two ways: give the pending evaluation status message of the previous evaluation request, or take the new evaluation request and push the same to job queue. Depending on context, both choices make sense.
+    It is better to make the choice a configuration parameter for the course administrator. 
+
+1. **Autolab fails to be evaluate submitted code properly**    
+    This may happen due to bugs in Autolab or clever code trying to sabotage Autolab evaluation workflow. From past experience, we know that most of these errors occur in execution nodes. We need a mechanism for clean recovery from such faults. Exception handling at right locations in the execution nodes makes for a clean solution to this problem. 
+
+1. **Autolab takes too long to evaluate a submission request**    
+    Sometimes an evaluation request takes too long to process. We have inherent timeout mechanism for each test case of an evaluation. We need a recovery mechanism to timeout evaluation requests and inform the user of failed evaluation. We can put the timeout mechanism either in load balancer or in main server. The load balancer is responsible for job scheduling. Thus authority and responsibility for cancellation of a job also rests with load balancer. Load balancer can put a timeout on pending evaluation requests, send a message with `null` comment array and `null` score array. The load balancer can specify `Evaluation is taking too long. The request has been cancelled.` as the log message.
+
+1. **Revaluation after update of solution by instructor**    
+    In the normal course of programming labs, one evaluation request makes sense. But in complex programming assignments where multiple branches of git repository need to be evaluated, submitting multiple evaluation requests for a repository makes enormous sense. Sometimes, course instructor updates to solution during the course of the lab. Then, the student may need to reevaluate all her(his) submissions against the updated solutions. In such a case, bulk evaluation request makes enormous sense. In fact, for cases where instructor updates solutions, we need to make a UI choice available to the user to submit evaluation requests for all the commits in the user repository.     
+
+1. **Bulk evaluation / revaluation**    
