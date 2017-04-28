@@ -127,10 +127,11 @@ Node.js [crypto](https://nodejs.org/api/crypto.html) module
 [Comparison of documentation tools](http://www.fusioncharts.com/blog/2013/12/jsdoc-vs-yuidoc-vs-doxx-vs-docco-choosing-a-javascript-documentation-generator/)    
 [validator.js](https://github.com/chriso/validator.js) - input validation library    
 [Async](http://caolan.github.io/async/)    
-[HTTP request client](https://github.com/request/request)
+HTTP clients - [request](https://github.com/request/request), [request-promise](https://github.com/request/request-promise), [superagent](https://www.npmjs.com/package/superagent)    
 [Delivery](https://www.npmjs.com/package/delivery) for file transfer to and from clients    
 [yargs - option parser](http://yargs.js.org/)    
 [Flightplan](https://github.com/pstadler/flightplan) - Run sequences of shell commands against local and remote hosts. Flightplan is a node.js library for streamlining application deployment or systems administration tasks.    
+JS Promises - [Bluebird](https://github.com/petkaantonov/bluebird)    
 [Top Node Packages](https://colorlib.com/wp/npm-packages-node-js/)    
 [Most admired npm packages](https://www.npmjs.com/browse/star)    
 [npmtrends](http://www.npmtrends.com/) - package popularity comparator    
@@ -138,6 +139,7 @@ Node.js [crypto](https://nodejs.org/api/crypto.html) module
 [ES6 modules](https://www.sitepoint.com/javascript-modules-bundling-transpiling/)    
 Babel - javascript compiler that turns the latest JS/ES code to earlier versions [website](https://babeljs.io/), [review](http://codemix.com/blog/why-babel-matters)    
 API Documentation tools --> [swagger](http://swagger.io/), [APIdocs](http://apidocjs.com/), [slate](https://github.com/lord/slate), [loopback](http://loopback.io/resources/), [comparison](http://loopback.io/resources/#compare)    
+Cookies: nodejs - [tough-cookie](https://github.com/salesforce/tough-cookie), [cookies](https://github.com/pillarjs/cookies);  browser - [js-cookie](https://github.com/js-cookie/js-cookie), [Cookies](https://github.com/ScottHamper/Cookies)    
 Pure JS Webapp frameworks - [Meteor](https://www.meteor.com/), [sails](http://sailsjs.com/)    
 [express-limiter](https://www.npmjs.com/package/express-limiter) - express rate limiting package    
 
