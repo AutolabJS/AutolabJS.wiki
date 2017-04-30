@@ -25,3 +25,5 @@ We can perform time capsuling work when:
 
 1. On demand    
     Instructor can request for preservation of user code base at a certain point in time. It makes sense to provide option schedule this action as well.
+
+Considering the amount of work the time capsule feature requires, it makes sense to have a dedicated time capsule module which uses gitlab for persistence.
