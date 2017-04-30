@@ -172,6 +172,7 @@ codeclimate - [website](https://codeclimate.com), [config](https://docs.codeclim
 eslint - [website](http://eslint.org), [config](http://eslint.org/docs/user-guide/configuring), [google-rule-set](https://github.com/google/eslint-config-google), [airbnb rule set](https://www.npmjs.com/package/eslint-config-airbnb)    
 [XO](https://github.com/sindresorhus/xo) - clean wrapper around eslint     
 [comparison of tools](https://www.sitepoint.com/comparison-javascript-linting-tools/)    
+[StandardJS](https://github.com/feross/standard) - no frills JS code linter and fixer    
 istanbul - code coverage tool [website](https://github.com/gotwarlost/istanbul), use with [coveralls]()    
 cucumber - BDD tool [website](https://cucumber.io/), [cucumber.js](https://github.com/cucumber/cucumber-js)    
 overview - [article](https://medium.com/london-nodejs/useful-tools-for-your-node-js-projects-20fd1f7c860a#.j2tlufc36)    
