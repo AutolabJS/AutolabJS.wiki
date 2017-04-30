@@ -1,4 +1,6 @@
-This feature deals with processing of incoming evaluation requests. In the normal course of events, an evaluation request comes in to main server, goes through load balancer to the execution node and gets evaluated in the execution node. The evaluation results flow back from execution node to load balancer to main server to user front end.    
+**GOAL:** Each evaluation request is a transaction    
+
+Processing of evaluation requests feature deals with the processing of incoming evaluation requests. In the normal course of events, an evaluation request comes in to main server, goes through load balancer to the execution node and gets evaluated in the execution node. The evaluation results flow back from execution node to load balancer to main server to user front end.    
 
 Exception cases to the normal course of action are as follows.
 
