@@ -12,11 +12,11 @@ Eliminates long-term commitment to a single technology stack: If you want to try
 Makes it easier for a new developer to understand the functionality of a service.
 
 The application has 5 microservices:-
-1)GitLab Server
-2)MySQL Server
-3)Web Server(main server)
-4)Load Balancer
-5)Execution Node
+1) GitLab Server
+2) MySQL Server
+3) Web Server(main server)
+4) Load Balancer
+5) Execution Node
 
 # Socket.io protocol operations and sample usage
 
@@ -61,7 +61,7 @@ Client-side events for socket object:
 Server-side events:
 * connection / connect
 
-##Server-side
+## Server-side
     var http = require('http');
     var app = http.createServer(function(req, res){
             console.log('createServer');
@@ -76,7 +76,7 @@ Server-side events:
         });
     });
 
-##Client-side
+## Client-side
     var socket = io.connect(':3000');
     socket.on ('Server to Client Message',
     function(messageFromServer){
@@ -84,7 +84,7 @@ Server-side events:
     });
 
 
-#Docker containers
+# Docker containers
 
 Containers are an abstraction at the app layer that packages code and dependencies together. Multiple containers can run on the same machine and share the OS kernel with other containers, each running as isolated processes in user space. Containers take up less space than VMs (container images are typically tens of MBs in size), and start almost instantly.
 
