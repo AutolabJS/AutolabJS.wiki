@@ -27,8 +27,10 @@ The application has 5 main components:
 
 # UML using PlantUML
 * Activity diagrams
+
 [[https://cloud.githubusercontent.com/assets/9445462/25675510/571536d8-305c-11e7-8dee-6529de95e05f.png]]
 [[https://cloud.githubusercontent.com/assets/9445462/25675544/7e21a95a-305c-11e7-888c-b883a3dbb53d.png]]
+
 * Sequence diagram
-https://cloud.githubusercontent.com/assets/9445462/25675550/829efa78-305c-11e7-9d71-3acfbc033421.png
-https://cloud.githubusercontent.com/assets/9445462/25675535/70090142-305c-11e7-9959-7ba6107d1c39.png
+[[https://cloud.githubusercontent.com/assets/9445462/25675550/829efa78-305c-11e7-9d71-3acfbc033421.png]]
+[[https://cloud.githubusercontent.com/assets/9445462/25675535/70090142-305c-11e7-9959-7ba6107d1c39.png]]
