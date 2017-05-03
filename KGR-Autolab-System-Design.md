@@ -38,6 +38,10 @@ The application has 5 main components:
 
 * Sequence diagram
 
-1) 
+1) Status request from user
+
 [[https://cloud.githubusercontent.com/assets/9445462/25675550/829efa78-305c-11e7-9d71-3acfbc033421.png]]
+
+2) Lab check from user
+
 [[https://cloud.githubusercontent.com/assets/9445462/25675535/70090142-305c-11e7-9959-7ba6107d1c39.png]]
