@@ -90,13 +90,13 @@ Containers are an abstraction at the app layer that packages code and dependenci
 
 The three major advantages of docker containers are as follows:
 
-##Lightweight
+## Lightweight
 Docker containers running on a single machine share that machine's operating system kernel; they start instantly and use less compute and RAM. Images are constructed from filesystem layers and share common files. This minimizes disk usage and image downloads are much faster.
 
-##Standard
+## Standard
 Docker containers are based on open standards and run on all major Linux distributions, Microsoft Windows, and on any infrastructure including VMs, bare-metal and in the cloud.
 
-##Secure
+## Secure
 Docker containers isolate applications from one another and from the underlying infrastructure. Docker provides the strongest default isolation to limit app issues to a single container instead of the entire machine.
 
 All the microservices run inside of containers in our project.
