@@ -28,10 +28,16 @@ The application has 5 main components:
 # UML using PlantUML
 * Activity diagrams
 
+1) To check the authenticity of submission
+
 [[https://cloud.githubusercontent.com/assets/9445462/25675510/571536d8-305c-11e7-8dee-6529de95e05f.png]]
+
+2) To check if new score is greater than the previous one
+
 [[https://cloud.githubusercontent.com/assets/9445462/25675544/7e21a95a-305c-11e7-888c-b883a3dbb53d.png]]
 
 * Sequence diagram
 
+1) 
 [[https://cloud.githubusercontent.com/assets/9445462/25675550/829efa78-305c-11e7-9d71-3acfbc033421.png]]
 [[https://cloud.githubusercontent.com/assets/9445462/25675535/70090142-305c-11e7-9959-7ba6107d1c39.png]]
