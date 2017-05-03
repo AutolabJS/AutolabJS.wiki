@@ -27,12 +27,12 @@ The state of the Socket.IO socket can be disconnected, disconnecting,
 connected and connecting.The transport connection can be closed, closing, open, and opening.A simple HTTP handshake takes place at the beginning of a Socket.IO connection.
 The handshake, if successful, results in the client receiving:
 
-*A session id that will be given for the transport to open connections.
+* A session id that will be given for the transport to open connections.
 
-*A number of seconds within which a heartbeat is expected (heartbeat
+* A number of seconds within which a heartbeat is expected (heartbeat
 timeout).
 
-*A number of seconds after the transport connection is closed when the socket
+* A number of seconds after the transport connection is closed when the socket
 is considered disconnected if the transport connection is not reopened (close
 timeout).
 
@@ -46,20 +46,20 @@ socket, which implies a new handshake.
 Following events are already provided by socket-io:
 
 Client-side events for socket.io object:
-*connect
-*disconnect
-*reconnect
-*reconnect_error
-*reconnect_failed
+* connect
+* disconnect
+* reconnect
+* reconnect_error
+* reconnect_failed
 
 Client-side events for socket object:
-*connect
-*error
-*disconnect
-*reconnect
+* connect
+* error
+* disconnect
+* reconnect
 
 Server-side events:
-*connection / connect
+* connection / connect
 
 ##Server-side
     var http = require('http');
@@ -102,11 +102,11 @@ Docker containers isolate applications from one another and from the underlying 
 All the microservices run inside of containers in our project.
 
 Some of the basic commands to use while handling containers are as follows:
-*docker build   -  Build an image from a Dockerfile
-*docker cp   -  Copy files/folders between a container and the local filesystem
-*docker exec  -   Run a command in a running container
-*docker ps  -   List containers
-*docker start  -   Start one or more stopped containers
-*docker stop  -   Stop one or more running containers
+* docker build   -  Build an image from a Dockerfile
+* docker cp   -  Copy files/folders between a container and the local filesystem
+* docker exec  -   Run a command in a running container
+* docker ps  -   List containers
+* docker start  -   Start one or more stopped containers
+* docker stop  -   Stop one or more running containers
 
 
