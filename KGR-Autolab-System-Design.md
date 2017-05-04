@@ -32,9 +32,30 @@ The application has 5 main components:
 
 [[https://cloud.githubusercontent.com/assets/9445462/25675510/571536d8-305c-11e7-8dee-6529de95e05f.png]]
 
+    @startuml
+    start
+    partition Initialization {
+        :connection;
+        :init labs;
+    }
+    if (legit_submission) then (yes)
+      :submit to load_balancer;
+    else (no)
+      :submission_pending;
+    endif
+
 2) To check if new score is greater than the previous one
 
 [[https://cloud.githubusercontent.com/assets/9445462/25675544/7e21a95a-305c-11e7-888c-b883a3dbb53d.png]]
+
+    @startuml
+    start
+    :get_score from executionnode;
+    if (score greater than previous) then (yes)
+      :update score and code in mysql;
+    else (no)
+      :continue;
+    endif
 
 * Sequence diagram
 
@@ -42,10 +63,68 @@ The application has 5 main components:
 
 [[https://cloud.githubusercontent.com/assets/9445462/25675550/829efa78-305c-11e7-9d71-3acfbc033421.png]]
 
+	@startuml
+	actor user
+	entity mainserver
+	entity loadbalancer
+	entity executionnode
+	user-> mainserver : status
+	activate mainserver
+	mainserver -> loadbalancer :connectionCheck
+	activate loadbalancer
+	loadbalancer -> executionnode :connectionCheck
+	activate executionnode
+	executionnode -> loadbalancer :response
+	deactivate executionnode
+	loadbalancer -> mainserver :response
+	deactivate loadbalancer
+	mainserver -> user :response
+	deactivate mainserver
+	@enduml
+
+
 2) Lab check from user
 
 [[https://cloud.githubusercontent.com/assets/9445462/25675535/70090142-305c-11e7-9959-7ba6107d1c39.png]]
 
+	@startuml
+	actor user
+	entity mainserver
+	database mysql
+	user-> mainserver : /scoreboard/:Lab_no
+	activate mainserver
+	mainserver -> mysql :query for lab 
+	mainserver -> user :response
+	deactivate mainserver
+	@enduml
+
 3) submission event from user
 
 [[https://cloud.githubusercontent.com/assets/9445462/25697633/5a709e94-30d9-11e7-8dd2-665405c13a5c.png]]
+
+	@startuml
+	actor user
+	entity mainserver
+	database mysql
+	entity loadbalancer
+	entity executionnode
+	entity gitlab
+	user -> gitlab :save_code
+	user-> mainserver : submission
+	activate mainserver
+	mainserver -> loadbalancer :submit
+	activate loadbalancer
+	loadbalancer -> executionnode :requestrun
+	activate executionnode
+	executionnode ->gitlab :get_code
+	activate gitlab
+	gitlab -> executionnode :code
+	deactivate gitlab
+	executionnode -> loadbalancer :sendScores
+	loadbalancer -> mysql :save_code
+	deactivate executionnode
+	loadbalancer -> mainserver :results
+	deactivate loadbalancer
+	mainserver -> user :scores
+	deactivate mainserver
+	@enduml
