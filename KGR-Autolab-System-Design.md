@@ -45,3 +45,7 @@ The application has 5 main components:
 2) Lab check from user
 
 [[https://cloud.githubusercontent.com/assets/9445462/25675535/70090142-305c-11e7-9959-7ba6107d1c39.png]]
+
+3) submission event from user
+
+[[https://cloud.githubusercontent.com/assets/9445462/25697633/5a709e94-30d9-11e7-8dd2-665405c13a5c.png]]
