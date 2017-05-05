@@ -138,11 +138,16 @@ JS Promises - [Bluebird](https://github.com/petkaantonov/bluebird)
 [microservices](https://github.com/mfornos/awesome-microservices#nodejs) - microservices libraries for node js    
 [ES6 modules](https://www.sitepoint.com/javascript-modules-bundling-transpiling/)    
 Babel - javascript compiler that turns the latest JS/ES code to earlier versions [website](https://babeljs.io/), [review](http://codemix.com/blog/why-babel-matters)    
+[feathers](https://feathersjs.com/) - open source REST and realtime API layer    
 API Documentation tools --> [swagger](http://swagger.io/), [APIdocs](http://apidocjs.com/), [slate](https://github.com/lord/slate), [loopback](http://loopback.io/resources/), [comparison](http://loopback.io/resources/#compare)    
 Cookies: nodejs - [tough-cookie](https://github.com/salesforce/tough-cookie), [cookies](https://github.com/pillarjs/cookies);  browser - [js-cookie](https://github.com/js-cookie/js-cookie), [Cookies](https://github.com/ScottHamper/Cookies)    
 Pure JS Webapp frameworks - [Meteor](https://www.meteor.com/), [sails](http://sailsjs.com/)    
 [express-limiter](https://www.npmjs.com/package/express-limiter) - express rate limiting package    
 Node.js frameworks - [compilation](http://nodeframework.com/), [review](http://www.capitalone.io/blog/contrasting-enterprise-nodejs-frameworks/), [tutorial](https://code.tutsplus.com/tutorials/build-a-complete-mvc-website-with-expressjs--net-34168)    
+load balancers - [node-http-proxy](https://github.com/nodejitsu/node-http-proxy), [bouncy](https://github.com/substack/bouncy), [websockets+node-http-proxy](http://goldfirestudios.com/blog/136/Horizontally-Scaling-Node.js-and-WebSockets-with-Redis), [scaling review](http://adrianmejia.com/blog/2016/03/23/how-to-scale-a-nodejs-app-based-on-number-of-users/)      
+Scaling node.js apps - [slides](https://speakerdeck.com/modulus/planning-for-the-horizontal-scaling-node-dot-js-applications), [video](https://www.youtube.com/watch?v=TsOySquMh3A)    
+Service discovery - [seaport](https://github.com/substack/seaport),     
+[browserify](http://browserify.org/) - for having require in browser code    
 
 ## Secure VMs ##
 https://susestudio.com/    
