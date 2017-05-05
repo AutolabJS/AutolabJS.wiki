@@ -145,8 +145,8 @@ Pure JS Webapp frameworks - [Meteor](https://www.meteor.com/), [sails](http://sa
 [express-limiter](https://www.npmjs.com/package/express-limiter) - express rate limiting package    
 Node.js frameworks - [compilation](http://nodeframework.com/), [review](http://www.capitalone.io/blog/contrasting-enterprise-nodejs-frameworks/), [tutorial](https://code.tutsplus.com/tutorials/build-a-complete-mvc-website-with-expressjs--net-34168)    
 load balancers - [node-http-proxy](https://github.com/nodejitsu/node-http-proxy), [bouncy](https://github.com/substack/bouncy), [websockets+node-http-proxy](http://goldfirestudios.com/blog/136/Horizontally-Scaling-Node.js-and-WebSockets-with-Redis), [scaling review](http://adrianmejia.com/blog/2016/03/23/how-to-scale-a-nodejs-app-based-on-number-of-users/)      
-Scaling node.js apps - [slides](https://speakerdeck.com/modulus/planning-for-the-horizontal-scaling-node-dot-js-applications), [video](https://www.youtube.com/watch?v=TsOySquMh3A)    
-Service discovery - [seaport](https://github.com/substack/seaport),     
+Scaling node.js apps - [slides](https://speakerdeck.com/modulus/planning-for-the-horizontal-scaling-node-dot-js-applications), [video](https://www.youtube.com/watch?v=TsOySquMh3A), [standard options](http://cjihrig.com/blog/scaling-node-js-applications/)    
+Service discovery - [seaport](https://github.com/substack/seaport)     
 [browserify](http://browserify.org/) - for having require in browser code    
 
 ## Secure VMs ##
