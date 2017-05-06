@@ -1,5 +1,5 @@
 
-### Dictionary Index of notes on feature requests ###
+### Index of notes on feature requests ###
 
 * [Enrollment](https://github.com/prasadtalasila/JavaAutolab/wiki/FR-Enrollment)
 * [Logs to User](https://github.com/prasadtalasila/JavaAutolab/wiki/FR-Logs-to-User)
