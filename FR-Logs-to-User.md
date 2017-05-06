@@ -1,9 +1,11 @@
 The display of logs to user after an evaluation. We can make the following choices.
 
-1. No logs (logs: disable)
-2. Return compilation and run-time errors (logs: tools)
-3. Return program output (logs: output)
-4. Return stack trace log (logs: strace)
+| Instructor Preference | mode for logs |
+|-------- |:----------:|
+| No logs |  disable |
+| Return compilation and run-time errors |  tools |
+| Return program output |  output |
+| Return stack trace log |  strace |
 
 All the above listed modes except disable mode are disjoint. Thus the modes such as tools / output / strace can be combined to provide more complete logs.    
 
