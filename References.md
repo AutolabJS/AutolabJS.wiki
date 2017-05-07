@@ -20,7 +20,7 @@ MIT tools:
  
 
 ## Complementary Code Components ##
-[electron](https://electron.atom.io/) - cross platform desktop apps (use for installation), GUI for autolabcli    
+[electron](https://electron.atom.io/) - cross platform desktop apps (use for installation), GUI for autolabcli, [review](http://www.codemag.com/article/1603041)    
 https://github.com/openHPI/codeocean    
 https://github.com/Coding/WebIDE, https://coding.net/    
 http://www.tutorialspoint.com/codingground.htm    
