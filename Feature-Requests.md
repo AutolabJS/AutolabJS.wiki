@@ -5,6 +5,7 @@ The desirable features for the AutoLab software are listed below in the descendi
 1. Show server time in the top-menu with a clock ticking. Use moment.js on the client side to fulfill this requirement.
 1. Make the repository structure semantically close with language names from drop-down menu of submit page. We can provide folder name in the brackets language name in the drop down menu.    
 1. Provision for explicit specification of author solutions repository. See [issue #46](https://github.com/prasadtalasila/JavaAutolab/issues/46).
+1. Give helpful debug log messages for two frequent mistakes -- missing file, missing directory.    
 1. Preserve the last entered form settings on the submit form page. This would reduce the submission work for the student. Use cookies for this feature. See libraries - [cookies.js](https://developer.mozilla.org/en-US/docs/Web/API/Document/cookie/Simple_document.cookie_framework), [scott hamper](https://www.npmjs.com/package/cookies-js)    
 1. Revaluation button in admin section. Once a revaluation is requested, take the list of students from DB table, revaluate for all the commits of specified lab and add an extra column in the existing lab scores table. Once the instructor approves the suggested changes, update the lab scores column from revaluation column. See [FR notes on this feature](https://github.com/prasadtalasila/JavaAutolab/wiki/FR-Processing-of-Evaluation-Requests)    
 1. Script to initialize course, instructor, students and projects for a course. The script can use GitLab API to complete this step.    
@@ -30,6 +31,7 @@ The desirable features for the AutoLab software are listed below in the descendi
 1. Provide support for different testing strategies using testing libraries like JUnit, Mockito and Cucumber.    
 1. Right now, each test requires separate compilation and run. If all tests belong to JUnit, we can use/refactor [JUnit](https://github.com/junit-team/junit) and [JUnitParams](https://github.com/Pragmatists/JUnitParams) to complete testing much more quickly. See JUnit runners, theories and results classes/packages. They are enormously helpful in cutting down the Java testing time by at least 80%.
 1. Select an architecture (either MVC) or microservices and refactor the code appropriately. Before refactoring the architecture, select appropriate ER model for the database and move to a lighter, scalable database than MySQL. While doing this, we need to keep in mind the need to distribute the execution node to the student. We also need to think about the possibility of refactoring load balancer into two sub-components: one is load balancer which can be taken care of by HAProxy and other is the controller which is application specific.
+1. Private scoreboard - give instructor an option to hide the scoreboard.
 1. An *orchestrator/agent* component in a computer that runs execution nodes. The orchestrator can create / start / stop / destroy the execution nodes on demand from load balancer.
 1. A portable *orchestrator/agent* component put on a live Linux distribution with a ready to run status. The security requirements must still be satisfied.    
 
