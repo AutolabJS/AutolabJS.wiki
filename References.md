@@ -87,6 +87,7 @@ https://github.com/tumf/ansible-unit-test
 [Commander - commandline interfaces in node.js](https://github.com/tj/commander.js)    
 [inquirer](https://github.com/sboudrias/Inquirer.js) - A collection of common interactive command line user interfaces.    
 [Node.js REPL module](https://nodejs.org/api/repl.html)    
+SWIM - a distributed service discovery algorithm [paper](https://www.cs.cornell.edu/%7Easdas/research/dsn02-swim.pdf), [js module](https://github.com/mrhooray/swim-js)    
 [Shelljs - portable UNIX shell in JS](https://www.npmjs.com/package/shelljs)    
 [execa - child process mgmt](https://www.npmjs.com/package/execa)    
 [Nesh - Node.js interactive shell](http://danielgtaylor.github.io/nesh/)    
@@ -182,7 +183,7 @@ istanbul - code coverage tool [website](https://github.com/gotwarlost/istanbul),
 cucumber - BDD tool [website](https://cucumber.io/), [cucumber.js](https://github.com/cucumber/cucumber-js)    
 overview - [article](https://medium.com/london-nodejs/useful-tools-for-your-node-js-projects-20fd1f7c860a#.j2tlufc36)    
 [ESLint config generator](http://rapilabs.github.io/eslintrc-generator/)    
-
+flame graphs - [cpu](https://github.com/mrhooray/torch), [node.js](https://nodejs.org/en/blog/uncategorized/profiling-node-js/), [Brendon Gregg's repo](https://github.com/brendangregg/FlameGraph/), [node-stackvis](https://github.com/joyent/node-stackvis)    
 
 ## Java Libraries ##
 [List of open source Java tools / libraries](https://java-source.net/), see [Code Analyzers](https://java-source.net/open-source/code-analyzers), [Code Beautifiers](https://java-source.net/open-source/code-beautifiers), [Code Coverage Tools](https://java-source.net/open-source/code-coverage), [Profilers](https://java-source.net/open-source/profilers)    
