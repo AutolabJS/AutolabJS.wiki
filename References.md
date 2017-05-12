@@ -31,6 +31,9 @@ https://github.com/ajaxorg/ace
 https://kubernetes.io    
 Install Cloud9 locally - [1](https://ubuntuforums.org/showthread.php?t=1813076), [2](http://blog.viniciusprado.org/how-to-install-and-configure-cloud9-in-your-own-server/), [3](https://mastersymfony.com/devops/installing-cloud9-web-ide), [4](http://askubuntu.com/questions/179119/hosting-my-own-cloud-ide-like-cloud9)    
 https://wiki.eclipse.org/Orion    
+https://github.com/Netflix/Hystrix    
+https://github.com/Netflix/Hystrix/tree/master/hystrix-dashboard    
+DB + Cache - [Redis](https://redis.io/), [review](http://www.infoworld.com/article/3063161/application-development/why-redis-beats-memcached-for-caching.html), [EVCache](https://github.com/Netflix/EVCache)    
 http://cloudcoder.org/    
 https://github.com/cloudcoderdotorg/CloudCoder    
 https://about.gitlab.com/    
