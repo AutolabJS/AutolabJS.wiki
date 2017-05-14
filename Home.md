@@ -1,4 +1,4 @@
-Welcome to the JavaAutolab wiki!
+Welcome to the AutolabJS wiki!
 
 Use the navigation sidebar to get to the page of interest.
 
