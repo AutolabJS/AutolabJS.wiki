@@ -1,5 +1,6 @@
 [Home](https://github.com/prasadtalasila/JavaAutolab/wiki)
 
+#### [Project Goals](https://github.com/AutolabJS/AutolabJS/wiki/Project-Goals) ####
 
 ### User Documentation ###
 #### [Stable (v0.1)](https://github.com/prasadtalasila/JavaAutolab/wiki/v0.1) ####
