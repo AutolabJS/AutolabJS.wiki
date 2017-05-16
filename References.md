@@ -46,8 +46,9 @@ gitlab - [install tutorial](https://www.digitalocean.com/community/tutorials/how
 docker - [survey](https://www.datadoghq.com/docker-adoption/)    
 [travis-ci](https://github.com/travis-ci/travis-ci) has open-source components that are useful to our project. Especially, look at [worker](https://github.com/travis-ci/worker) and [travis-build](https://github.com/travis-ci/travis-build)    
 [Kong](https://github.com/Mashape/kong/) - NGNIX API Gateway with built-in authentication, [review](https://stackshare.io/mashape/how-mashape-manages-over-15000-apis-and-microservices), [website](https://getkong.org/)            
-[Zuul](https://github.com/Netflix/zuul) - Load balancer and dynamic router from Netflix
+[Zuul](https://github.com/Netflix/zuul) - Load balancer and dynamic router from Netflix    
 [deployd](http://deployd.com/) - another API builder    
+[muguet](https://github.com/mattallty/muguet) - DNS Server and Reverse proxy for Docker    
 GitLab may be heavily for some installations. For lightweight alternatives, see [jgit](https://eclipse.org/jgit/)-based [gitblit](http://gitblit.com/)   
 [Gitiles](https://gerrit.googlesource.com/gitiles/) - web-hosting of git repositories    
 loki.js - lightweight NoSQL DB for Node.js and Browser [website](https://github.com/techfort/LokiJS) and [GitHub](https://github.com/techfort/LokiJS)    
