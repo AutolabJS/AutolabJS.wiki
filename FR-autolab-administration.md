@@ -18,5 +18,17 @@ We can implement a solution based on one of the following approaches.
 3. npm commands    
     An npm-based commands would integrate better with the rest of the application though. We can use the usual tricks of PM2, ShellJS to wrap shell scripts, ansible scripts etc. For a sample, see [whiteboard](https://github.com/prampey/Whiteboard). 
 
-4. dedicated npm package called autolabctl which is similar to autolabcli    
+4. dedicated npm package called autolab which is similar to autolabcli    
     Since caporal.js implements all the best ideas of command-based interface, it is better to implement the autolabctl script using caporal.js. caporal.js is a library for building commandline apps in node.js [website](https://github.com/mattallty/Caporal.js), [tutorial](https://www.sitepoint.com/scaffolding-tool-caporal-js/)      
+
+5. Web interface
+    Apart from instructor section, we can also have a separate admin section where the administrative actions are performed are placed. Or we can merge the administrative work with instructor section.
+
+### Architecture ###
+We have to use an MVC architecture to separate the UI from controller and program logic. Done properly, we can easily change the view to make the autolabctl application work in GUI mode. Considering the choice of commandline / GUI mode usage, it is better to use electron-base to build the application.
+
+Questions to answer:
+
+1. Why build another application? Why can't the administrative be part of autolabcli? A good example is azure crossplatform cli.
+1. Why have two versions - CLI and GUI versions of the application?
+1. What are the advantages of cli / GUI approach over web application approach?
