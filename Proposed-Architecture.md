@@ -1,11 +1,14 @@
 **NOTE:** This page is a work in progress.
 
 ### Architectural Principles ###
-Put down the architectural principles first
 
 1. **Transactions**    
     1. There is a clear treatment of each evaluation request as a transaction. There would be a clear traceability of all transactions.
     1. Two equivalent submissions that are equivalent from tests point of view would receive same evaluation
+1. **Security**    
+    1. All services communicate securely.
+    1. All the evaluation transactions happen securely and are verifiable by examination committee (audit team).
+    1. Upon permission from instructor, a student can verify an evaluation transaction.
 1. Follow **Microservices Architecture** by adhering to the principles of:
     1. **Resilience**    
     Each service would have multiple running instances to provide service in case of failure. Failure of one service does not fail the system. The system fails gracefully. 
@@ -17,6 +20,16 @@ Put down the architectural principles first
     The system should be installable, operable, maintainable, upgradable by a single instructor for up to 10,000 students
     1. **Backward Compatibility**    
     Components behave nicely and have backward compatibility with older components. Upgrade of any part of the system would only enhance the functionality of the system. An upgrade of a part should never degrade or break the system.
+1. **Mobility**    
+    All the service instances should have the mobility. A running service instance can be shutdown in one computer and respawned in another computer. None of the other dependent service instances would notice the mobility.
+1. **Interoperability**    
+    The core competence of the system is _automatic program evaluation at scale_. This evaluation service is to be available as a service. All other peripheral services such as user-interface are better outsourced to learning management systems such as Moodle.
+1. **Liveliness**    
+    System would not contain any dead components / code / parts. Reducing the lines of code footprint of the system is a priority.
+
+
+### Design Principles ###
+Follow object-oriented analysis and design. Make each service instance correspond to one object. Provide a system-wide unique name for each service end point. 
 
 ### Physical Architecture ###
 Show an architectural diagram with
