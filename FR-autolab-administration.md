@@ -27,6 +27,8 @@ We can implement a solution based on one of the following approaches.
 ### Architecture ###
 We have to use an MVC architecture to separate the UI from controller and program logic. Done properly, we can easily change the view to make the autolabctl application work in GUI mode. Considering the choice of commandline / GUI mode usage, it is better to use electron-base to build the application.
 
+One disadvantage of Electron-based application though is the initial startup size. As mentioned by @SebastinSanty, even a hello world Electron application is ~50MB in size. Such a huge size may be a deterrent for simple applications. Even more so, the faulty code base of 50MB coming into the application is certainly going to reduce the resilience of the application.
+
 Questions to answer:
 
 1. Why build another application? Why can't the administrative be part of autolabcli? A good example is azure crossplatform cli.
