@@ -14,6 +14,7 @@
 + [Fancy Features](https://github.com/prasadtalasila/JavaAutolab/wiki/Fancy-Features)    
 + [Testing](https://github.com/prasadtalasila/JavaAutolab/wiki/Testing)
 + [Architecture](https://github.com/prasadtalasila/JavaAutolab/wiki/Application-Architecture)   
+    + [Proposed Architecture](https://github.com/AutolabJS/AutolabJS/wiki/Proposed-Architecture)    
 + [Design Notes](https://github.com/prasadtalasila/JavaAutolab/wiki/Design-Notes)   
 + [Refactoring-2017](https://github.com/prasadtalasila/JavaAutolab/wiki/Refactoring-2017)    
 + [Research Survey](https://github.com/prasadtalasila/JavaAutolab/wiki/Research-Survey)    
