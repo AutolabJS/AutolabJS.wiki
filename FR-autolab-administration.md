@@ -34,3 +34,4 @@ Questions to answer:
 1. Why build another application? Why can't the administrative be part of autolabcli? A good example is azure crossplatform cli.
 1. Why have two versions - CLI and GUI versions of the application?
 1. What are the advantages of cli / GUI approach over web application approach?
+1. Isn't the controller of MVC done Servlets way a simple control class forcing procedural programming paradigm on the whole MVC interaction?
