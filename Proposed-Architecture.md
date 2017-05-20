@@ -3,9 +3,26 @@
 ### Architectural Principles ###
 Put down the architectural principles first
 
+1. **Transactions**    
+    1. There is a clear treatment of each evaluation request as a transaction. There would be a clear traceability of all transactions.
+    1. Two equivalent submissions that are equivalent from tests point of view would receive same evaluation
+1. Follow **Microservices Architecture** by adhering to the principles of:
+    1. **Resilience**    
+    Each service would have multiple running instances to provide service in case of failure. Failure of one service does not fail the system. The system fails gracefully. 
+    1. **Monitoring**    
+    There would be a separate monitoring service to log and monitor the real-time performance of the system
+    1. **Distributed system**    
+    All the components are going to be distributed on Internet. This is especially true for evaluation nodes.
+    1. **Automation**    
+    The system should be installable, operable, maintainable, upgradable by a single instructor for up to 10,000 students
+    1. **Backward Compatibility**    
+    Components behave nicely and have backward compatibility with older components. Upgrade of any part of the system would only enhance the functionality of the system. An upgrade of a part should never degrade or break the system.
+
 ### Physical Architecture ###
 Show an architectural diagram with
 
+*. Match the architecture with domain metaphor    
+    All components of physical architecture must be understood by a non-CS instructor.
 * microservices architecture with service discovery ideas from [seneca.js](http://senecajs.org/)
 * identity and distributed discovery using ideas from scaling websites, Internet, MIT Reed's paper
 * distributed, trust worthy evaluation on student's computers using exam protocols. 
@@ -23,4 +40,6 @@ Show an architectural diagram with
     They talk about action loops, CoS
 1. Papers of [Rosario Giustolisi](https://scholar.google.co.in/citations?user=oU-zeikAAAAJ&hl=en)
 1. [seneca.js](http://senecajs.org/)
-1. 
+1. Scaling web applications - [Brandon Cannaday](https://www.youtube.com/watch?v=TsOySquMh3A), [Chander Dhall](https://www.youtube.com/watch?v=tQ2V9QSv48M), [AWS Way](https://www.youtube.com/watch?v=n28lDDdlnVg)
+1. Microservices architecture - [Sam Newman](https://www.youtube.com/watch?v=PFQnNFe27kU), [Netflix](https://www.youtube.com/watch?v=57UK46qfBLY), [Netflix evolution](https://www.youtube.com/watch?v=CZ3wIuvmHeM)
+1. Node.js with redis - [1](https://www.youtube.com/watch?v=0g9Jag4az0g), [tutorial](https://www.youtube.com/watch?v=9S-mphgE5fA)
