@@ -43,6 +43,7 @@ Show an architectural diagram with
 
 
 #### References ####
+1. Design Principles behind Smalltalk, Dan Ingalls [paper](http://www.cs.virginia.edu/~evans/cs655/readings/smalltalk.html)
 1. Design and Analysis of Secure Exam Protocols, [Rosario GIUSTOLISI](https://sites.google.com/site/sarogiustolisi/) at University of Luxembourg [thesis](https://arxiv.org/pdf/1512.04751.pdf)
 1. Remark!: A Secure Protocol for Remote Exams, Rosario Giustolisi
 1. Trustworthy Exams Without Trusted Parties, Giampaolo Bella et al., Elsevier Computers & Security [paper](https://sites.google.com/site/sarogiustolisi/jw5_round2.pdf?attredirects=0&d=1), [another version](https://sites.google.com/site/sarogiustolisi/paper_189.pdf?attredirects=0)
