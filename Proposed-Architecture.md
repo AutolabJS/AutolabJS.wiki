@@ -1,6 +1,7 @@
 **NOTE:** This page is a work in progress.
 
 ### Architectural Principles ###
+Architectural principles are listed here in the descending order of priority.
 
 1. **Transactions**    
     1. There is a clear treatment of each evaluation request as a transaction. There would be a clear traceability of all transactions.
@@ -9,6 +10,12 @@
     1. All services communicate securely.
     1. All the evaluation transactions happen securely and are verifiable by examination committee (audit team).
     1. Upon permission from instructor, a student can verify an evaluation transaction.
+    1. Protection against cheating or plagiarism.
+1. **Liveliness**    
+    1. System would not contain any dead components / code / parts. Reducing the lines of code footprint of the system is a priority.
+    1. Rarely used parts of the code become optionally installable plug-ins
+1. **Interoperability**    
+    The core competence of the system is _automatic program evaluation at scale_. This evaluation service is to be available as a service. All other peripheral services such as user-interface are better outsourced to learning management systems such as Moodle.
 1. **Collaboration**
     1. Three kinds of collaboration -- Teacher-student, Teacher-Teacher and Student-Student collaborations -- are to be naturally enabled.
     1. Concurrent, recursive workspaces to facilitate three kinds of collaboration.
@@ -30,11 +37,6 @@
     Components behave nicely and have backward compatibility with older components. Upgrade of any part of the system would only enhance the functionality of the system. A part upgrade should never degrade or break the system.
 1. **Mobility**    
     All the service instances should have the mobility. A running service instance can be shutdown in one computer and respawned in another computer. None of the other dependent service instances would notice the mobility.
-1. **Interoperability**    
-    The core competence of the system is _automatic program evaluation at scale_. This evaluation service is to be available as a service. All other peripheral services such as user-interface are better outsourced to learning management systems such as Moodle.
-1. **Liveliness**    
-    1. System would not contain any dead components / code / parts. Reducing the lines of code footprint of the system is a priority.
-    1. Rarely used parts of the code become optionally installable plug-ins
 
 
 ### Design Principles ###
