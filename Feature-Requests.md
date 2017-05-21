@@ -1,13 +1,13 @@
 The desirable features for the AutoLab software are listed below in the descending order of priority.    
 
-1. Correctly display _time of submission_ column on the scoreboard. See [issue #107](https://github.com/prasadtalasila/JavaAutolab/issues/107).      
-1. Provide log display settings for each lab. See the related [notes](https://github.com/prasadtalasila/JavaAutolab/wiki/FR-Logs-to-User) and [issue](https://github.com/prasadtalasila/JavaAutolab/issues/164).     
+1. Correctly display _time of submission_ column on the scoreboard. See [issue #107](https://github.com/AutolabJS/AutolabJS/issues/107).      
+1. Provide log display settings for each lab. See the related [notes](https://github.com/AutolabJS/AutolabJS/wiki/FR-Logs-to-User) and [issue](https://github.com/AutolabJS/AutolabJS/issues/164).     
 1. Show server time in the top-menu with a clock ticking. Use moment.js on the client side to fulfill this requirement.
 1. Make the repository structure semantically close with language names from drop-down menu of submit page. We can provide folder name in the brackets language name in the drop down menu.    
-1. Provision for explicit specification of author solutions repository. See [issue #46](https://github.com/prasadtalasila/JavaAutolab/issues/46).
+1. Provision for explicit specification of author solutions repository. See [issue #46](https://github.com/AutolabJS/AutolabJS/issues/46).
 1. Give helpful debug log messages for two frequent mistakes -- missing file, missing directory.    
 1. Preserve the last entered form settings on the submit form page. This would reduce the submission work for the student. Use cookies for this feature. See libraries - [cookies.js](https://developer.mozilla.org/en-US/docs/Web/API/Document/cookie/Simple_document.cookie_framework), [scott hamper](https://www.npmjs.com/package/cookies-js)    
-1. Revaluation button in admin section. Once a revaluation is requested, take the list of students from DB table, revaluate for all the commits of specified lab and add an extra column in the existing lab scores table. Once the instructor approves the suggested changes, update the lab scores column from revaluation column. See [FR notes on this feature](https://github.com/prasadtalasila/JavaAutolab/wiki/FR-Processing-of-Evaluation-Requests)    
+1. Revaluation button in admin section. Once a revaluation is requested, take the list of students from DB table, revaluate for all the commits of specified lab and add an extra column in the existing lab scores table. Once the instructor approves the suggested changes, update the lab scores column from revaluation column. See [FR notes on this feature](https://github.com/AutolabJS/AutolabJS/wiki/FR-Processing-of-Evaluation-Requests)    
 1. Script to initialize course, instructor, students and projects for a course. The script can use GitLab API to complete this step.    
 1. Single commandline interface for autolab administration. See [autolabctl](https://github.com/AutolabJS/AutolabJS/wiki/FR-autolabctl) feature request.       
 1. Addition of socket.io event on client and main server to fetch the score of a user.
@@ -22,7 +22,7 @@ The desirable features for the AutoLab software are listed below in the descendi
 1. Document source code using [jsdoc](http://usejsdoc.org/).
 1. Give warning message to user when a browser's back button is pressed.  Inform the user of a way to go to home page. If the user still wishes to go back to a previously visited website, let the user exercise that option.
 1. Refactor the execution.sh script into template approach. Provide a webpage to administrator for composing changing parts of the execution.sh. The newly created execution.sh gets committed to the lab_author/lab# repository. By default, support unit testing strategy. We may also think about migration scripts in execution nodes to a javascript/python environment.
-1. Refactor load balancer into two sub-components. One is responsible for communication with other components. Another one is responsible for scheduling and dynamic provisioning of execution nodes. [See issue #35](https://github.com/prasadtalasila/JavaAutolab/issues/35).
+1. Refactor load balancer into two sub-components. One is responsible for communication with other components. Another one is responsible for scheduling and dynamic provisioning of execution nodes. [See issue #35](https://github.com/AutolabJS/AutolabJS/issues/35).
 1. Change the encryption library to libsodium (NaCl). All communication between web application / load balancer / execution nodes must be using symmetric session key.
 1. Add valid SSL certificates from [letsencrypt](https://letsencrypt.org/).    
 1. Subnet access control restriction for each lab. Access logs at one place for both web application / client front end and gitlab. Have a separate module to detect and mitigate DoS attacks. This module acts as a application firewall for the AutoLab web application. Any DoS protection module must review the best practices of application firewalls. One of the requirements here would be to translate high-level administrator directives to low-level packet-level firewall filter rules. This is possible using API gateway module such as Kong. Before using Kong API gatway, contemplate its advantages over NGINX use case.        
@@ -51,7 +51,7 @@ The desirable features for the AutoLab software are listed below in the descendi
 1. Prevent repeated submissions of the same code.      
 1. Keep track of autolab services using [ELK Stack](http://logz.io/learn/complete-guide-elk-stack/).
 1. Package the application with a Vagrant box.  I think we can complement either of the approaches with a Vagrant template. The idea would be to give a Vagrant template similar to [Didit](https://github.com/maxg/didit) project, and let Ansible/Python packaging installer run inside the Vagrant VM. All the containers we are spawning can run in the Vagrant box. Since, we preallocate the memory to a vagrant virtualbox, all the containers get dedicated memory as well.    
-1. Refactor load balancer as suggested in [this](https://github.com/prasadtalasila/JavaAutolab/issues/35) issue.    
+1. Refactor load balancer as suggested in [this](https://github.com/AutolabJS/AutolabJS/issues/35) issue.    
 1. Refactor view part of web application using react and redux libraries.    
 1. Integrate [GitHub classroom](https://classroom.github.com/) into the web application part of Autolab.    
 
