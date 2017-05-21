@@ -3,7 +3,7 @@
 #### [Project Goals](https://github.com/AutolabJS/AutolabJS/wiki/Project-Goals) ####
 
 ### User Documentation ###
-#### [AutolabJS v0.2.0)](https://github.com/AutolabJS/AutolabJS/wiki/v0.2.0) ####
+#### [AutolabJS v0.2.0](https://github.com/AutolabJS/AutolabJS/wiki/v0.2.0) ####
 #### [AutolabJS v0.1](https://github.com/AutolabJS/AutolabJS/wiki/v0.1) ####
 #### [Development (v0.2.1-beta)](https://github.com/AutolabJS/AutolabJS/wiki/v0.2.1-beta) ####
 
