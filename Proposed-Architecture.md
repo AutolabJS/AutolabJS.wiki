@@ -37,6 +37,7 @@ Architectural principles are listed here in the descending order of priority.
     Components behave nicely and have backward compatibility with older components. Upgrade of any part of the system would only enhance the functionality of the system. A part upgrade should never degrade or break the system.
 1. **Mobility**    
     All the service instances should have the mobility. A running service instance can be shutdown in one computer and respawned in another computer. None of the other dependent service instances would notice the mobility.
+    Use **late binding** idea aggressively to support mobility.
 
 
 ### Design Principles ###
