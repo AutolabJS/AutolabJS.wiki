@@ -9,23 +9,32 @@
     1. All services communicate securely.
     1. All the evaluation transactions happen securely and are verifiable by examination committee (audit team).
     1. Upon permission from instructor, a student can verify an evaluation transaction.
-1. Follow **Microservices Architecture** by adhering to the principles of:
+1. **Collaboration**
+    1. Three kinds of collaboration -- Teacher-student, Teacher-Teacher and Student-Student collaborations -- are to be naturally enabled.
+    1. Concurrent, recursive workspaces to facilitate three kinds of collaboration.
+    1. A yardstick of collaboration is to make the collaboration as easy as group study with  on-demand, real-time result verification from the system.
+1. Follow **Microservices Architecture** by adhering to the principles of: 
     1. **Resilience**    
-    Each service would have multiple running instances to provide service in case of failure. Failure of one service does not fail the system. The system fails gracefully. 
+        * Each service would have multiple running instances to provide service in case of failure. Failure of one service does not fail the system. The system fails gracefully.    
+        * Under no circumstances, can the user code or plug-ins break the functionality of the system.
+    1. **Modularity**    
+        * Each service is implemented using a single module / component / object.
+        * All communications between objects is via REST messages
     1. **Monitoring**    
     There would be a separate monitoring service to log and monitor the real-time performance of the system
     1. **Distributed system**    
     All the components are going to be distributed on Internet. This is especially true for evaluation nodes.
     1. **Automation**    
     The system should be installable, operable, maintainable, upgradable by a single instructor for up to 10,000 students
-    1. **Backward Compatibility**    
-    Components behave nicely and have backward compatibility with older components. Upgrade of any part of the system would only enhance the functionality of the system. An upgrade of a part should never degrade or break the system.
+    1. **Evolution with Backward Compatibility**    
+    Components behave nicely and have backward compatibility with older components. Upgrade of any part of the system would only enhance the functionality of the system. A part upgrade should never degrade or break the system.
 1. **Mobility**    
     All the service instances should have the mobility. A running service instance can be shutdown in one computer and respawned in another computer. None of the other dependent service instances would notice the mobility.
 1. **Interoperability**    
     The core competence of the system is _automatic program evaluation at scale_. This evaluation service is to be available as a service. All other peripheral services such as user-interface are better outsourced to learning management systems such as Moodle.
 1. **Liveliness**    
-    System would not contain any dead components / code / parts. Reducing the lines of code footprint of the system is a priority.
+    1. System would not contain any dead components / code / parts. Reducing the lines of code footprint of the system is a priority.
+    1. Rarely used parts of the code become optionally installable plug-ins
 
 
 ### Design Principles ###
@@ -48,6 +57,7 @@ Show an architectural diagram with
 1. Distributed synchronization architecture implemented in [Open Cobalt](http://www.opencobalt.net/about/synchronization-architecture) and [Croquet](https://en.wikipedia.org/wiki/Croquet_Project)
 1. Croquet - A collaborative system architecture [paper](http://liacs.leidenuniv.nl/~verbeekfj/courses/hci/Croquet2003-paper.pdf)
 1. David Reed's - [atomic actions](https://pdfs.semanticscholar.org/a05c/a97c7128fe9b74b550896291797f1573dcd2.pdf), naming and synchronization in decentralized system.
+1. See the collaborative workspaces as implemented in _Croquet_ and _Open Cobalt_.
 1. Design and Analysis of Secure Exam Protocols, [Rosario GIUSTOLISI](https://sites.google.com/site/sarogiustolisi/) at University of Luxembourg [thesis](https://arxiv.org/pdf/1512.04751.pdf)
 1. Remark!: A Secure Protocol for Remote Exams, Rosario Giustolisi
 1. Trustworthy Exams Without Trusted Parties, Giampaolo Bella et al., Elsevier Computers & Security [paper](https://sites.google.com/site/sarogiustolisi/jw5_round2.pdf?attredirects=0&d=1), [another version](https://sites.google.com/site/sarogiustolisi/paper_189.pdf?attredirects=0)
