@@ -161,7 +161,7 @@ Scaling node.js apps - [slides](https://speakerdeck.com/modulus/planning-for-the
 Service discovery - [seaport](https://github.com/substack/seaport)     
 [browserify](http://browserify.org/) - for having require in browser code    
 SQL libraries - [sequelize](https://github.com/sequelize/sequelize), [pg](https://github.com/brianc/node-postgres), [mysql](https://github.com/mysqljs/mysql)    
-
+[highlight.js](https://highlightjs.org/) - LaTeX minted equivalent for node.js and browser    
 
 ## Secure VMs ##
 https://susestudio.com/    
