@@ -157,6 +157,8 @@ load balancers - [node-http-proxy](https://github.com/nodejitsu/node-http-proxy)
 Scaling node.js apps - [slides](https://speakerdeck.com/modulus/planning-for-the-horizontal-scaling-node-dot-js-applications), [video](https://www.youtube.com/watch?v=TsOySquMh3A), [standard options](http://cjihrig.com/blog/scaling-node-js-applications/)    
 Service discovery - [seaport](https://github.com/substack/seaport)     
 [browserify](http://browserify.org/) - for having require in browser code    
+SQL libraries - [sequelize](https://github.com/sequelize/sequelize), [pg](https://github.com/brianc/node-postgres), [mysql](https://github.com/mysqljs/mysql)    
+
 
 ## Secure VMs ##
 https://susestudio.com/    
