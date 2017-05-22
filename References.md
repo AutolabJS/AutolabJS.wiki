@@ -21,6 +21,7 @@ MIT tools:
 
 ## Complementary Code Components ##
 [electron](https://electron.atom.io/) - cross platform desktop apps (use for installation), GUI for autolabcli, [review](http://www.codemag.com/article/1603041)    
+[gittorrent](https://github.com/cjb/GitTorrent) - A decentralization of GitHub using BitTorrent and Bitcoin    
 https://github.com/openHPI/codeocean    
 https://github.com/Coding/WebIDE, https://coding.net/    
 http://www.tutorialspoint.com/codingground.htm    
@@ -194,6 +195,7 @@ cucumber - BDD tool [website](https://cucumber.io/), [cucumber.js](https://githu
 overview - [article](https://medium.com/london-nodejs/useful-tools-for-your-node-js-projects-20fd1f7c860a#.j2tlufc36)    
 [ESLint config generator](http://rapilabs.github.io/eslintrc-generator/)    
 flame graphs - [cpu](https://github.com/mrhooray/torch), [node.js](https://nodejs.org/en/blog/uncategorized/profiling-node-js/), [Brendon Gregg's repo](https://github.com/brendangregg/FlameGraph/), [node-stackvis](https://github.com/joyent/node-stackvis)    
+[standard.js](https://github.com/feross/standard) - JavaScript Style Guide, with linter & automatic code fixer    
 
 ## Java Libraries ##
 [List of open source Java tools / libraries](https://java-source.net/), see [Code Analyzers](https://java-source.net/open-source/code-analyzers), [Code Beautifiers](https://java-source.net/open-source/code-beautifiers), [Code Coverage Tools](https://java-source.net/open-source/code-coverage), [Profilers](https://java-source.net/open-source/profilers)    
