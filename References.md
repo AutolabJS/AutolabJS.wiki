@@ -23,6 +23,7 @@ MIT tools:
 [electron](https://electron.atom.io/) - cross platform desktop apps (use for installation), GUI for autolabcli, [review](http://www.codemag.com/article/1603041)    
 [gittorrent](https://github.com/cjb/GitTorrent) - A decentralization of GitHub using BitTorrent and Bitcoin    
 [IPFS](http://ipfs.io/) - A peer-to-peer hypermedia protocol to make the web faster, safer, and more open.    
+[Blockstack](https://blockstack.org) - Distributed P2P web with distributed DNS, PKI    [Blockstack-core](https://github.com/blockstack/blockstack-core), [blockstack organization](https://github.com/blockstack)    
 https://github.com/openHPI/codeocean    
 https://github.com/Coding/WebIDE, https://coding.net/    
 http://www.tutorialspoint.com/codingground.htm    
