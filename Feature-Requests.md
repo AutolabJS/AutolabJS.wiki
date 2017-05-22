@@ -13,7 +13,7 @@ The desirable features for the AutoLab software are listed below in the descendi
 1. Addition of socket.io event on client and main server to fetch the score of a user.
 1. A script to check for installation problems. This verification script would be run immediately after installation, addition of new execution nodes or with reconfiguration of any of the Autolab components. This would ideally be an [electron](https://electron.atom.io/)-based package.    
 1. Add gitlab live check to status page. Gitlab has health check token and status check URLs for all the components available on https://<base-url>/admin/health_check    
-1. Use ORM module in load balancer to interact with DB. A good use of ORM module would also protect the software against SQL injection attacks. See [Sequelize.js](http://docs.sequelizejs.com/en/v3/).
+1. Use ORM module in load balancer to interact with DB. A good use of ORM module would also protect the software against SQL injection attacks. See [Sequelize.js](http://docs.sequelizejs.com/en/v3/). Also migrate from MySQL to PostgreSQL. PostgreSQL supports JSON data type.
 1. Log support with various log-levels using [winston library](https://github.com/winstonjs/winston).
 1. Provision for environment variables where ever needed. No hard coding of filenames. Even magic constants, if any, will become environment variables.
 1. Automated update script. Again, this would ideally be an Ansible package.
