@@ -60,11 +60,15 @@ Show an architectural diagram with
 1. Distributed synchronization architecture implemented in [Open Cobalt](http://www.opencobalt.net/about/synchronization-architecture) and [Croquet](https://en.wikipedia.org/wiki/Croquet_Project)
 1. Croquet - A collaborative system architecture [paper](http://liacs.leidenuniv.nl/~verbeekfj/courses/hci/Croquet2003-paper.pdf)
 1. David Reed's - [atomic actions](https://pdfs.semanticscholar.org/a05c/a97c7128fe9b74b550896291797f1573dcd2.pdf), naming and synchronization in decentralized system.
+1. Thought Works [microservices page](https://martinfowler.com/microservices/) [paper](https://martinfowler.com/articles/microservices.html)
 1. See the collaborative workspaces as implemented in _Croquet_ and _Open Cobalt_.
 1. Remark!: A Secure Protocol for Remote Exams, Rosario Giustolisi
 1. See chapter on Coordination by Peter Denning and Thomas Malone which is part of the book "Interactive Computation", Dina Goldin (ed) et al., Springer, 2006.    
     They talk about action loops, CoS
 1. [seneca.js](http://senecajs.org/)
+1. Service registry and discovery - [SWIM in Seneca](https://github.com/senecajs/seneca-mesh), [Consul](https://www.consul.io/), [etcd](https://coreos.com/etcd), [zoo keeper](http://zookeeper.apache.org/)
 1. Scaling web applications - [Brandon Cannaday](https://www.youtube.com/watch?v=TsOySquMh3A), [Chander Dhall](https://www.youtube.com/watch?v=tQ2V9QSv48M), [AWS Way](https://www.youtube.com/watch?v=n28lDDdlnVg)
 1. Microservices architecture - [Sam Newman](https://www.youtube.com/watch?v=PFQnNFe27kU), [Netflix](https://www.youtube.com/watch?v=57UK46qfBLY), [Netflix evolution](https://www.youtube.com/watch?v=CZ3wIuvmHeM)
 1. Node.js with redis - [1](https://www.youtube.com/watch?v=0g9Jag4az0g), [tutorial](https://www.youtube.com/watch?v=9S-mphgE5fA)
+1. Service monitoring and visualization - [spigo](https://github.com/adrianco/spigo)
+1. [DevOps Bookmarks](http://www.devopsbookmarks.com/) - a list of open source DevOps tools
