@@ -68,7 +68,8 @@ Show an architectural diagram with
 1. [seneca.js](http://senecajs.org/)
 1. Service registry and discovery - [SWIM in Seneca](https://github.com/senecajs/seneca-mesh), [Consul](https://www.consul.io/), [etcd](https://coreos.com/etcd), [zoo keeper](http://zookeeper.apache.org/)
 1. Scaling web applications - [Brandon Cannaday](https://www.youtube.com/watch?v=TsOySquMh3A), [Chander Dhall](https://www.youtube.com/watch?v=tQ2V9QSv48M), [AWS Way](https://www.youtube.com/watch?v=n28lDDdlnVg)
-1. Microservices architecture - [Sam Newman](https://www.youtube.com/watch?v=PFQnNFe27kU), [Netflix](https://www.youtube.com/watch?v=57UK46qfBLY), [Netflix evolution](https://www.youtube.com/watch?v=CZ3wIuvmHeM)
+1. Thoughtworks videos on Microservices Architecture - [Sam Newman](https://www.youtube.com/watch?v=PFQnNFe27kU), [Martin Fowler](https://www.youtube.com/watch?v=wgdBVIX9ifA), [Neal Ford](https://www.youtube.com/watch?v=pjN7CaGPFB4), [James Lewis](https://www.youtube.com/watch?v=ijhoQ0PKJ0A)
+1. Microservices at Netflix - [Netflix](https://www.youtube.com/watch?v=57UK46qfBLY), [Netflix evolution](https://www.youtube.com/watch?v=CZ3wIuvmHeM)
 1. Node.js with redis - [1](https://www.youtube.com/watch?v=0g9Jag4az0g), [tutorial](https://www.youtube.com/watch?v=9S-mphgE5fA)
 1. Service monitoring and visualization - [spigo](https://github.com/adrianco/spigo)
 1. [DevOps Bookmarks](http://www.devopsbookmarks.com/) - a list of open source DevOps tools
