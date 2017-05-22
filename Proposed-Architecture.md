@@ -73,3 +73,4 @@ Show an architectural diagram with
 1. Node.js with redis - [1](https://www.youtube.com/watch?v=0g9Jag4az0g), [tutorial](https://www.youtube.com/watch?v=9S-mphgE5fA)
 1. Service monitoring and visualization - [spigo](https://github.com/adrianco/spigo)
 1. [DevOps Bookmarks](http://www.devopsbookmarks.com/) - a list of open source DevOps tools
+1. DB comparison - [mysql vs postgres](http://vschart.com/compare/postgresql/vs/mysql), [postgres vs couchDB](http://vschart.com/compare/postgresql/vs/couchdb)
