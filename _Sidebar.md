@@ -7,20 +7,19 @@
 #### [AutolabJS v0.1](https://github.com/AutolabJS/AutolabJS/wiki/v0.1) ####
 #### [Development (v0.2.1-beta)](https://github.com/AutolabJS/AutolabJS/wiki/v0.2.1-beta) ####
 
-### Design Documentation ###
+### Developer Documentation ###
++ [Coding Standards](https://github.com/AutolabJS/AutolabJS/wiki/Coding-Standards)
++ [Branch History](https://github.com/AutolabJS/AutolabJS/wiki/Branch-History)  
 + [Product Features](https://github.com/AutolabJS/AutolabJS/wiki/Product-Features)    
-+ [Feature Requests](https://github.com/AutolabJS/AutolabJS/wiki/Feature-Requests)    
-    + [FR Notes](https://github.com/AutolabJS/AutolabJS/wiki/FR-Notes)
-+ [Fancy Features](https://github.com/AutolabJS/AutolabJS/wiki/Fancy-Features)    
-+ [Testing](https://github.com/AutolabJS/AutolabJS/wiki/Testing)
 + [Architecture](https://github.com/AutolabJS/AutolabJS/wiki/Application-Architecture)   
     + [Proposed Architecture](https://github.com/AutolabJS/AutolabJS/wiki/Proposed-Architecture)    
-+ [Design Notes](https://github.com/AutolabJS/AutolabJS/wiki/Design-Notes)   
++ [Feature Requests](https://github.com/AutolabJS/AutolabJS/wiki/Feature-Requests)    
+    + [FR Notes](https://github.com/AutolabJS/AutolabJS/wiki/FR-Notes)
+    + [Design Notes](https://github.com/AutolabJS/AutolabJS/wiki/Design-Notes)   
+    + [Fancy Features](https://github.com/AutolabJS/AutolabJS/wiki/Fancy-Features)    
++ [Testing](https://github.com/AutolabJS/AutolabJS/wiki/Testing)
 + [Refactoring-2017](https://github.com/AutolabJS/AutolabJS/wiki/Refactoring-2017)    
-+ [Research Survey](https://github.com/AutolabJS/AutolabJS/wiki/Research-Survey)    
 
 ### Miscellaneous ###
-+ [Coding Standards](https://github.com/AutolabJS/AutolabJS/wiki/Coding-Standards)
-+ [Project Lessons](https://github.com/AutolabJS/AutolabJS/wiki/Project-Lessons)  
-+ [Branch History](https://github.com/AutolabJS/AutolabJS/wiki/Branch-History)  
++ [Research Survey](https://github.com/AutolabJS/AutolabJS/wiki/Research-Survey)    
 + [References](https://github.com/AutolabJS/AutolabJS/wiki/References)    
