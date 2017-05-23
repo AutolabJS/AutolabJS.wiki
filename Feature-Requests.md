@@ -1,5 +1,6 @@
 The desirable features for the AutoLab software are listed below in the descending order of priority.    
 
+1. After every evaluation in an execution node, the *results/* directory need to be committed back to the student repository.
 1. Correctly display _time of submission_ column on the scoreboard. See [issue #107](https://github.com/AutolabJS/AutolabJS/issues/107).      
 1. Provide log display settings for each lab. See the related [notes](https://github.com/AutolabJS/AutolabJS/wiki/FR-Logs-to-User) and [issue](https://github.com/AutolabJS/AutolabJS/issues/164).     
 1. Show server time in the top-menu with a clock ticking. Use moment.js on the client side to fulfill this requirement.
