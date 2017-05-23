@@ -3,8 +3,6 @@
 
 * Use Js closures for function level scoping.
 * module private functions and objects.
-* Use PhantomJs for end to end testing
-* Unit testing using macha-chai.
 * Jslint in travis pipeline.
 * Use code Auto-formatter for Js.
 * Use nginx for serving static html content.
@@ -15,8 +13,6 @@
 
 ### Overall Application ###
 
-* Rename "Test" folder to example.
-* Add node_modules to .gitignore
 * Reformat travis.yml as per clinical bioportal repository.
 
 
@@ -84,3 +80,7 @@ Images for socket-io connection:
 ![](https://cloud.githubusercontent.com/assets/9445462/24085478/fb20a0da-0d22-11e7-9b3b-3f54b67943b5.jpg)
 
 
+### References ###
+[request](https://github.com/request/request) - Simplified HTTP request client.     
+[amygdala](https://github.com/lincolnloop/amygdala) - RESTful HTTP client for JavaScript powered web applications (has a good way of reusing HTTP options)    
+[crossing](http://www.npmtrends.com/request-vs-crossing) - a URL forming library    
