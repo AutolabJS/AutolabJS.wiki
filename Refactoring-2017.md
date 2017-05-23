@@ -75,9 +75,9 @@
 
 
 Images for socket-io connection:
-![](https://cloud.githubusercontent.com/assets/9445462/24085476/f8ebe2b6-0d22-11e7-9c1b-1dcd5f14ef5e.jpg)
-![](https://cloud.githubusercontent.com/assets/9445462/24085477/f970f3e8-0d22-11e7-9787-90d92d91a209.jpg)
-![](https://cloud.githubusercontent.com/assets/9445462/24085478/fb20a0da-0d22-11e7-9b3b-3f54b67943b5.jpg)
+![](images/socket-io-events-1.jpg)
+![](images/socket-io-events-2.jpg)
+![](images/socket-io-events-3.jpg)
 
 
 ### References ###
