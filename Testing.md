@@ -18,15 +18,8 @@ List of tests to be implemented
     | Automation of browser tests | [Saucelabs](https://saucelabs.com/) |
     | Manual browser tests | [browserling](https://www.browserling.com/) |
     | Load tests | [artillery](https://artillery.io/) |
+    | Web content layout tests | [reftests](http://web-platform-tests.org/writing-tests/reftests.html) |
  
-
-
-
-1. Unit, and functional tests for autolab components.    
-    1. Unit tests for all the functions in the existing code using [mocha](https://mochajs.org/) and [jsmockito](http://jsmockito.org/). The tests are to be done on nodejs and browsers. The browsers to be supported are: firefox and chrome browsers.
-1. Write/Modify the tests to run on the refactored code base.    
-1. Integration and load tests for autolab components.    
-1. Tests for web content layout in a browser. See [reftests](http://web-platform-tests.org/writing-tests/reftests.html), [web platform tests](http://web-platform-tests.org/) and [wptrunner](https://github.com/w3c/wptrunner)    
 
 See this [post](http://blog.strafenet.com/2014/07/03/end-to-end-javascript-testing-is-easy-the-minimal-way-to-do-it/) by Chris. It puts all the tools together. Another [comprehensive post](https://www.codementor.io/javascript/tutorial/javascript-testing-framework-comparison-jasmine-vs-mocha) by David Tang.
 
