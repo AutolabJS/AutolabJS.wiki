@@ -162,6 +162,8 @@ Service discovery - [seaport](https://github.com/substack/seaport)
 [browserify](http://browserify.org/) - for having require in browser code    
 SQL libraries - [sequelize](https://github.com/sequelize/sequelize), [pg](https://github.com/brianc/node-postgres), [mysql](https://github.com/mysqljs/mysql)    
 [highlight.js](https://highlightjs.org/) - LaTeX minted equivalent for node.js and browser    
+[bluebird](https://github.com/petkaantonov/bluebird) - a JS promises library    
+HTTP request client libraries - [request](https://github.com/request/request), [axios](https://www.npmjs.com/package/axios)     
 
 ## Secure VMs ##
 https://susestudio.com/    
