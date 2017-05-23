@@ -4,18 +4,19 @@ List of tests to be implemented
 
     | Kind of Tests | Library  |
     |-------- |:----------:|
-    | Requirements tests | cucumber.js |
-    | unit tests | [mocha](https://mochajs.org/) + jsmockito |
-    | assertions library | chai.js |
-    | test doubles | sinon.js |
-    | code coverage tool in travis | istanbul.js |
+    | Requirements tests | [cucumber](https://github.com/cucumber/cucumber-js) |
+    | unit tests | [mocha](https://mochajs.org/) |
+    | assertions library | [chai](http://chaijs.com/) |
+    | test doubles | [sinon](http://sinonjs.org/), [jsmockito](http://jsmockito.org/), [mock-socket](https://github.com/thoov/mock-socket), [nock](https://github.com/node-nock/nock), [json-server](https://github.com/typicode/json-server) |
+    | code coverage tool in travis | [istanbul](https://github.com/gotwarlost/istanbul) |
     | headless browser-based testing | nightmare.js |
     | (to be used with mocha and chai for functional tests) |  |
     | high-level selenium-driver with own assertions | nightwatch.js |
     | (easy to use; to be used with mocha for functional tests) |  |
-    | low-level, but sensible selenium-driver | webdriverIO.js |
+    | low-level, but sensible selenium-driver | [webdriverIO](http://webdriver.io/) |
     | (to be used with mocha and chai for functional tests) |  |
     | Automation of browser tests | [Saucelabs](https://saucelabs.com/) |
+    | Manual browser tests | [browserling](https://www.browserling.com/) |
     | Load tests | [artillery](https://artillery.io/) |
  
 
