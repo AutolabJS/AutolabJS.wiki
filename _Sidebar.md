@@ -3,6 +3,7 @@
 #### [Project Goals](https://github.com/AutolabJS/AutolabJS/wiki/Project-Goals) ####
 
 ### User Documentation ###
+#### [Product Features](https://github.com/AutolabJS/AutolabJS/wiki/Product-Features)    
 #### [AutolabJS v0.2.0](https://github.com/AutolabJS/AutolabJS/wiki/v0.2.0) ####
 #### [AutolabJS v0.1](https://github.com/AutolabJS/AutolabJS/wiki/v0.1) ####
 #### [Development (v0.2.1-beta)](https://github.com/AutolabJS/AutolabJS/wiki/v0.2.1-beta) ####
@@ -10,7 +11,6 @@
 ### Developer Documentation ###
 + [Coding Standards](https://github.com/AutolabJS/AutolabJS/wiki/Coding-Standards)
 + [Branch History](https://github.com/AutolabJS/AutolabJS/wiki/Branch-History)  
-+ [Product Features](https://github.com/AutolabJS/AutolabJS/wiki/Product-Features)    
 + [Architecture](https://github.com/AutolabJS/AutolabJS/wiki/Application-Architecture)   
     + [Proposed Architecture](https://github.com/AutolabJS/AutolabJS/wiki/Proposed-Architecture)    
 + [Feature Requests](https://github.com/AutolabJS/AutolabJS/wiki/Feature-Requests)    
