@@ -81,6 +81,6 @@ Images for socket-io connection:
 
 
 ### References ###
-[request](https://github.com/request/request) - Simplified HTTP request client.     
+[request](https://github.com/request/request) - Simplified HTTP request client. [tutorial](http://stackabuse.com/the-node-js-request-module/)     
 [amygdala](https://github.com/lincolnloop/amygdala) - RESTful HTTP client for JavaScript powered web applications (has a good way of reusing HTTP options)    
 [crossing](http://www.npmtrends.com/request-vs-crossing) - a URL forming library    
