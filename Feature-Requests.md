@@ -1,6 +1,7 @@
 The desirable features for the AutoLab software are listed below in the descending order of priority.    
 
 1. After every evaluation in an execution node, the *results/* directory need to be committed back to the student repository.
+1. Integrate the _deploy/keys.sh_ into the installation setup. That requires changing the format of keys the Autolab components expect.
 1. Replicate and solve the serialization problem raised in [this issue](https://github.com/prasadtalasila/JavaAutolab/issues/19). 
 1. Containers have problems with files containing non-ascii characters. The reasons need to be known.
 1. Correctly display _time of submission_ column on the scoreboard. See [issue #107](https://github.com/AutolabJS/AutolabJS/issues/107).      
