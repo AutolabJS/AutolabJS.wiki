@@ -55,3 +55,5 @@ I guess we should add names (a feature request) on the scoreboard and also a fea
 1. Allow students to specify the files names to be evaluated for IO-tests. This can be done through a config file at top-level of student repository. In reality though, only 5% of the students really need this feature.
 
 1. Pop quiz in a class is an interesting quick assessment method to assess the reception of a concept taught just now. If we can make autolab work for pop quiz for programming courses, that would be amazing. The hard requirements are: quiz setup time: 5 minutes, aggregation of multiple quiz questions into one group for evaluation, question-wise (may be anonymous) statistics to give a feedback to teacher.
+
+1. Convert the submission times to user's local time zone. All the submission times are stored as unix time stamps and they are converted to user's local time using the browser JS code. A good candidate for this is github's [time-elements](https://github.com/github/time-elements). Also check other alternatives before choosing this one.
