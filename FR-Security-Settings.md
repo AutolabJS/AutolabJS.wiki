@@ -1,7 +1,9 @@
 TODO: 
 
 1. The TLS security settings have to be at least TLS v1.2 compliant, preferably TLS v1.3 compliant. Use the best cipher suites from OWASP recommendations.
-1. How important are the passphrases of security certificates? Right now, we remove passphrases from all certificates. Do we need to keep them? Can we keep passphrases and still automated operations?
+
+**NOTE:**    
+1. The passphrases of security certificates provide additional layer of security. But, passphrases require human to input password. We can't use them for automated SSH operations between `load balancer - gitlab` and `execution nodes - gitlab` situations.
 
 
 A summary of security settings used in the application. Most of these settings are enforced in the following files.
@@ -70,4 +72,5 @@ Here are a few suggested BATS tests for `deploy/keys.sh`:
 1. Express.js [security best practices](https://expressjs.com/en/advanced/best-practice-security.html)
 1. [SRP in SSL](https://matthewarcus.wordpress.com/2014/05/10/srp-in-openssl/)
 1. OWASP [secure coding practices](https://www.owasp.org/index.php/OWASP_Secure_Coding_Practices_Checklist)
-1. SSH key usage guidelines - [GNOME](https://wiki.gnome.org/AccountsTeam/SSHKeyGuidelines)
+1. SSH key generation and usage guidelines - [Mozilla](https://wiki.mozilla.org/Security/Guidelines/OpenSSH), [GNOME](https://wiki.gnome.org/AccountsTeam/SSHKeyGuidelines), [ArchLinux](https://wiki.archlinux.org/index.php/SSH_keys), [ssh-keygen man page](https://www.ssh.com/ssh/keygen/), [gitlab](https://gitlab.com/gitlab-org/gitlab-ce/issues/3433)
+
