@@ -1,4 +1,8 @@
-TODO: The TLS security settings have to be at least TLS v1.2 compliant, preferably TLS v1.3 compliant. Use the best cipher suites from OWASP recommendations.
+TODO: 
+
+1. The TLS security settings have to be at least TLS v1.2 compliant, preferably TLS v1.3 compliant. Use the best cipher suites from OWASP recommendations.
+1. How important are the passphrases of security certificates? Right now, we remove passphrases from all certificates. Do we need to keep them? Can we keep passphrases and still automated operations?
+
 
 A summary of security settings used in the application. Most of these settings are enforced in the following files.
 
@@ -57,7 +61,7 @@ Here are a few suggested BATS tests for `deploy/keys.sh`:
 
 ### References ###
 1. [keylength](https://www.keylength.com/en/compare/) - a summary of security settings from experts
-1. [OWASP guidelines](https://www.owasp.org/index.php/Transport_Layer_Protection_Cheat_Sheet)    
+1. OWASP guidelines on [TLS](https://www.owasp.org/index.php/Transport_Layer_Protection_Cheat_Sheet), [Key Mgmt](https://www.owasp.org/index.php/Key_Management_Cheat_Sheet), [Authentication](https://www.owasp.org/index.php/Authentication_Cheat_Sheet)    
     1. The seems to be TLS-PSK (Pre-Shared Key) or TLS-SRP. We might be able to solve the mutual authentication problem with in the framework of TLS. Again see the OWASP page for details.
     1. Select one of the tools on the OWASP page and use it to test the weaknesses in our configuration / generated certificates. Such a tool can be used in the [BATS](https://github.com/sstephenson/bats) test script for keys.sh.
 1. [Certificate pinning](https://www.owasp.org/index.php/Certificate_and_Public_Key_Pinning)    
@@ -65,4 +69,5 @@ Here are a few suggested BATS tests for `deploy/keys.sh`:
     1. On the down side, certificate pinning makes dynamic deployment of components really difficult. Think about the problems of any security setup for dynamic deployment / rotation / scale up.
 1. Express.js [security best practices](https://expressjs.com/en/advanced/best-practice-security.html)
 1. [SRP in SSL](https://matthewarcus.wordpress.com/2014/05/10/srp-in-openssl/)
-1. 
+1. OWASP [secure coding practices](https://www.owasp.org/index.php/OWASP_Secure_Coding_Practices_Checklist)
+1. SSH key usage guidelines - [GNOME](https://wiki.gnome.org/AccountsTeam/SSHKeyGuidelines)
