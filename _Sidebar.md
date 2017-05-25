@@ -19,6 +19,7 @@
     + [Fancy Features](https://github.com/AutolabJS/AutolabJS/wiki/Fancy-Features)    
 + [Testing](https://github.com/AutolabJS/AutolabJS/wiki/Testing)
 + [Refactoring-2017](https://github.com/AutolabJS/AutolabJS/wiki/Refactoring-2017)    
++ [Project Report](https://github.com/AutolabJS/AutolabJS/wiki/Kashyap's-Report)
 
 ### Miscellaneous ###
 + [Research Survey](https://github.com/AutolabJS/AutolabJS/wiki/Research-Survey)    
