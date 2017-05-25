@@ -73,4 +73,5 @@ Here are a few suggested BATS tests for `deploy/keys.sh`:
 1. [SRP in SSL](https://matthewarcus.wordpress.com/2014/05/10/srp-in-openssl/)
 1. OWASP [secure coding practices](https://www.owasp.org/index.php/OWASP_Secure_Coding_Practices_Checklist)
 1. SSH key generation and usage guidelines - [Mozilla](https://wiki.mozilla.org/Security/Guidelines/OpenSSH), [GNOME](https://wiki.gnome.org/AccountsTeam/SSHKeyGuidelines), [ArchLinux](https://wiki.archlinux.org/index.php/SSH_keys), [ssh-keygen man page](https://www.ssh.com/ssh/keygen/), [gitlab](https://gitlab.com/gitlab-org/gitlab-ce/issues/3433)
+1. [Security](https://martin.kleppmann.com/2013/05/24/improving-security-of-ssh-private-keys.html) of SSH private key
 
