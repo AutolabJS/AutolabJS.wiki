@@ -52,6 +52,7 @@ Show an architectural diagram with
 * identity and distributed discovery using ideas from scaling websites, Internet, MIT Reed's paper
 * distributed, trust worthy evaluation on student's computers using exam protocols. 
 * extreme automation and small footprint
+* multiple front-ends, one load balancer, one time capsule, one gitlab, multiple execution nodes
 
 
 #### References ####
