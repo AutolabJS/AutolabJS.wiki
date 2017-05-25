@@ -1,3 +1,5 @@
+TODO: The TLS security settings have to be at least TLS v1.2 compliant, preferably TLS v1.3 compliant. Use the best cipher suites from OWASP recommendations.
+
 A summary of security settings used in the application. Most of these settings are enforced in the following files.
 
 * deploy/keys.sh
@@ -46,9 +48,19 @@ deploy/keys/gitlab/load_balancer
 deploy/keys/gitlab/execution_nodes
 ```
 
+
+Here are a few suggested BATS tests for `deploy/keys.sh`:
+1) creation of freshly minted certificates at the right locations
+2) all certificates having the configured information and nothing else
+3) test for createCert() function using different inputs
+4) test all certificates for compliance against different standards we talked about before. One test for each standard.
+
 ### References ###
 1. [keylength](https://www.keylength.com/en/compare/) - a summary of security settings from experts
 1. [OWASP guidelines](https://www.owasp.org/index.php/Transport_Layer_Protection_Cheat_Sheet)    
     1. The seems to be TLS-PSK (Pre-Shared Key) or TLS-SRP. We might be able to solve the mutual authentication problem with in the framework of TLS. Again see the OWASP page for details.
     1. Select one of the tools on the OWASP page and use it to test the weaknesses in our configuration / generated certificates. Such a tool can be used in the [BATS](https://github.com/sstephenson/bats) test script for keys.sh.
 1. [Certificate pinning](https://www.owasp.org/index.php/Certificate_and_Public_Key_Pinning)
+1. Express.js [security best practices](https://expressjs.com/en/advanced/best-practice-security.html)
+1. [SRP in SSL](https://matthewarcus.wordpress.com/2014/05/10/srp-in-openssl/)
+1. 
