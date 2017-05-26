@@ -1,4 +1,4 @@
-TODO: 
+TODO:
 
 1. The TLS security settings have to be at least TLS v1.2 compliant, preferably TLS v1.3 compliant. Use the best cipher suites from OWASP recommendations.
 
@@ -44,7 +44,7 @@ deploy/keys/
                      execution_node_5/
 ```
 
-The keys used by the autolab components are available in the following locations.
+The keys used by the AutolabJS components are available in the following locations.
 ```shell
 main_server/ssl
 load_balancer/ssl
@@ -74,4 +74,3 @@ Here are a few suggested BATS tests for `deploy/keys.sh`:
 1. OWASP [secure coding practices](https://www.owasp.org/index.php/OWASP_Secure_Coding_Practices_Checklist)
 1. SSH key generation and usage guidelines - [Mozilla](https://wiki.mozilla.org/Security/Guidelines/OpenSSH), [GNOME](https://wiki.gnome.org/AccountsTeam/SSHKeyGuidelines), [ArchLinux](https://wiki.archlinux.org/index.php/SSH_keys), [ssh-keygen man page](https://www.ssh.com/ssh/keygen/), [gitlab](https://gitlab.com/gitlab-org/gitlab-ce/issues/3433)
 1. Hardening SSH - [Mangus](https://ef.gy/hardening-ssh), [Kleppmann](https://martin.kleppmann.com/2013/05/24/improving-security-of-ssh-private-keys.html)
-

@@ -29,7 +29,7 @@ I guess we should add names (a feature request) on the scoreboard and also a fea
 
 1. Misc:
     1. In-built plagiarism checker.    
-    1. Minor UI fixes - back button takes you out of Autolab.    
+    1. Minor UI fixes - back button takes you out of AutolabJS.    
     1. Accepting submission requests from non-existing usernames - I'm not sure if this bug has been fixed.   
 
 1. Hacker Rank compatibility mode: the instructor only provides input and output files. The instructor does not have to write the language-specific test scripts.    
@@ -40,13 +40,13 @@ I guess we should add names (a feature request) on the scoreboard and also a fea
    For this execution cluster, it is safer to make the execution node image configurable. That way, we can continuously update the execution nodes and still have the stable execution cluster code.
    Another potentially useful Docker platform scenarios are [docker swarm](https://docs.docker.com/engine/swarm/) and [docker cloud](https://docs.docker.com/docker-cloud/)    
 
-1. Create the docker-compatible continuous integration server for Autolab using Docker cloud.    
+1. Create the docker-compatible continuous integration server for AutolabJS using Docker cloud.    
 
 1. Time labs: Each student gets a fixed amount of time to solve the problem. After a student starts the assignment in Gitlab by making the first commit, the student will have the a maximum time limit to finish the assignment. After the time limit, the assignment becomes inactive for that specific user.    
 
 1. Replace gitlab component with [gitolite](https://github.com/sitaramc/gitolite). See the gitolite [documentation](http://gitolite.com/gitolite/). Ideally we should be able to choose between gitlab and gitolite.    
 
-1. Make Gitlab use non-standard ports for SSH, HTTP and HTTPS services so that the Autolab can be installed on a standard server setup with webserver and SSH running.    
+1. Make Gitlab use non-standard ports for SSH, HTTP and HTTPS services so that the AutolabJS can be installed on a standard server setup with webserver and SSH running.    
 
 1. Rebuild main server using sails framework with a front-end Kong API gateway. If Kong is not used, at least have NGINX gateway terminating TLS and serving static assets. See reviews [1](https://www.nginx.com/blog/nginx-nodejs-websockets-socketio/), [2](https://www.nginx.com/blog/5-performance-tips-for-node-js-applications/), stackoverflow - [1](http://stackoverflow.com/questions/16770673/using-node-js-only-vs-using-node-js-with-apache-nginx), [2](http://stackoverflow.com/questions/5009324/node-js-nginx-what-now?noredirect=1&lq=1), hardening node.js with nginx - [part-2](http://blog.argteam.com/coding/hardening-node-js-for-production-part-2-using-nginx-to-avoid-node-js-load/), [part-3](http://blog.argteam.com/coding/hardening-node-js-for-production-part-3-zero-downtime-deployments-with-nginx/)    
 
@@ -54,6 +54,6 @@ I guess we should add names (a feature request) on the scoreboard and also a fea
 
 1. Allow students to specify the files names to be evaluated for IO-tests. This can be done through a config file at top-level of student repository. In reality though, only 5% of the students really need this feature.
 
-1. Pop quiz in a class is an interesting quick assessment method to assess the reception of a concept taught just now. If we can make autolab work for pop quiz for programming courses, that would be amazing. The hard requirements are: quiz setup time: 5 minutes, aggregation of multiple quiz questions into one group for evaluation, question-wise (may be anonymous) statistics to give a feedback to teacher.
+1. Pop quiz in a class is an interesting quick assessment method to assess the reception of a concept taught just now. If we can make AutolabJS work for pop quiz for programming courses, that would be amazing. The hard requirements are: quiz setup time: 5 minutes, aggregation of multiple quiz questions into one group for evaluation, question-wise (may be anonymous) statistics to give a feedback to teacher.
 
 1. Convert the submission times to user's local time zone. All the submission times are stored as unix time stamps and they are converted to user's local time using the browser JS code. A good candidate for this is github's [time-elements](https://github.com/github/time-elements). Also check other alternatives before choosing this one.

@@ -1,4 +1,4 @@
-[Home](https://github.com/prasadtalasila/JavaAutolab/wiki)
+[Home](https://github.com/AutolabJS/AutolabJS/wiki)
 
 #### [Project Goals](https://github.com/AutolabJS/AutolabJS/wiki/Project-Goals) ####
 
