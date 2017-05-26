@@ -2,6 +2,38 @@ The execution scripts usually placed in test_cases/ should be modular to minimiz
 
 At the same time, we don't want to lose the testing flexibility gained with having custom scripts in lab_author's directory. We should follow UNIX philosophy here to have sensible defaults for reducing the threshold of setting up a fresh lab. Whoever wishes to have full control over scripts gets it. We can control the configuration using a yaml config file at the top level of lab_author's repository.
 
+The present structure of lab_author repositories is as follows.    
+```shell
+    author_solution             ---> contains the complete solution to the lab
+        /java                   ---> contains Java-language solutions
+             /lib               ---> contains any third-party Java libraries you would like to use for evaluation
+        /c                      ---> contains C-language solutions
+        /cpp                    ---> contains C++ 2011 language solutions
+        /cpp14                  ---> contains C++ 2014 language solutions
+        /python2                ---> contains Python2 language solutions
+        /python3                ---> contains Python3 language solutions
+
+    test_cases/                 ---> contains testcases to be run against submitted code
+        /checks                 ---> any sample input / output text files to be used for evaluation
+        /c                      ---> test cases for C language
+        /cpp                    ---> test cases for C++ language
+        /cpp14                  ---> test cases for C++ 2014 language
+        /python2                ---> test cases for Python2 language
+        /python3                ---> test cases for Python3 language
+        /java                   ---> test cases for Java language
+            /setup              ---> compile, execute and test-setup bash shell scripts
+                compile.sh      ---> script to compile the code for each test (DON'T CHANGE THIS)
+                executeTest.sh  ---> script to execute the code for each test (DON'T CHANGE THIS)
+                Test1.sh        ---> script to complete first test (calls compile.sh, executeTest.sh)
+                (one script for each test case)
+
+    Driver.java                 ---> Language driver for Java (DON'T CHANGE THIS)
+    (one driver exists for each language)
+
+    execute.sh                  ---> orchestrating script for one submission (DON'T CHANGE THIS)
+    test_info.txt               ---> text file containing an enumeration of all tests to be run
+```
+
 Suggested repository structure for the lab_author is:
 ```
 lab_author/lab_name
