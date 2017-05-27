@@ -71,3 +71,10 @@ At present, we assume that the execution script `execute.sh` iterates over `test
 If we are going to use JUnit for complete evaluation userland in one step, then the following JUnit classes would be useful.
 
 * [org.junit.runner](http://junit.org/junit4/javadoc/latest/org/junit/runner/package-summary.html) package: [JUnitCore](http://junit.org/junit4/javadoc/latest/org/junit/runner/JUnitCore.html), [Request](http://junit.org/junit4/javadoc/latest/org/junit/runner/Request.html), [Result](http://junit.org/junit4/javadoc/latest/org/junit/runner/Result.html) classes
+* Other interesting JUnit classes
+    * [Categories](http://junit.org/junit4/javadoc/latest/org/junit/experimental/categories/package-summary.html) - to run different kinds of tests (easy, moderate, hard); very useful for DSA kind of courses
+    * [Result](http://junit.org/junit4/javadoc/latest/org/junit/runner/Result.html#getRunTime()) - the getRunTime() method provides run-time information of a test.
+    * [Test](https://github.com/junit-team/junit4/wiki/Timeout-for-tests) - We can timeout tests as well
+    * [Description](http://junit.org/junit4/javadoc/4.12/org/junit/runner/Description.html) - hierarchical description of test suite tree
+    * [Parameterized Tests](http://junit.org/junit4/javadoc/latest/org/junit/runners/parameterized/package-summary.html)
+    * [Manipulation](http://junit.org/junit4/javadoc/latest/org/junit/runner/manipulation/package-summary.html) - sort and filter test methods of a class
