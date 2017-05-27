@@ -61,3 +61,13 @@ evaluation/
         test_cases/
             scripts/ (language-specific setup / compile / execute scripts)
 ```
+
+
+***
+
+#### Offloaded Evaluation ####
+At present, we assume that the execution script `execute.sh` iterates over `test_info.txt` to execute one test case at a time. Another alternative is to offload the complete evaluation to userland. If user is willing to take care of individual test cases and directly provide the `results/` directory, that mode should be supported as well. Certain testing and evaluation frameworks like [JUnit](junit.org) make it possible to run multiple test cases in one run. Doing that would save us enormous amount of setup time for each test case.
+
+If we are going to use JUnit for complete evaluation userland in one step, then the following JUnit classes would be useful.
+
+* [org.junit.runner](http://junit.org/junit4/javadoc/latest/org/junit/runner/package-summary.html) package: [JUnitCore](http://junit.org/junit4/javadoc/latest/org/junit/runner/JUnitCore.html), [Request](http://junit.org/junit4/javadoc/latest/org/junit/runner/Request.html), [Result](http://junit.org/junit4/javadoc/latest/org/junit/runner/Result.html) classes
