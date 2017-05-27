@@ -57,3 +57,6 @@ I guess we should add names (a feature request) on the scoreboard and also a fea
 1. Pop quiz in a class is an interesting quick assessment method to assess the reception of a concept taught just now. If we can make AutolabJS work for pop quiz for programming courses, that would be amazing. The hard requirements are: quiz setup time: 5 minutes, aggregation of multiple quiz questions into one group for evaluation, question-wise (may be anonymous) statistics to give a feedback to teacher.
 
 1. Convert the submission times to user's local time zone. All the submission times are stored as unix time stamps and they are converted to user's local time using the browser JS code. A good candidate for this is github's [time-elements](https://github.com/github/time-elements). Also check other alternatives before choosing this one.
+
+1. Create an encrypted course bundle. Those who want to distribute the course bundle can do so. Those who purchased / downloaded the encrypted course bundle can place the bundle in the autolab and have the students submit code against the exercises in the bundle. AutolabJS can evaluate and save the scoreboard.    
+    A course bundle also helps with the bulk export and import of courses. In any academic setting, courses are repeated with a lot of repeating content. Thus bulk export and import are much needed features.
