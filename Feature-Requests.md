@@ -29,7 +29,7 @@ The desirable features for the AutoLabJS software are listed below in the descen
 1. Change the encryption library to libsodium (NaCl). All communication between web application / load balancer / execution nodes must be using symmetric session key.
 1. Add valid SSL certificates from [letsencrypt](https://letsencrypt.org/).    
 1. Subnet access control restriction for each lab. Access logs at one place for both web application / client front end and gitlab. Have a separate module to detect and mitigate DoS attacks. This module acts as a application firewall for the AutoLabJS web application. Any DoS protection module must review the best practices of application firewalls. One of the requirements here would be to translate high-level administrator directives to low-level packet-level firewall filter rules. This is possible using API gateway module such as Kong. Before using Kong API gatway, contemplate its advantages over NGINX use case.        
-1. Subject submission to plagiarism check using [jplag](https://github.com/jplag/jplag).
+1. Subject submission to plagiarism check using [jplag](https://github.com/jplag/jplag). JPlag works for C, C++, C#, Java and Scheme languages.    
 1. Node.js CLI application to bootstrap a course. Similar applications are: gitlab-cli [1](https://github.com/der-On/gitlab-cli), [2](https://github.com/drewblessing/gitlab-cli), [3](https://github.com/narkoz/gitlab). Check github for similar projects before developing this on your own.
 1. Security audit of the application.
 1. Provide support for different testing strategies using testing libraries like JUnit, Mockito and Cucumber.    
