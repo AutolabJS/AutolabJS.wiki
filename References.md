@@ -50,6 +50,7 @@ docker - [survey](https://www.datadoghq.com/docker-adoption/)
 [travis-ci](https://github.com/travis-ci/travis-ci) has open-source components that are useful to our project. Especially, look at [worker](https://github.com/travis-ci/worker) and [travis-build](https://github.com/travis-ci/travis-build)    
 [Kong](https://github.com/Mashape/kong/) - NGNIX API Gateway with built-in authentication, [review](https://stackshare.io/mashape/how-mashape-manages-over-15000-apis-and-microservices), [website](https://getkong.org/)            
 [Zuul](https://github.com/Netflix/zuul) - Load balancer and dynamic router from Netflix    
+[gitinspector](https://github.com/ejwa/gitinspector) - The statistical analysis tool for git repositories     
 [deployd](http://deployd.com/) - another API builder    
 [muguet](https://github.com/mattallty/muguet) - DNS Server and Reverse proxy for Docker    
 GitLab may be heavily for some installations. For lightweight alternatives, see [jgit](https://eclipse.org/jgit/)-based [gitblit](http://gitblit.com/)   
