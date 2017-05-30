@@ -20,6 +20,7 @@ Before each commit, a committer runs [ESLint](http://eslint.org/), [JSHint](http
 1. [Measuring Agile Projects Using Running Tested Features Metrics](https://www.scrumalliance.org/community/articles/2016/august/measuring-agile-projects-using-running-tested-feat), Priyanjana Deb and Abhik Datta
 1. [The Joel Test: 12 steps to Better Code](http://www.joelonsoftware.com/articles/fog0000000043.html), Joel Spolsky    
 1. [Brian W Kernighan on Testing](https://www.cs.princeton.edu/~bwk/testing.html)    
+1. [Worse is Better](http://web.mit.edu/6.033/www/papers/Worse_is_Better.pdf)    
 1. [Twelve-factor apps](https://12factor.net/)    
 1. [Agile Manifesto](http://agilemanifesto.org/principles.html)    
 1. [Software project best practices checklist](https://kkovacs.eu/software-project-best-practices-checklist), Kristóf KOVÁCS
