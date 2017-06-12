@@ -66,6 +66,7 @@ http://www.evosuite.org/
 ## Docker, Vagrant, Ansible ##
 https://docs.docker.com/engine/reference/commandline/    
 [Docker Remote API](https://docs.docker.com/engine/reference/api/docker_remote_api/) - helpful for lifecycle management of docker containers    
+Core OS - [wikipedia](https://en.wikipedia.org/wiki/Container_Linux_by_CoreOS), [website](https://coreos.com), [container linux](https://coreos.com/os/docs/latest), [rocket container engine](https://coreos.com/rkt), [etcd](https://coreos.com/etcd), [coreOS on vagrant](https://coreos.com/os/docs/latest/booting-on-vagrant.html), fleet process manager    
 http://stackoverflow.com/questions/16647069/should-i-use-vagrant-or-docker-for-creating-an-isolated-environment    
 https://www.vagrantup.com/docs/vagrantfile/ssh_settings.html    
 http://ermaker.github.io/blog/2015/11/18/change-insecure-key-to-my-own-key-on-vagrant.html    
