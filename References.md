@@ -166,6 +166,10 @@ SQL libraries - [sequelize](https://github.com/sequelize/sequelize), [pg](https:
 [highlight.js](https://highlightjs.org/) - LaTeX minted equivalent for node.js and browser    
 [bluebird](https://github.com/petkaantonov/bluebird) - a JS promises library    
 HTTP request client libraries - [request](https://github.com/request/request), [axios](https://www.npmjs.com/package/axios)     
+[node-monitor](http://lorenwest.github.io/node-monitor/) - remote monitoring of node.js apps    
+[node-config](https://github.com/lorenwest/node-config) - node.js configuration library    
+[node-cache](https://www.npmjs.com/package/node-cache) - in-memory cache for node.js application    
+
 
 ## Secure VMs ##
 https://susestudio.com/    
