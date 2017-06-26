@@ -11,8 +11,11 @@ Before each commit, a committer runs [ESLint](http://eslint.org/), [JSHint](http
 1. All the new code commits shall have at least the unit tests. For JS, use [mochai](https://mochajs.org/) and [chai](http://chaijs.com/). For shell script, use [Bats](https://github.com/sstephenson/bats).    
 1. Creation and adherence to coding standard checklist. At the moment, we are following the [project checklist](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-170-software-studio-spring-2013/projects/MIT6_170S13_proj-chklst.pdf) from MIT course, [6.170 Software Studio](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-170-software-studio-spring-2013/index.htm)
 1. An issue reported should have a detailed bug report that can help replicate the problem.
+1. Make decisions on feature development based on usage data from existing installations and user base.
 1. Always maintain clean separation of coding, testing, integration, deployment and production stages. 
     1. **NEVER EVER CODE ON THE PRODUCTION SYSTEM**.
+1. Good first impressions (**installation**) and smooth interactions (**user interface**) are essential for positive experience. Focus on these two aspects.
+
 
 #### References ####
 
