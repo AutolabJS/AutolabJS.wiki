@@ -56,6 +56,7 @@ docker - [survey](https://www.datadoghq.com/docker-adoption/)
 GitLab may be heavily for some installations. For lightweight alternatives, see [jgit](https://eclipse.org/jgit/)-based [gitblit](http://gitblit.com/)   
 [Gitiles](https://gerrit.googlesource.com/gitiles/) - web-hosting of git repositories    
 loki.js - lightweight NoSQL DB for Node.js and Browser [website](https://github.com/techfort/LokiJS) and [GitHub](https://github.com/techfort/LokiJS)    
+[Blessed](https://github.com/chjj/blessed) - ncurses like terminal library for node.js.      
 [plagiarism detector in python](https://github.com/dilawar/sniffer)    
 
 ## Test Generators ##
@@ -97,6 +98,7 @@ https://github.com/tumf/ansible-unit-test
 
 ## JS Libraries ##
 [Commander - commandline interfaces in node.js](https://github.com/tj/commander.js)    
+other CLI libraries for node.js - vorpal.js, vantage.js, caporal.js.   
 [inquirer](https://github.com/sboudrias/Inquirer.js) - A collection of common interactive command line user interfaces.    
 [Node.js REPL module](https://nodejs.org/api/repl.html)    
 SWIM - a distributed service discovery algorithm [paper](https://www.cs.cornell.edu/%7Easdas/research/dsn02-swim.pdf), [js module](https://github.com/mrhooray/swim-js), [seneca-swim](https://github.com/senecajs/seneca-mesh)       
