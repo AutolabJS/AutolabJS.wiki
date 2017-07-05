@@ -14,11 +14,13 @@ A few screenshots of the website interface for students.
 A few screenshits of the website for instructors.
 .
 
-### Main page ###
+### Admin Page ###
 [[images/main_page.png]]
 
-### Evaluation Request ###
+### Course Settings ###
 [[images/evaluation_request.png]]
 
-### Scoreboard ###
-[[images/scoreboard.png]]## Commandline Interface ##
+### Create/Modify the Labs ###
+[[images/scoreboard.png]]
+
+## Commandline Interface ##
