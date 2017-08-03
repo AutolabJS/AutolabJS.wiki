@@ -33,4 +33,5 @@ The code developed as part of this exercise, if found to be written correctly, s
 
 **Deliverables:**    
 1. An npm package / node.js project satisfying the above requirement.
+1. A github.com open-source project where the source code is available for review.
 1. If possible, stick to the [coding standards](https://github.com/AutolabJS/AutolabJS/wiki/Coding-Standards) of AutolabJS.
