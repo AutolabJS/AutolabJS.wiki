@@ -37,6 +37,9 @@ The code developed as part of this exercise, if found to be written correctly, s
 _input files:_ teams.csv, scores.csv    
 _output files:_ teamScores.csv    
 
+The sample input files are: [team.csv](https://www.dropbox.com/s/7m9u3ksigvnhuj1/team.csv?dl=1), [scores.csv](https://www.dropbox.com/s/yieh3p0irb1c6cz/scores.csv?dl=1)    
+The sample output file: [teamScores.csv](https://www.dropbox.com/s/cmfjpnf1brk25pl/teamScores.csv?dl=1)    
+
 For MySQL DB table names are:    
 teams table with two columns <memberID, teamID>    
 scores table with three columns <memberID, score, teamScore>    
