@@ -24,6 +24,7 @@ A behavioral test for the user story is as follows.
 **Special cases:**
 1. If none of the team members are evaluated, all the team members receive zero.
 1. If a member with out a team is found with an evaluation score, then the corresponding memberID is written to log. The entry is ignored from the final marks list.    
+1. All invalid entries in the input are logged and ignored for the process of computing the updated scores.    
 
 **Generalization:**    
 1. The input reading part is separate from the actual marks mapping part so that input can be read either from csv file or from MySQL database.
