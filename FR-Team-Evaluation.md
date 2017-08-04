@@ -1,5 +1,5 @@
 
-Requirements version: 0.1, Dt: 03-Aug-2017    
+Requirements version: 0.2, Dt: 04-Aug-2017    
 
 **User story:** Map the evaluation of a team member to all the members of a team.    
 
@@ -29,7 +29,18 @@ A behavioral test for the user story is as follows.
 1. The input reading part is separate from the actual marks mapping part so that input can be read either from csv file or from MySQL database.
 
 **Advice on use of libraries:**
-The code developed as part of this exercise, if found to be written correctly, shall be integrated into AutolabJS software. Thus, if possible, prefer the existing [package dependencies](https://github.com/AutolabJS/AutolabJS/blob/master/main_server/package.json) of AutolabJS over new packages.
+The code developed as part of this exercise, if found to be written correctly, shall be integrated into AutolabJS software. Thus, if possible, prefer the existing [package dependencies](https://github.com/AutolabJS/AutolabJS/blob/master/main_server/package.json) of AutolabJS over new packages.    
+
+**I/O naming conventions**
+
+_input files:_ teams.csv, scores.csv    
+_output files:_ teamScores.csv    
+
+For MySQL DB table names are:    
+teams table with two columns <memberID, teamID>    
+scores table with three columns <memberID, score, teamScore>    
+
+However, ideally this information is read from a configuration json file named team.json.
 
 **Deliverables:**    
 1. An npm package / node.js project satisfying the above requirement.
