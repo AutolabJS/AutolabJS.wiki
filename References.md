@@ -171,7 +171,7 @@ HTTP request client libraries - [request](https://github.com/request/request), [
 [node-monitor](http://lorenwest.github.io/node-monitor/) - remote monitoring of node.js apps    
 [node-config](https://github.com/lorenwest/node-config) - node.js configuration library    
 [node-cache](https://www.npmjs.com/package/node-cache) - in-memory cache for node.js application    
-Review of Docker monitoring tools - [1](https://dzone.com/refcardz/intro-to-docker-monitoring), [prometheus](https://prometheus.io/), [2](https://thenewstack.io/identifying-collecting-container-data/), [3](http://rancher.com/comparing-monitoring-options-for-docker-deployments/)      
+Review of Docker monitoring tools - [1](https://dzone.com/refcardz/intro-to-docker-monitoring), [prometheus](https://prometheus.io/), [collectd](https://www.collectd.org), [2](https://thenewstack.io/identifying-collecting-container-data/), [3](http://rancher.com/comparing-monitoring-options-for-docker-deployments/), [docker blog](https://blog.docker.com/tag/monitoring/), [4](https://www.brianchristner.io/how-to-setup-docker-monitoring/)      
 
 ## Secure VMs ##
 https://susestudio.com/    
