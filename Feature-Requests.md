@@ -1,10 +1,8 @@
 The desirable features for the AutoLabJS software are listed below in the descending order of priority.    
 
 1. Timeout (3 minutes) pending evaluations in mainserver and on client-website. Autolabcli already has the timeout incorporated in it.
-1. After every evaluation in an execution node, the *results/* directory need to be committed back to the student repository.
 1. Containers have problems with files containing non-ascii characters. The reasons need to be known.
-1. Correctly display _time of submission_ column on the scoreboard. See [issue #107](https://github.com/AutolabJS/AutolabJS/issues/107).      
-1. Provide log display settings for each lab. See the related [notes](https://github.com/AutolabJS/AutolabJS/wiki/FR-Logs-to-User) and [issue](https://github.com/AutolabJS/AutolabJS/issues/164).     
+1. After every evaluation in an execution node, the *results/* directory need to be committed back to the student repository.
 1. Show server time in the top-menu with a clock ticking. Use moment.js on the client side to fulfill this requirement.
 1. Make the repository structure semantically close with language names from drop-down menu of submit page. We can provide folder name in the brackets language name in the drop down menu.    
 1. Provision for explicit specification of author solutions repository. See [issue #46](https://github.com/AutolabJS/AutolabJS/issues/46).
@@ -14,8 +12,9 @@ The desirable features for the AutoLabJS software are listed below in the descen
 1. NodeJS wrapper / electron-based script to initialize course, instructor, students and projects for a course. Moodle installation setup is a good example to emulate here. The script can use GitLab API to complete this step. Similar applications are: gitlab-cli [1](https://github.com/der-On/gitlab-cli), [2](https://github.com/drewblessing/gitlab-cli), [3](https://github.com/narkoz/gitlab). Check github for similar projects before developing this on your own.    
 1. A script to check for installation problems. This verification script would be run immediately after installation, addition of new execution nodes or with reconfiguration of any of the AutolabJS components. This would ideally be an [electron](https://electron.atom.io/)-based package.    
 1. Single commandline interface for AutolabJS administration. We can wrap [container maintenance commands](https://github.com/AutolabJS/AutolabJS/wiki/v0.2.0-Container-Maintenance) in this script. Ideally the [autolabcli](https://github.com/AutolabJS/autolabcli) should be extended to perform this task. The script must be able to administer the manually added execution nodes as well.
-1. Add the [restart script](https://github.com/AutolabJS/AutolabJS/blob/master/deploy/autolab-restart.sh) to cron.d system service so that it can automatically start autolab components in correct order.         
 1. Addition of socket.io event on client and main server to fetch the score of a user.
+1. Provide log display settings for each lab. See the related [notes](https://github.com/AutolabJS/AutolabJS/wiki/FR-Logs-to-User).     
+1. Add the [restart script](https://github.com/AutolabJS/AutolabJS/blob/master/deploy/autolab-restart.sh) to cron.d system service so that it can automatically start autolab components in correct order.         
 1. Keep track of AutolabJS services using [ELK Stack](http://logz.io/learn/complete-guide-elk-stack/). Add gitlab live check to status page. Gitlab has health check token and status check URLs for all the components available on https://<base-url>/admin/health_check.    
 1. We have a clean data and execution environment separation for Gitlab container. That is, one gitlab container can be thrown away and another one can be spawned with no loss of data. Such a clean separation is missing for other containers. Once separation exists, the components would run even with old containers and updating the components would be as easy as restarting a container.    
 1. Use ORM module in load balancer to interact with DB. A good use of ORM module would also protect the software against SQL injection attacks. See [Sequelize.js](http://docs.sequelizejs.com/en/v3/). Also migrate from MySQL to PostgreSQL. PostgreSQL supports JSON data type.
