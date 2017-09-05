@@ -1,7 +1,6 @@
 The desirable features for the AutoLabJS software are listed below in the descending order of priority.    
 
-1. Timeout (3 minutes) pending evaluations in mainserver and on client-website. Autolabcli already has the timeout incorporated in it.
-1. Containers have problems with files containing non-ascii characters. The reasons need to be known.
+1. Timeout (3 minutes) pending evaluations in all the autolab components; timeouts avoid deadlocks. Autolabcli already has the timeout incorporated in it.
 1. After every evaluation in an execution node, the *results/* directory need to be committed back to the student repository.
 1. Show server time in the top-menu with a clock ticking. Use moment.js on the client side to fulfill this requirement.
 1. Make the repository structure semantically close with language names from drop-down menu of submit page. We can provide folder name in the brackets language name in the drop down menu.    
