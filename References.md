@@ -212,6 +212,10 @@ flame graphs - [cpu](https://github.com/mrhooray/torch), [node.js](https://nodej
 [standard.js](https://github.com/feross/standard) - JavaScript Style Guide, with linter & automatic code fixer    
 
 
+## Telemetry ##
+statsd - metrics collection server [code](https://github.com/etsy/statsd), [polyglot support](https://github.com/etsy/statsd/wiki)    
+[graphite](http://graphiteapp.org/) - graphing of time series data collected by statsd    
+
 
 ## Java Libraries ##
 [List of open source Java tools / libraries](https://java-source.net/), see [Code Analyzers](https://java-source.net/open-source/code-analyzers), [Code Beautifiers](https://java-source.net/open-source/code-beautifiers), [Code Coverage Tools](https://java-source.net/open-source/code-coverage), [Profilers](https://java-source.net/open-source/profilers)    
