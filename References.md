@@ -170,6 +170,7 @@ SQL libraries - [sequelize](https://github.com/sequelize/sequelize), [pg](https:
 [bluebird](https://github.com/petkaantonov/bluebird) - a JS promises library    
 HTTP request client libraries - [request](https://github.com/request/request), [axios](https://www.npmjs.com/package/axios)     
 [node-monitor](http://lorenwest.github.io/node-monitor/) - remote monitoring of node.js apps    
+[monit](https://mmonit.com/monit/) - a Linux process monitoring utility    
 [node-config](https://github.com/lorenwest/node-config) - node.js configuration library    
 [node-cache](https://www.npmjs.com/package/node-cache) - in-memory cache for node.js application    
 Review of Docker monitoring tools - [1](https://dzone.com/refcardz/intro-to-docker-monitoring), [prometheus](https://prometheus.io/), [collectd](https://www.collectd.org), [2](https://thenewstack.io/identifying-collecting-container-data/), [3](http://rancher.com/comparing-monitoring-options-for-docker-deployments/), [docker blog](https://blog.docker.com/tag/monitoring/), [4](https://www.brianchristner.io/how-to-setup-docker-monitoring/)      
