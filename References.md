@@ -39,6 +39,7 @@ https://github.com/Netflix/Hystrix/tree/master/hystrix-dashboard
 DB + Cache - [Redis](https://redis.io/), [review](http://www.infoworld.com/article/3063161/application-development/why-redis-beats-memcached-for-caching.html), [EVCache](https://github.com/Netflix/EVCache)    
 http://cloudcoder.org/    
 https://github.com/cloudcoderdotorg/CloudCoder    
+http://codemirror.net/    
 https://about.gitlab.com/    
 http://alternativeto.net/software/gitlab/    
 [Buildkite](https://buildkite.com/) - OSS alternative to Gitlab CI-runner    
