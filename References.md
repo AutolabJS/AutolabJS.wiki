@@ -172,6 +172,11 @@ HTTP request client libraries - [request](https://github.com/request/request), [
 [node-config](https://github.com/lorenwest/node-config) - node.js configuration library    
 [node-cache](https://www.npmjs.com/package/node-cache) - in-memory cache for node.js application    
 Review of Docker monitoring tools - [1](https://dzone.com/refcardz/intro-to-docker-monitoring), [prometheus](https://prometheus.io/), [collectd](https://www.collectd.org), [2](https://thenewstack.io/identifying-collecting-container-data/), [3](http://rancher.com/comparing-monitoring-options-for-docker-deployments/), [docker blog](https://blog.docker.com/tag/monitoring/), [4](https://www.brianchristner.io/how-to-setup-docker-monitoring/)      
+[base64](https://github.com/davidchambers/Base64.js) - base64 encoder and decoder in the browser    
+[JSONParse](https://github.com/dominictarr/JSONStream) - create and handle JSON streams    
+
+
+
 
 ## Secure VMs ##
 https://susestudio.com/    
