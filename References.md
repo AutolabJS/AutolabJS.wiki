@@ -176,7 +176,7 @@ HTTP request client libraries - [request](https://github.com/request/request), [
 Review of Docker monitoring tools - [1](https://dzone.com/refcardz/intro-to-docker-monitoring), [prometheus](https://prometheus.io/), [collectd](https://www.collectd.org), [2](https://thenewstack.io/identifying-collecting-container-data/), [3](http://rancher.com/comparing-monitoring-options-for-docker-deployments/), [docker blog](https://blog.docker.com/tag/monitoring/), [4](https://www.brianchristner.io/how-to-setup-docker-monitoring/)      
 [base64](https://github.com/davidchambers/Base64.js) - base64 encoder and decoder in the browser    
 [JSONParse](https://github.com/dominictarr/JSONStream) - create and handle JSON streams    
-
+node plugin systems - [Architect](https://github.com/c9/architect), comparison - [1](https://mario.fyi/dependency-injection-in-node-js-and-other-architectural-patterns/), [2](https://medium.com/@ohbytheway/architecture-using-architect-8c8bb7d0277a)    
 
 
 
