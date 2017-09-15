@@ -232,6 +232,8 @@ statsd - metrics collection server [code](https://github.com/etsy/statsd), [poly
 Install gedit plug-ins; enable sidebar and bottom bar (commandline terminal)    
 [GitHub markdown help](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)    
 [Rosetta Code](http://rosettacode.org/wiki/Rosetta_Code) - implementations of same problem in different programming languages    
+[creating a deb package](https://blog.serverdensity.com/how-to-create-a-debian-deb-package/)    
+
 
 ## Books ##
 [Eloquent JavaScript](http://eloquentjavascript.net/)    
