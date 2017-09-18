@@ -72,3 +72,5 @@ The second component of the load balancer will have an array of unused ports fro
              &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `add node to queue`    
 
 
+### References ###
+1. [Filename extensions](https://serverfault.com/questions/9708/what-is-a-pem-file-and-how-does-it-differ-from-other-openssl-generated-key-file) of security certificates.
