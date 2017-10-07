@@ -52,7 +52,7 @@ The desirable features for the AutoLabJS software are listed below in the descen
 1. The browser code of AutolabJS application reloads the index.html page completely for every new evaluation. This is a waste of network bandwidth and slows down the user experience. It is better to reuse the cached page of web browser.    
 1. Provide meaningful status messages for pending and ongoing evaluations.
 1. separate browser code to another repo (see issue [170](https://github.com/AutolabJS/AutolabJS/issues/170))
-1. Refactor view part of web application using react and redux libraries. Use state pattern for properly utilizing socket.io-client state on the client side. At present the state of a long running socket.io connection is very buggy and unpredictable.    
+1. Refactor view part of web application using react and redux libraries. Use state pattern for properly utilizing socket.io-client state on the client side. At present the state of a long running socket.io connection is very buggy and unpredictable. See [rxjs](https://dzone.com/refcardz/rxjs-streams) for a simple overview of react in JS.    
 1. Think about the applicability of state machine pattern for refactoring all the autolab components.     
 1. Make the C driver (Driver.c) use exception handling using _setjmp()_ and _longjmp()_ functions. For concrete implementation ideas, see Chapter 13: Exceptions, [Object Oriented Programming with ANSI-C](https://www.cs.rit.edu/~ats/books/ooc.pdf), Prof. Axel Tobias Schreiner.
 1. On-commit evaluations from command-line using one-step submission script.      
