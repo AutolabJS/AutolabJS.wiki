@@ -129,6 +129,9 @@ Browser-based testing [overview](http://stackoverflow.com/questions/12710578/why
 [selenium server](http://www.seleniumhq.org/) - real browser automation tool    
 [webdriverIO](http://webdriver.io/) - selenium driver for nodejs    
 cucumber [github](https://github.com/cucumber/cucumber-js) [website](https://cucumber.io/) - BDD tests written in plain english    
+[protractor](http://www.protractortest.org/) - E2E test framework for Angular apps    
+[browser-perf](https://github.com/axemclion/browser-perf) - Performance Metrics for Web Browsers     
+[protractor-perf](https://www.npmjs.com/package/protractor-perf) - E2E test framework to check for performance regressions in Angular apps     
 [node logging basics](https://www.loggly.com/ultimate-guide/node-logging-basics/), [log libraries comparison](https://www.loggly.com/blog/a-benchmark-of-five-node-js-logging-libraries/)    
 [winston](https://github.com/winstonjs/winston) - multi-transport logger    
 [express-winston](https://github.com/bithavoc/express-winston) - winston logger for express server    
