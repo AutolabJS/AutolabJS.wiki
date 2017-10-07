@@ -103,7 +103,7 @@ other CLI libraries for node.js - vorpal.js, vantage.js, caporal.js.
 [inquirer](https://github.com/sboudrias/Inquirer.js) - A collection of common interactive command line user interfaces.    
 [Node.js REPL module](https://nodejs.org/api/repl.html)    
 SWIM - a distributed service discovery algorithm [paper](https://www.cs.cornell.edu/%7Easdas/research/dsn02-swim.pdf), [js module](https://github.com/mrhooray/swim-js), [seneca-swim](https://github.com/senecajs/seneca-mesh)       
-seneca - microservices framework in js [github](https://github.com/senecajs/seneca), [seneca-web](https://www.npmjs.com/package/seneca-web), [www](http://senecajs.org/), [seneca-mesh](https://github.com/rjrodger/seneca-mesh)    
+seneca - microservices framework in js [github](https://github.com/senecajs/seneca), [seneca-web](https://www.npmjs.com/package/seneca-web), [www](http://senecajs.org/), [seneca-mesh](https://github.com/rjrodger/seneca-mesh), [seneca-entity](https://www.npmjs.com/package/seneca-entity), [seneca-mysql-store](https://www.npmjs.com/package/seneca-mysql-store), [seneca-load-balancer](https://github.com/thekemkid/seneca-load-balancer) - learn from this module and redo it from scratch; don't use it, [seneca-auth](https://www.npmjs.com/package/seneca-auth)     
 [Shelljs - portable UNIX shell in JS](https://www.npmjs.com/package/shelljs)    
 [execa - child process mgmt](https://www.npmjs.com/package/execa)    
 [Nesh - Node.js interactive shell](http://danielgtaylor.github.io/nesh/)    
