@@ -72,5 +72,17 @@ The second component of the load balancer will have an array of unused ports fro
              &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `add node to queue`    
 
 
+## Autolab Clients ##
+
+### React + MVC vs Microservices ###
+We chose microservices architecture for its scalable deployment model. Even though its not in place, we want to reach a scenario of automatic load balancing of execution nodes using either docker-compose or ansible-tower. The overall architectural principles for the project are outlined in [wiki page](https://github.com/AutolabJS/AutolabJS/wiki/Proposed-Architecture). I agree that the [existing architecture](https://github.com/AutolabJS/AutolabJS/wiki/Application-Architecture) is amenable to react + MVC, the proposed architecture is more powerful. Hence, we chose to stick with Microservices framework.
+However on the web browser client side, we use socket.io which provides an event-based network protocol capability. I certainly agree that we might use rxjs to improve the client-side capability. Right now, I am not able to choose between the following choices.
+
+1. FSM ( [redux](https://github.com/reactjs/redux) + [redux-machine](https://github.com/mheiber/redux-machine) / [machina](https://github.com/ifandelse/machina.js) / [stately.js](https://github.com/fschaefer/Stately.js) ) on the client-side with socket.io feeding events to the [FSM](https://www.npmjs.com/browse/keyword/fsm)
+1. [rxjs]() and [redux](https://github.com/reactjs/redux) wrapping around the events of socket.io
+
+For me, choice of FSM looks more modular. But I heard a lot of good things about react. I am not able to see a way to use react with network calls between two independent components that run on different hosts. If there is good programming idiom / tutorial to use for that scenario, we can learn from such a document. If you can suggest a sample structure for our web browser client using socket.io + rxjs that can also work as a good candidate to compare against FSM + socket.io alternative.
+
+
 ### References ###
 1. [Filename extensions](https://serverfault.com/questions/9708/what-is-a-pem-file-and-how-does-it-differ-from-other-openssl-generated-key-file) of security certificates.
