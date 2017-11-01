@@ -1,74 +1,88 @@
-This page describes the status module that would be incorporated at load_balancer/status.js
+This page describes the **Status** module that would be incorporated at `load_balancer/status.js`
 
-The module status.js has one class **Status**
+The module `status.js` has one class **Status**
 
 The class **Status** has two methods apart from it's constructor.
-The description for methods is as given below:
+The description for it's methods are as given below:
 
-1. constructor:
+1. `constructor`:
 
-    Purpose: Instantiate an object of the class Status
+    1. Purpose: Instantiate an object of the class Status
 
-    Parameters: _nodes_ : This variable stores an array of nodes that are specified in the configuration file at `deploy/configs/load_balancer/nodes_data_conf.json`. 
+    2. Parameters: 
+    
+        1. `nodes` : This variable stores an array of nodes which are specified in the configuration file at `deploy/configs/load_balancer/nodes_data_conf.json`. 
 
-    Invoked by: load_balancer.js
+    3. Invoked by: `load_balancer.js`
 
-2. selectActiveNodes:
+2. `selectActiveNodes`:
 
-    Purpose: From the given array of nodes, it checks whether each node is working or not, using the function checkComponentStatus(node) and returns an array of active nodes.
+    1. Purpose: From the given array of nodes `nodes`, it checks whether each node is working or not, using the method `checkComponentStatus(node)`, and returns an array of active nodes.
 
-    Parameters: _nodes_ : This variable is provided by the constructor. It has an array of nodes, each of whose working needs to be checked.
+    2. Parameters:
 
-    Output: Array of working nodes. Each node in the array is of the format:
-```json
+        1. `nodes` : This variable is a private variable of the class initialized by the constructor. It has an array of nodes, each of whose working needs to be checked.
+
+    3. Output: Array of working nodes. Each node in the array is of the format:    
+
+    ```javascript
     {
-       hostname: value,
-       port: value
+       "hostname": "value",
+       "port": "value"
     }
-```
-    Invoked by: load_balancer.js to initialize it's node_queue which is used to store the active nodes that can be used for an evaluation request.
+    ```             
+  
+    4. Invoked by: `load_balancer.js` to initialize load balancer's node_queue, which is used to store the active nodes that can be used for an evaluation request.
 
-3. checkStatus:
+3. `checkStatus`:
 
-    Purpose: From the given array of nodes, it checks whether each node is working or not, using the function checkComponentStatus(node), and returns a JSON object which contains the status of all nodes specified by the parameter _nodes_.
+    1. Purpose: From the given array of nodes `nodes`, it checks whether each node is working or not, using the function `checkComponentStatus(node)`, and returns a JSON object which contains the status of all nodes specified by the parameter `nodes`.
 
-    Parameters:  _nodes_ : This variable is provided by the constructor. It has an array of nodes, each of whose working status needs to be returned.
+    2. Parameters:  
+        1. `nodes` : This variable is a private variable of the class initialized by the constructor. It has an array of nodes, each of whose working status needs to be returned.
 
-    Output: A JSON object which has the status of all the nodes, in an array _components_ specified by _nodes_. A sample JSON object returned would be as:
-```json
+    3. Output: A JSON object which has the status of all the nodes, in an array `components` specified by `nodes`. A sample JSON object returned would be as:    
+
+    ```json
     {
-       components: [
-                      { 
-                         "role": "execution_node",
-                         "hostname": "value",
-                         "port": "value",
-                         "status": "up"|"down"
-                      }
+       "components": [
+          { 
+            "role": "execution_node",
+            "hostname": "value",
+            "port": "value",
+            "status": "up|down"
+          }
        ]
     }
-```
-    Invoked by: load_balancer.js, when a request is made for /status page on the server.
+    ```     
 
-Apart from the class _Status_ and it's methods, there is an additional method which is not exported and is private to the status.js module. The method is:
+    4. Invoked by: `load_balancer.js`, when a request is made for `/status` page on the server.
 
-checkComponentStatus:
+Apart from the class **Status** and it's methods, there is an additional method which is not exported and is private to the status.js module. The method is
 
-    Purpose: This method sends a request to the node specified by the parameter _node_ and checks if it is working.
+1. `checkComponentStatus`
 
-    Parameters: _node_ : The node whose working needs to be verified. The format of _node_ is as follows:
-```json
-    {
-       hostname: value,
-       port: value
-    }
-```
-    Output: After verifying the working of the node, the method returns a JSON object which is of the following format:
-```json
+    1. Purpose: This method sends a request to the node specified by the parameter `node` and checks if it is working.
+
+    2. Parameters: 
+        1. `node` : The node whose working needs to be verified. The format of `node` is as follows:
+
+        ```javascript
+        {
+          "hostname": "value",
+          "port": "value"
+        }
+        ```    
+
+    3. Output: After verifying the working of the node, the method returns a JSON object which is of the following format:    
+
+    ```json
     { 
-       "role": "execution_node",
-       "hostname": "value",
-       "port": "value",
-       "status": "up"|"down"
+      "role": "execution_node",
+      "hostname": "value",
+      "port": "value",
+      "status": "up|down"
     }
-```
-    Invoked by: Methods _checkStatus_ and _selectActiveNodes_ invoke this method during their execution.
+    ```
+
+    4. Invoked by: methods `checkStatus` and `selectActiveNodes` during their execution.
