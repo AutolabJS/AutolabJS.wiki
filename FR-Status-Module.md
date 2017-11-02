@@ -5,9 +5,9 @@ The module `status.js` has one class **Status**
 The class **Status** has two methods apart from it's constructor.
 The description for it's methods are as given below:
 
-1. `constructor`:
+1. `constructor(nodes)`:
 
-    1. Purpose: Instantiate an object of the class Status
+    1. Purpose: Instantiate an object of the class Status and set the class variable `nodes`'s value to the parameter `nodes` 
 
     2. Parameters: 
     
@@ -15,11 +15,11 @@ The description for it's methods are as given below:
 
     3. Invoked by: `load_balancer.js`
 
-2. `selectActiveNodes`:
+2. `selectActiveNodes()`:
 
-    1. Purpose: From the given array of nodes `nodes`, it checks whether each node is working or not, using the method `checkComponentStatus(node)`, and returns an array of active nodes.
+    1. Purpose: From the array of nodes `nodes`, it checks whether each node is working or not, using the method `checkComponentStatus(node)`, and returns an array of active nodes.
 
-    2. Parameters:
+    2. Class variables used:
 
         1. `nodes` : This variable is a private variable of the class initialized by the constructor. It has an array of nodes, each of whose working needs to be checked.
 
@@ -34,16 +34,16 @@ The description for it's methods are as given below:
   
     4. Invoked by: `load_balancer.js` to initialize load balancer's node_queue, which is used to store the active nodes that can be used for an evaluation request.
 
-3. `checkStatus`:
+3. `checkStatus()`:
 
-    1. Purpose: From the given array of nodes `nodes`, it checks whether each node is working or not, using the function `checkComponentStatus(node)`, and returns a JSON object which contains the status of all nodes specified by the parameter `nodes`.
+    1. Purpose: From the array of nodes `nodes`, it checks whether each node is working or not, using the function `checkComponentStatus(node)`, and returns a JSON object which contains the status of all nodes specified by the parameter `nodes`.
 
-    2. Parameters:  
+    2. Class variables used:  
         1. `nodes` : This variable is a private variable of the class initialized by the constructor. It has an array of nodes, each of whose working status needs to be returned.
 
     3. Output: A JSON object which has the status of all the nodes, in an array `components` specified by `nodes`. A sample JSON object returned would be as:    
 
-    ```json
+    ```javascript
     {
        "components": [
           { 
@@ -60,7 +60,7 @@ The description for it's methods are as given below:
 
 Apart from the class **Status** and it's methods, there is an additional method which is not exported and is private to the status.js module. The method is
 
-1. `checkComponentStatus`
+1. `checkComponentStatus(node)`
 
     1. Purpose: This method sends a request to the node specified by the parameter `node` and checks if it is working.
 
@@ -76,7 +76,7 @@ Apart from the class **Status** and it's methods, there is an additional method 
 
     3. Output: After verifying the working of the node, the method returns a JSON object which is of the following format:    
 
-    ```json
+    ```javascript
     { 
       "role": "execution_node",
       "hostname": "value",
@@ -85,4 +85,6 @@ Apart from the class **Status** and it's methods, there is an additional method 
     }
     ```
 
-    4. Invoked by: methods `checkStatus` and `selectActiveNodes` during their execution.
+    4. Invoked by: methods `checkStatus()` and `selectActiveNodes()` during their execution.
+
+The logging would be handled by [winston](https://www.npmjs.com/package/winston) logger which provides greater flexibility while logging the operation status or error messages.
