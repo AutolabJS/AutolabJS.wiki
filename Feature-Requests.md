@@ -51,7 +51,9 @@ The desirable features for the AutoLabJS software are listed below in the descen
 1. Decouple front-end web application from database. All database interactions happen through load balancer. At that point, front end website can go into a static content server / CDN.    
 1. The index.html even after proper configuration in courses.json, shows CS F212: Object Oriented Programming for a brief while (probably for less than a second). It is better to give very generic names such as sample course instead of CS F212: Object Oriented Programming.   
 1. The browser code of AutolabJS application reloads the index.html page completely for every new evaluation. This is a waste of network bandwidth and slows down the user experience. It is better to reuse the cached page of web browser.    
-1. Provide meaningful status messages for pending and ongoing evaluations.
+1. Provide meaningful status messages for pending and ongoing evaluations. Provision for canceling pending or ongiong evaluations.     
+    There might be a need to provide visual, explicit feedback to the users about the existing evaluation queue. Knowing the queue status and queue size value would stop users from flooding the busy system with multiple requests. This endless loop scenario also motivates the need for provision to cancel an evaluation request. 
+
 1. separate browser code to another repo (see issue [170](https://github.com/AutolabJS/AutolabJS/issues/170))
 1. Refactor view part of web application using react and redux libraries. Use state pattern for properly utilizing socket.io-client state on the client side. At present the state of a long running socket.io connection is very buggy and unpredictable. See [rxjs](https://dzone.com/refcardz/rxjs-streams) for a simple overview of react in JS.    
 1. Think about the applicability of state machine pattern for refactoring all the autolab components.     
