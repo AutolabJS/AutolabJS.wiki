@@ -207,7 +207,7 @@ https://www.indolering.com/okturtles-dnschain-unblock-us
 [david - dependency management tool](https://github.com/alanshaw/david), [the badge](https://david-dm.org/prasadtalasila/JavaAutolab.svg)    
 suggested security settings - [keylength](https://www.keylength.com/en/compare/), [OWASP](https://www.owasp.org/index.php/Transport_Layer_Protection_Cheat_Sheet), [certificate pinning](https://www.owasp.org/index.php/Certificate_and_Public_Key_Pinning), [assessment tools for security settings](https://github.com/ssllabs/research/wiki/Assessment-Tools)    
 [HOWTO: tls on node.js](https://www.sitepoint.com/how-to-use-ssltls-with-node-js/)    
-
+Free SSL certificates - [Startcom](https://www.startcom.org/), [Let's Encrypt](https://letsencrypt.org/)    
 
 ## code quality tools ##
 codeclimate - [website](https://codeclimate.com), [config](https://docs.codeclimate.com/v1.0/docs/eslint), remember to add the code coverage part to this report     
