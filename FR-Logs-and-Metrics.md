@@ -28,6 +28,16 @@ log/
         execution_node_2/
             <log files>
 ```
+### Configurable options ###
+
+The `logger.json` file at the path `deploy/configs/util/logger.json` provides certain parameters that can be configured by the user.
+They are:
+
+1. `roles`: This property is an array of components that can create a correctly configured logger object.  When a logger object is created, the `role` parameter, in the object passed to the constructor of the `Logger` class, is verified against the values provided in this array. If the `role` value is present in this array, the configured log object is returned, else the properties of the returned logger object are undefined. The default value is `['main_server', 'load_balancer', 'execution_node']`.
+
+2. `maxSize`: This property specifies the maximum size for any log file. The default value is 5MB.
+
+3. `logDirectory`: This property specifies the path for the log directory. The default value is `../log`.    
 
 ### Metrics ###
 The events and counters that are worth tracking are:
