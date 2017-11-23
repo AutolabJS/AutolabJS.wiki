@@ -15,7 +15,19 @@ These log files will be stored in the `log/` directory.
 The followed file name convention is: `<component_name>_<log_level>.log`. 
 Here valid component names are `main_server`, `load_balancer`, `execution_node_<ip>_<port>`, while valid log levels are `error`, `info`, and `debug`.
 
-
+The directory structure inside the `log/` is as follows.
+```shell
+log/ 
+    main_server/
+        <log files>
+    load_balancer/
+        <log files>
+    execution_nodes/
+        execution_node_1/
+            <log files>
+        execution_node_2/
+            <log files>
+```
 
 ### Metrics ###
 The events and counters that are worth tracking are:
