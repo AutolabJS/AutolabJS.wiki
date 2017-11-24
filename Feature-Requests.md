@@ -5,6 +5,7 @@ The desirable features for the AutoLabJS software are listed below in the descen
 1. Show server time in the top-menu with a clock ticking. Use moment.js on the client side to fulfill this requirement.
 1. status check on execution nodes to avoid problems during reboot of load balancer. See issue [78](https://github.com/AutolabJS/AutolabJS/issues/78).
 1. We can install and configure ufw firewall with the necessary port openings for AutolabJS. The firewall setting management must be integrated into ansible-playbook.
+1. Configure gitlab api rate limits to enable rapid batch processing of course enrolment.
 1. Create a generic submit() function for submitting a job to another component. Such a generic function can be reused in all the AutolabJS components. See issue [109](https://github.com/AutolabJS/AutolabJS/issues/109)
 1. Make the repository structure semantically close with language names from drop-down menu of submit page. We can provide folder name in the brackets language name in the drop down menu.    
 1. Provision for explicit specification of author solutions repository. See [issue #46](https://github.com/AutolabJS/AutolabJS/issues/46).
