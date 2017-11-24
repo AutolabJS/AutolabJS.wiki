@@ -43,3 +43,4 @@ They are:
 The events and counters that are worth tracking are:
 
 1. queue size in main server.
+2. Health check json from Gitlab; we can add this information to results of status.js as well.
