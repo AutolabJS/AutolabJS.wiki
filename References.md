@@ -43,6 +43,7 @@ http://cloudcoder.org/
 https://github.com/cloudcoderdotorg/CloudCoder    
 http://codemirror.net/    
 https://about.gitlab.com/    
+zeroMQ - [home](http://zeromq.org/), [message matching](http://zeromq.org/whitepapers:message-matching), [comparison with RabbitMQ](https://news.ycombinator.com/item?id=9634801), [competitors](https://softwaremill.com/mqperf/)    
 http://alternativeto.net/software/gitlab/    
 [Buildkite](https://buildkite.com/) - OSS alternative to Gitlab CI-runner    
 https://github.com/education/classroom-desktop    
