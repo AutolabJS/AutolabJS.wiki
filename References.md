@@ -186,7 +186,8 @@ Review of Docker monitoring tools - [1](https://dzone.com/refcardz/intro-to-dock
 [JSONParse](https://github.com/dominictarr/JSONStream) - create and handle JSON streams    
 node plugin systems - [Architect](https://github.com/c9/architect), comparison - [1](https://mario.fyi/dependency-injection-in-node-js-and-other-architectural-patterns/), [2](https://medium.com/@ohbytheway/architecture-using-architect-8c8bb7d0277a)    
 [async](https://github.com/caolan/async) - async utilities for node and browser [doc](https://caolan.github.io/async/)    
-
+[preact](https://preactjs.com) - light-weight react framework in JS for browsers    
+[webpack](https://github.com/webpack/webpack) - code bundler and dynamic code loader for JS    
 
 ## Secure VMs ##
 https://susestudio.com/    
