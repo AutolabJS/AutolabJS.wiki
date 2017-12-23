@@ -20,6 +20,7 @@ MIT tools:
  
 
 ## Complementary Code Components ##
+[Codalab](https://github.com/codalab) - platform for executing code for reproducible research; can use parts of this project in ours.    
 [electron](https://electron.atom.io/) - cross platform desktop apps (use for installation), GUI for autolabcli, [review](http://www.codemag.com/article/1603041)    
 [ionic framework](http://ionicframework.com/) - build native apps using web technologies    
 [gittorrent](https://github.com/cjb/GitTorrent) - A decentralization of GitHub using BitTorrent and Bitcoin    
