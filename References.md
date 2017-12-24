@@ -191,7 +191,9 @@ node plugin systems - [Architect](https://github.com/c9/architect), comparison -
 [async](https://github.com/caolan/async) - async utilities for node and browser [doc](https://caolan.github.io/async/)    
 [preact](https://preactjs.com) - light-weight react framework in JS for browsers    
 [webpack](https://github.com/webpack/webpack) - code bundler and dynamic code loader for JS    
-[architect](https://github.com/c9/architect) - a plug-in management system for Node.js    
+[architect](https://github.com/c9/architect) - a plug-in management system for Node.js, [tutorial](https://medium.com/@ohbytheway/architecture-using-architect-8c8bb7d0277a), [presentation](https://www.slideshare.net/sergimansilla/architecting-large-nodejs-applications-14912706)    
+[survey of node.js plugin frameworks](https://mario.fyi/dependency-injection-in-node-js-and-other-architectural-patterns/)    
+[broadway](https://github.com/indexzero/broadway) - most-popular plug-in system for node.js.
 
 
 ## Secure VMs ##
