@@ -46,7 +46,11 @@ http://cloudcoder.org/
 https://github.com/cloudcoderdotorg/CloudCoder    
 http://codemirror.net/    
 https://about.gitlab.com/    
-zeroMQ - [home](http://zeromq.org/), [message matching](http://zeromq.org/whitepapers:message-matching), [comparison with RabbitMQ](https://news.ycombinator.com/item?id=9634801), [competitors](https://softwaremill.com/mqperf/)    
+zeroMQ - [home](http://zeromq.org/), [message matching](http://zeromq.org/whitepapers:message-matching), [comparison with RabbitMQ](https://news.ycombinator.com/item?id=9634801), [competitors](https://softwaremill.com/mqperf/), [node.js library](https://www.npmjs.com/package/zmq), [review](https://medium.com/@denizozger/finding-the-right-node-js-websocket-implementation-b63bfca0539)    
+[Redis vs ZeroMQ](https://gist.github.com/hmartiro/85b89858d2c12ae1a0f9)    
+[deepstream](https://github.com/deepstreamIO/deepstream.io) - real-time messaging library        
+[SocketCluster](https://github.com/SocketCluster/socketcluster)    
+JSON Web Tokens - [tutorial1](https://medium.com/vandium-software/5-easy-steps-to-understanding-json-web-tokens-jwt-1164c0adfcec), [tutorial2](https://scotch.io/tutorials/the-anatomy-of-a-json-web-token), [node-jsonwebtoken](https://github.com/auth0/node-jsonwebtoken), [njwt](https://github.com/jwtk/njwt), [jsonwebtoken](https://www.jsonwebtoken.io/), [jwt](https://jwt.io/)    
 http://alternativeto.net/software/gitlab/    
 [Buildkite](https://buildkite.com/) - OSS alternative to Gitlab CI-runner    
 https://github.com/education/classroom-desktop    
@@ -110,7 +114,7 @@ other CLI libraries for node.js - vorpal.js, vantage.js, caporal.js.
 [Node.js REPL module](https://nodejs.org/api/repl.html)    
 SWIM - a distributed service discovery algorithm [paper](https://www.cs.cornell.edu/%7Easdas/research/dsn02-swim.pdf), [js module](https://github.com/mrhooray/swim-js), [seneca-swim](https://github.com/senecajs/seneca-mesh)       
 seneca - microservices framework in js [github](https://github.com/senecajs/seneca), [seneca-web](https://www.npmjs.com/package/seneca-web), [www](http://senecajs.org/), [seneca-mesh](https://github.com/rjrodger/seneca-mesh), [seneca-entity](https://www.npmjs.com/package/seneca-entity), [seneca-mysql-store](https://www.npmjs.com/package/seneca-mysql-store), [seneca-load-balancer](https://github.com/thekemkid/seneca-load-balancer) - learn from this module and redo it from scratch; don't use it, [seneca-auth](https://www.npmjs.com/package/seneca-auth)     
-A more popular framework that is similar to seneca.js is feather.js - [github](https://github.com/feathersjs/feathers), [website](https://feathersjs.com/)     
+A more popular framework that is similar to seneca.js is feathers.js - [github](https://github.com/feathersjs/feathers), [website](https://feathersjs.com/), [performance](https://github.com/feathersjs/feathers/issues/454)     
 [Shelljs - portable UNIX shell in JS](https://www.npmjs.com/package/shelljs)    
 [execa - child process mgmt](https://www.npmjs.com/package/execa)    
 [Nesh - Node.js interactive shell](http://danielgtaylor.github.io/nesh/)    
@@ -174,7 +178,7 @@ Cookies: nodejs - [tough-cookie](https://github.com/salesforce/tough-cookie), [c
 Pure JS Webapp frameworks - [Meteor](https://www.meteor.com/), [sails](http://sailsjs.com/)    
 [express-limiter](https://www.npmjs.com/package/express-limiter) - express rate limiting package    
 Node.js frameworks - [compilation](http://nodeframework.com/), [review](http://www.capitalone.io/blog/contrasting-enterprise-nodejs-frameworks/), [tutorial](https://code.tutsplus.com/tutorials/build-a-complete-mvc-website-with-expressjs--net-34168)    
-load balancers - [node-http-proxy](https://github.com/nodejitsu/node-http-proxy), [bouncy](https://github.com/substack/bouncy), [websockets+node-http-proxy](http://goldfirestudios.com/blog/136/Horizontally-Scaling-Node.js-and-WebSockets-with-Redis), [scaling review](http://adrianmejia.com/blog/2016/03/23/how-to-scale-a-nodejs-app-based-on-number-of-users/)      
+load balancers - [node-http-proxy](https://github.com/nodejitsu/node-http-proxy), [bouncy](https://github.com/substack/bouncy), [websockets+node-http-proxy](http://goldfirestudios.com/blog/136/Horizontally-Scaling-Node.js-and-WebSockets-with-Redis), [scaling review](http://adrianmejia.com/blog/2016/03/23/how-to-scale-a-nodejs-app-based-on-number-of-users/), [reddit opinions](https://www.reddit.com/r/node/comments/40nkh5/what_is_currently_the_way_to_go_if_you_want_to/)      
 Scaling node.js apps - [slides](https://speakerdeck.com/modulus/planning-for-the-horizontal-scaling-node-dot-js-applications), [video](https://www.youtube.com/watch?v=TsOySquMh3A), [standard options](http://cjihrig.com/blog/scaling-node-js-applications/)    
 Service discovery - [seaport](https://github.com/substack/seaport)     
 [browserify](http://browserify.org/) - for having require in browser code    
