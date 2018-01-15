@@ -110,6 +110,7 @@ other CLI libraries for node.js - vorpal.js, vantage.js, caporal.js.
 [Node.js REPL module](https://nodejs.org/api/repl.html)    
 SWIM - a distributed service discovery algorithm [paper](https://www.cs.cornell.edu/%7Easdas/research/dsn02-swim.pdf), [js module](https://github.com/mrhooray/swim-js), [seneca-swim](https://github.com/senecajs/seneca-mesh)       
 seneca - microservices framework in js [github](https://github.com/senecajs/seneca), [seneca-web](https://www.npmjs.com/package/seneca-web), [www](http://senecajs.org/), [seneca-mesh](https://github.com/rjrodger/seneca-mesh), [seneca-entity](https://www.npmjs.com/package/seneca-entity), [seneca-mysql-store](https://www.npmjs.com/package/seneca-mysql-store), [seneca-load-balancer](https://github.com/thekemkid/seneca-load-balancer) - learn from this module and redo it from scratch; don't use it, [seneca-auth](https://www.npmjs.com/package/seneca-auth)     
+A more popular framework that is similar to seneca.js is feather.js - [github](https://github.com/feathersjs/feathers), [website](https://feathersjs.com/)     
 [Shelljs - portable UNIX shell in JS](https://www.npmjs.com/package/shelljs)    
 [execa - child process mgmt](https://www.npmjs.com/package/execa)    
 [Nesh - Node.js interactive shell](http://danielgtaylor.github.io/nesh/)    
@@ -162,6 +163,7 @@ HTTP clients - [request](https://github.com/request/request), [request-promise](
 JS Promises - [Bluebird](https://github.com/petkaantonov/bluebird)    
 [Top Node Packages](https://colorlib.com/wp/npm-packages-node-js/)    
 [Most admired npm packages](https://www.npmjs.com/browse/star)    
+[State of Java Script survey](https://stateofjs.com/)    
 [npmtrends](http://www.npmtrends.com/) - package popularity comparator    
 [microservices](https://github.com/mfornos/awesome-microservices#nodejs) - microservices libraries for node js    
 [ES6 modules](https://www.sitepoint.com/javascript-modules-bundling-transpiling/)    
