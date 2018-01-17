@@ -26,11 +26,13 @@ See this [post](http://blog.strafenet.com/2014/07/03/end-to-end-javascript-testi
 
 ### References ###    
 https://www.sitepoint.com/unit-test-javascript-mocha-chai/    
-https://www.keithcirkel.co.uk/why-we-should-stop-using-grunt/    
 https://www.keithcirkel.co.uk/how-to-use-npm-as-a-build-tool/    
-https://www.npmjs.com/browse/keyword/load%20test    
-https://www.npmjs.com/package/karma    
-http://thejsguy.com/2015/01/12/jasmine-vs-mocha-chai-and-sinon.html    
 https://www.codementor.io/nodejs/tutorial/unit-testing-nodejs-tdd-mocha-sinon    
+https://gyandeeps.com/console-stubbing/    
+http://mherman.org/blog/2017/11/06/stubbing-http-requests-with-sinon/    
+http://thejsguy.com/2015/01/12/jasmine-vs-mocha-chai-and-sinon.html    
 https://www.codementor.io/nodejs/tutorial/unit-testing-tdd-node-js-nockjs-part-2    
 http://thejsguy.com/2015/02/28/end-to-end-testing-with-phantomsjs-and-casperjs.html    
+https://www.npmjs.com/browse/keyword/load%20test    
+https://www.npmjs.com/package/karma    
+https://www.keithcirkel.co.uk/why-we-should-stop-using-grunt/    
