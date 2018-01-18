@@ -183,6 +183,7 @@ Node.js frameworks - [compilation](http://nodeframework.com/), [review](http://w
 load balancers - [node-http-proxy](https://github.com/nodejitsu/node-http-proxy), [bouncy](https://github.com/substack/bouncy), [websockets+node-http-proxy](http://goldfirestudios.com/blog/136/Horizontally-Scaling-Node.js-and-WebSockets-with-Redis), [scaling review](http://adrianmejia.com/blog/2016/03/23/how-to-scale-a-nodejs-app-based-on-number-of-users/), [reddit opinions](https://www.reddit.com/r/node/comments/40nkh5/what_is_currently_the_way_to_go_if_you_want_to/)      
 Scaling node.js apps - [slides](https://speakerdeck.com/modulus/planning-for-the-horizontal-scaling-node-dot-js-applications), [video](https://www.youtube.com/watch?v=TsOySquMh3A), [standard options](http://cjihrig.com/blog/scaling-node-js-applications/)    
 Service discovery - [seaport](https://github.com/substack/seaport)     
+Find and list free ports - [find-free-port](https://github.com/mhzed/find-free-port), [get-port](https://github.com/sindresorhus/get-port/blob/master/index.js)    
 [browserify](http://browserify.org/) - for having require in browser code    
 SQL libraries - [sequelize](https://github.com/sequelize/sequelize), [pg](https://github.com/brianc/node-postgres), [mysql](https://github.com/mysqljs/mysql)    
 [highlight.js](https://highlightjs.org/) - LaTeX minted equivalent for node.js and browser    
@@ -240,8 +241,9 @@ overview - [article](https://medium.com/london-nodejs/useful-tools-for-your-node
 [ava](https://github.com/avajs/ava) - concurrent node.js test runner    
 Tests for web content layout in a browser. See [reftests](http://web-platform-tests.org/writing-tests/reftests.html), [web platform tests](http://web-platform-tests.org/) and [wptrunner](https://github.com/w3c/wptrunner)    
 [ESLint config generator](http://rapilabs.github.io/eslintrc-generator/)    
-flame graphs - [cpu](https://github.com/mrhooray/torch), [node.js](https://nodejs.org/en/blog/uncategorized/profiling-node-js/), [Brendon Gregg's repo](https://github.com/brendangregg/FlameGraph/), [node-stackvis](https://github.com/joyent/node-stackvis)    
+flame graphs - [0x](https://github.com/davidmarkclements/0x), [cpu](https://github.com/mrhooray/torch), [node.js](https://nodejs.org/en/blog/uncategorized/profiling-node-js/), [Brendon Gregg's repo](https://github.com/brendangregg/FlameGraph/), [node-stackvis](https://github.com/joyent/node-stackvis)    
 [standard.js](https://github.com/feross/standard) - JavaScript Style Guide, with linter & automatic code fixer    
+queue and job management - [bull](https://github.com/OptimalBits/bull), [kue](https://github.com/Automattic/kue), [celery](https://github.com/celery/celery)    
 
 
 ## Telemetry ##
