@@ -52,6 +52,7 @@ zeroMQ - [home](http://zeromq.org/), [message matching](http://zeromq.org/whitep
 [deepstream](https://github.com/deepstreamIO/deepstream.io) - real-time messaging library        
 [SocketCluster](https://github.com/SocketCluster/socketcluster)    
 JSON Web Tokens - [tutorial1](https://medium.com/vandium-software/5-easy-steps-to-understanding-json-web-tokens-jwt-1164c0adfcec), [tutorial2](https://scotch.io/tutorials/the-anatomy-of-a-json-web-token), [node-jsonwebtoken](https://github.com/auth0/node-jsonwebtoken), [njwt](https://github.com/jwtk/njwt), [jsonwebtoken](https://www.jsonwebtoken.io/), [jwt](https://jwt.io/)    
+[lowdb](https://github.com/typicode/lowdb) - JSON based DB storing to file system (perfect for configuration)    
 http://alternativeto.net/software/gitlab/    
 [Buildkite](https://buildkite.com/) - OSS alternative to Gitlab CI-runner    
 https://github.com/education/classroom-desktop    
