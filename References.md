@@ -171,6 +171,7 @@ JS Promises - [Bluebird](https://github.com/petkaantonov/bluebird)
 [State of Java Script survey](https://stateofjs.com/)    
 [npmtrends](http://www.npmtrends.com/) - package popularity comparator    
 [microservices](https://github.com/mfornos/awesome-microservices#nodejs) - microservices libraries for node js    
+[awesome nodejs libraries](https://github.com/sindresorhus/awesome-nodejs)    
 [ES6 modules](https://www.sitepoint.com/javascript-modules-bundling-transpiling/)    
 Babel - javascript compiler that turns the latest JS/ES code to earlier versions [website](https://babeljs.io/), [review](http://codemix.com/blog/why-babel-matters)    
 [feathers](https://feathersjs.com/) - open source REST and realtime API layer    
@@ -236,6 +237,7 @@ istanbul - code coverage tool [website](https://github.com/gotwarlost/istanbul),
 cucumber - BDD tool [website](https://cucumber.io/), [cucumber.js](https://github.com/cucumber/cucumber-js)    
 overview - [article](https://medium.com/london-nodejs/useful-tools-for-your-node-js-projects-20fd1f7c860a#.j2tlufc36)    
 [testling](https://github.com/substack/testling) - a TAP compliant headless JS unit tests    
+[ava](https://github.com/avajs/ava) - concurrent node.js test runner    
 Tests for web content layout in a browser. See [reftests](http://web-platform-tests.org/writing-tests/reftests.html), [web platform tests](http://web-platform-tests.org/) and [wptrunner](https://github.com/w3c/wptrunner)    
 [ESLint config generator](http://rapilabs.github.io/eslintrc-generator/)    
 flame graphs - [cpu](https://github.com/mrhooray/torch), [node.js](https://nodejs.org/en/blog/uncategorized/profiling-node-js/), [Brendon Gregg's repo](https://github.com/brendangregg/FlameGraph/), [node-stackvis](https://github.com/joyent/node-stackvis)    
