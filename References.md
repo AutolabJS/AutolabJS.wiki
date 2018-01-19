@@ -174,6 +174,7 @@ JS Promises - [Bluebird](https://github.com/petkaantonov/bluebird)
 [npmtrends](http://www.npmtrends.com/) - package popularity comparator    
 [microservices](https://github.com/mfornos/awesome-microservices#nodejs) - microservices libraries for node js    
 [awesome nodejs libraries](https://github.com/sindresorhus/awesome-nodejs)    
+[awesome serverless computing](https://github.com/anaibol/awesome-serverless)    
 [ES6 modules](https://www.sitepoint.com/javascript-modules-bundling-transpiling/)    
 Babel - javascript compiler that turns the latest JS/ES code to earlier versions [website](https://babeljs.io/), [review](http://codemix.com/blog/why-babel-matters)    
 [feathers](https://feathersjs.com/) - open source REST and realtime API layer    
