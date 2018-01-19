@@ -64,6 +64,7 @@ Show an architectural diagram with
 1. Thought Works [microservices page](https://martinfowler.com/microservices/) [paper](https://martinfowler.com/articles/microservices.html)
 1. See the collaborative workspaces as implemented in _Croquet_ and _Open Cobalt_.
 1. Remark!: A Secure Protocol for Remote Exams, Rosario Giustolisi
+1. [The Protection of Information in Computer Systems](http://web.mit.edu/Saltzer/www/publications/protection/)    
 1. See chapter on Coordination by Peter Denning and Thomas Malone which is part of the book "Interactive Computation", Dina Goldin (ed) et al., Springer, 2006.    
     They talk about action loops, CoS
 1. [seneca.js](http://senecajs.org/)
