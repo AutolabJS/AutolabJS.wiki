@@ -9,7 +9,7 @@ Adherence to the following coding standards would be good.
 Before each commit, a committer runs [ESLint](http://eslint.org/), [JSHint](http://jshint.com/docs/cli/) and [JSLint Errors](http://jslinterrors.com/) on the code-base and fixes all the error and warning messages. 
     1. Shell scripts : Shell script coding standard by [Kfir Lavi](http://www.kfirlavi.com/blog/2012/11/14/defensive-bash-programming/) and [Robert Muth](http://robertmuth.blogspot.in/2012/08/better-bash-scripting-in-15-minutes.html). Before each commit, a committer runs [shellcheck](https://www.shellcheck.net/) on the code-base and fixes all the error and warning messages.    
 1. All the new code commits shall have at least the unit tests. For JS, use [mochai](https://mochajs.org/) and [chai](http://chaijs.com/). For shell script, use [Bats](https://github.com/sstephenson/bats).    
-1. Creation and adherence to coding standard checklist. At the moment, we are following the [project checklist](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-170-software-studio-spring-2013/projects/MIT6_170S13_proj-chklst.pdf) from MIT course, [6.170 Software Studio](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-170-software-studio-spring-2013/index.htm)
+1. All the pull requests shall have their code quality checks are done on CodeClimate and any new issues for the PR should be fixed before the pull request is reviewed / merged.
 1. An issue reported should have a detailed bug report that can help replicate the problem.
 1. Make decisions on feature development based on usage data from existing installations and user base.
 1. Always maintain clean separation of coding, testing, integration, deployment and production stages. 
