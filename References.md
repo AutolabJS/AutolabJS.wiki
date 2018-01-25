@@ -77,7 +77,7 @@ https://randoop.github.io/randoop/
 http://www.evosuite.org/    
 [Stackoverflow comparison](http://stackoverflow.com/questions/2131935/automatic-generation-of-unit-tests-for-java)
    
-## Docker, Vagrant, Ansible ##
+## Docker, Vagrant, Ansible, Kubernetes ##
 https://docs.docker.com/engine/reference/commandline/    
 [Docker Remote API](https://docs.docker.com/engine/reference/api/docker_remote_api/) - helpful for lifecycle management of docker containers    
 Core OS - [wikipedia](https://en.wikipedia.org/wiki/Container_Linux_by_CoreOS), [website](https://coreos.com), [container linux](https://coreos.com/os/docs/latest), [rocket container engine](https://coreos.com/rkt), [etcd](https://coreos.com/etcd), [coreOS on vagrant](https://coreos.com/os/docs/latest/booting-on-vagrant.html), fleet process manager    
@@ -85,6 +85,8 @@ http://stackoverflow.com/questions/16647069/should-i-use-vagrant-or-docker-for-c
 https://www.vagrantup.com/docs/vagrantfile/ssh_settings.html    
 http://ermaker.github.io/blog/2015/11/18/change-insecure-key-to-my-own-key-on-vagrant.html    
 https://github.com/devert/vagrant-nodejs-app-starter    
+https://www.quora.com/What-are-the-specific-roles-of-Ansible-and-Kubernetes-and-their-differences    
+https://blog.kublr.com/approaches-to-configuration-management-chef-ansible-and-kubernetes-80e8d390c93    
 http://www.networkworld.com/article/2172097/virtualization/puppet-vs--chef-vs--ansible-vs--salt.html    
 https://www.stavros.io/posts/example-provisioning-and-deployment-ansible/    
 https://www.vagrantup.com/docs/provisioning/ansible.html    
