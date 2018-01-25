@@ -39,6 +39,9 @@ https://kubernetes.io
 https://dcos.io/    
 http://techgenix.com/kubernetes-alternatives/    
 https://github.com/hashicorp/nomad    
+https://stackoverflow.com/questions/29198840/marathon-vs-kubernetes-vs-docker-swarm-on-dc-os-with-docker-containers    
+https://www.reddit.com/r/devops/comments/6o4ryf/nomad_vs_kubernetes/    
+https://blog.kublr.com/choosing-the-right-containerization-and-cluster-management-tool-fdfcec5700df    
 Install Cloud9 locally - [1](https://ubuntuforums.org/showthread.php?t=1813076), [2](http://blog.viniciusprado.org/how-to-install-and-configure-cloud9-in-your-own-server/), [3](https://mastersymfony.com/devops/installing-cloud9-web-ide), [4](http://askubuntu.com/questions/179119/hosting-my-own-cloud-ide-like-cloud9)    
 https://wiki.eclipse.org/Orion    
 https://www.eclipse.org/che/    
