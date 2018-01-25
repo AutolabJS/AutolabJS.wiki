@@ -19,6 +19,7 @@
     + [Design Notes](https://github.com/AutolabJS/AutolabJS/wiki/Design-Notes)   
     + [Fancy Features](https://github.com/AutolabJS/AutolabJS/wiki/Fancy-Features)    
 + [Testing](https://github.com/AutolabJS/AutolabJS/wiki/Testing)
++ [Gitlab API](https://github.com/AutolabJS/AutolabJS/wiki/Gitlab-API-calls-using-POSTMAN)
 + [Refactoring Suggestions](https://github.com/AutolabJS/AutolabJS/wiki/Refactoring-Suggestions)    
 + [Project Report](https://github.com/AutolabJS/AutolabJS/wiki/Kashyap's-Report)
 
