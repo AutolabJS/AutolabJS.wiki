@@ -1,5 +1,3 @@
-**NOTE:** This page is a work in progress.
-
 ### Architectural Principles ###
 Architectural principles are listed here in the descending order of priority.
 
@@ -46,7 +44,7 @@ Follow object-oriented analysis and design. Make each service instance correspon
 ### Physical Architecture ###
 Show an architectural diagram with
 
-*. Match the architecture with domain metaphor    
+* match the architecture with domain metaphor    
     All components of physical architecture must be understood by a non-CS instructor.
 * microservices architecture with service discovery ideas from [seneca.js](http://senecajs.org/)
 * identity and distributed discovery using ideas from scaling websites, Internet, MIT Reed's paper
