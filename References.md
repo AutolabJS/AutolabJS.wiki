@@ -178,6 +178,7 @@ HTTP clients - [request](https://github.com/request/request), [request-promise](
 JS Promises - [Bluebird](https://github.com/petkaantonov/bluebird)    
 [Top Node Packages](https://colorlib.com/wp/npm-packages-node-js/)    
 [Most admired npm packages](https://www.npmjs.com/browse/star)    
+npm documentation - [commandline options](https://stackoverflow.com/questions/11580961/sending-command-line-arguments-to-npm-script), [tutorial](http://www.marcusoft.net/2015/08/npm-scripting-configs-and-arguments.html)    
 [State of Java Script survey](https://stateofjs.com/)    
 [npmtrends](http://www.npmtrends.com/) - package popularity comparator    
 [microservices](https://github.com/mfornos/awesome-microservices#nodejs) - microservices libraries for node js    
