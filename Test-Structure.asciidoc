@@ -1,0 +1,3 @@
+To explain the overall call graph of test scripts, the order of component startup and destruction in the testing structure.
+
+The overall explanation is to be followed a brief two line statement for each of the test files.
