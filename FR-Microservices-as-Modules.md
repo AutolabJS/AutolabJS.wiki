@@ -9,4 +9,7 @@ The library must be cleaning up after itself. At the moment, there is no such cl
 The launch script is responsible for reading configuration parameters from file system, creating proper configuration objects, importing the microservice library and then launching the service.  
 
 ---
+
 Certainly libraries such as **mocha** seemlessly work in both the library and the cli modes. We can learn much from their coding structure.
+
+The lessons learnt and applied in the context of autolabcli to create a 100% testable modules must be religiously applied for newly created modules as well.
