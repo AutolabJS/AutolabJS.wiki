@@ -6,6 +6,7 @@
 * [Hot Updates](https://github.com/AutolabJS/AutolabJS/wiki/FR-Hot-Updates)
 * [Logs and Metrics](https://github.com/AutolabJS/AutolabJS/wiki/FR-Logs-and-Metrics)
 * [Logs to User](https://github.com/AutolabJS/AutolabJS/wiki/FR-Logs-to-User)
+* [Microservices as Modules](https://github.com/AutolabJS/AutolabJS/wiki/FR-Microservices-as-Modules)
 * [Modular Execution Scripts](https://github.com/AutolabJS/AutolabJS/wiki/FR-Modular-Execution-Scripts)
 * [Processing of Evaluation Requests](https://github.com/AutolabJS/AutolabJS/wiki/FR-Processing-of-Evaluation-Requests)
 * [REST API](https://github.com/AutolabJS/AutolabJS/wiki/FR-REST-API)
