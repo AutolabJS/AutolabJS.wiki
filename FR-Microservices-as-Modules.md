@@ -5,8 +5,10 @@ The configurable library module can receive the configuration parameters for the
 
 The library must be cleaning up after itself. At the moment, there is no such clean up (mostly release of resources such as sockets) after the service exits.
 
+When library is being designed, we should give enough thought to make these modules work really well in serverless computing mode.
+
 #### Launch script
-The launch script is responsible for reading configuration parameters from file system, creating proper configuration objects, importing the microservice library and then launching the service.  
+The launch script is responsible for reading configuration parameters from file system, creating proper configuration objects, importing the microservice library and then launching the service. This launch script obviously is going to be a java script file. 
 
 ---
 
