@@ -1,5 +1,4 @@
-To explain the overall call graph of test scripts, the order of component startup and destruction in the testing structure.     
-All general testing conventions followed are specified [here](https://github.com/AutolabJS/autolabcli/wiki/Testing-in-JavaScript).      
+This page explains the overall test structure followed in AutolabJS project, i.e. the order of component startup and destruction in the testing structure. For general conventions on JavaScript testing, please see [Testing in Javascript](https://github.com/AutolabJS/autolabcli/wiki/Testing-in-JavaScript) series.      
 
 ## Unit Tests
 
@@ -12,16 +11,16 @@ The same convention has to be strictly followed.
       
 The below table highlights the main components and the path to their test files. All paths are relative to the main project directory.          
 
-| Filename | Unit Test File | 
-| :--------: | :--------------: |
-| [main_server/main_server.js](https://github.com/AutolabJS/AutolabJS/blob/dev/main_server/main_server.js) | [main_server/test/main_serverTest.js](https://github.com/AutolabJS/AutolabJS/blob/dev/main_server/test/main_serverTest.js) |
-| [main_server/admin.js](https://github.com/AutolabJS/AutolabJS/blob/dev/main_server/admin.js) | [main_server/test/adminTest.js](https://github.com/AutolabJS/AutolabJS/blob/dev/main_server/test/adminTest.js) |
-| [main_server/database.js](https://github.com/AutolabJS/AutolabJS/blob/dev/main_server/database.js) | [main_server/test/databaseTest.js](https://github.com/AutolabJS/AutolabJS/blob/dev/main_server/test/databaseTest.js) |
-| [load_balancer/load_balancer.js](https://github.com/AutolabJS/AutolabJS/blob/dev/load_balancer/load_balancer.js) | [load_balancer/test/load_balancerTest.js](https://github.com/AutolabJS/AutolabJS/blob/dev/load_balancer/test/load_balancerTest.js) |
-| [load_balancer/status.js](https://github.com/AutolabJS/AutolabJS/blob/dev/load_balancer/status.js) | [load_balancer/test/statusTest.js](https://github.com/AutolabJS/AutolabJS/blob/dev/load_balancer/test/statusTest.js) |
-| [execution_nodes/execute_node.js](https://github.com/AutolabJS/AutolabJS/blob/dev/execution_nodes/execute_node.js) | [execution_nodes/test/execute_nodeTest.js](https://github.com/AutolabJS/AutolabJS/blob/dev/execution_nodes/test/execute_nodeTest.js) |
-| [util/logger.js](https://github.com/AutolabJS/AutolabJS/blob/dev/util/logger.js) | [util/test/loggerTest.js](https://github.com/AutolabJS/AutolabJS/blob/dev/util/test/loggerTest.js) |
-| [util/environmentCheck.js](https://github.com/AutolabJS/AutolabJS/blob/dev/util/environmentCheck.js) | [util/test/environmentCheckTest.js](https://github.com/AutolabJS/AutolabJS/blob/dev/util/test/environmentCheckTest.js) |
+| Component Name | JS Filename | Unit Test File | 
+| :-------- |:-------- | :-------------- |
+| **Main Server (MS)** | [main_server/main_server.js](https://github.com/AutolabJS/AutolabJS/blob/dev/main_server/main_server.js) | [main_server/test/main_serverTest.js](https://github.com/AutolabJS/AutolabJS/blob/dev/main_server/test/main_serverTest.js) |
+| **MS**/admin module | [main_server/admin.js](https://github.com/AutolabJS/AutolabJS/blob/dev/main_server/admin.js) | [main_server/test/adminTest.js](https://github.com/AutolabJS/AutolabJS/blob/dev/main_server/test/adminTest.js) |
+| **MS**/DB module | [main_server/database.js](https://github.com/AutolabJS/AutolabJS/blob/dev/main_server/database.js) | [main_server/test/databaseTest.js](https://github.com/AutolabJS/AutolabJS/blob/dev/main_server/test/databaseTest.js) |
+| **Load Balancer (LB)** | [load_balancer/load_balancer.js](https://github.com/AutolabJS/AutolabJS/blob/dev/load_balancer/load_balancer.js) | [load_balancer/test/load_balancerTest.js](https://github.com/AutolabJS/AutolabJS/blob/dev/load_balancer/test/load_balancerTest.js) |
+| **LB**/status module | [load_balancer/status.js](https://github.com/AutolabJS/AutolabJS/blob/dev/load_balancer/status.js) | [load_balancer/test/statusTest.js](https://github.com/AutolabJS/AutolabJS/blob/dev/load_balancer/test/statusTest.js) |
+| **Execution Node (EN)** | [execution_nodes/execute_node.js](https://github.com/AutolabJS/AutolabJS/blob/dev/execution_nodes/execute_node.js) | [execution_nodes/test/execute_nodeTest.js](https://github.com/AutolabJS/AutolabJS/blob/dev/execution_nodes/test/execute_nodeTest.js) |
+| **util**/logger module | [util/logger.js](https://github.com/AutolabJS/AutolabJS/blob/dev/util/logger.js) | [util/test/loggerTest.js](https://github.com/AutolabJS/AutolabJS/blob/dev/util/test/loggerTest.js) |
+|  **util**/environmentCheck module | [util/environmentCheck.js](https://github.com/AutolabJS/AutolabJS/blob/dev/util/environmentCheck.js) | [util/test/environmentCheckTest.js](https://github.com/AutolabJS/AutolabJS/blob/dev/util/test/environmentCheckTest.js) |
 
 Every component subdirectory has a `test.sh` file, which can be customised to run any independent tests on the specific component.     
 
