@@ -1,5 +1,37 @@
 This page explains the overall test structure followed in AutolabJS project, i.e. the order of component startup and destruction in the testing structure. For general conventions on JavaScript testing, please see [Testing in Javascript](https://github.com/AutolabJS/autolabcli/wiki/Testing-in-JavaScript) series.      
 
+## Test Structure
+The test structure for AutolabJS is as follows:
+```
+  tests/
+    unit_tests/
+      data/
+      helper_scripts/  
+      ...test files
+
+    functional_tests/
+      data/
+      helper_scripts/ 
+      ...test files
+
+    deployment_tests/
+      data/
+      helper_scripts/
+      ...test files
+
+    test_modules/
+      data/
+      helper_scripts/ 
+      ...test files
+
+    ...Other files
+
+```     
+
+### Call graph
+(a Graphviz-based call graph with dot file embedded in the wiki page)
+
+
 ## Unit Tests
 
 The main file for running all unit test is located at [tests/unit_tests/test.sh](https://github.com/AutolabJS/AutolabJS/blob/dev/tests/unit_tests/test.sh).     
@@ -26,6 +58,10 @@ Every component subdirectory has a `test.sh` file, which can be customised to ru
 
 The current structure runs the code coverage on all unit test with the help of [nyc](https://www.npmjs.com/package/nyc) and [codecov](https://www.npmjs.com/package/codecov).     
 
+### Call graph
+(a Graphviz-based call graph with dot file embedded in the wiki page)
+
+
 ## Functional Tests
 
 The main file for running functional tests is located at [tests/functional_tests/autolab.sh](https://github.com/AutolabJS/AutolabJS/blob/dev/tests/functional_tests/autolab.sh).      
@@ -50,6 +86,9 @@ The [extract_run_test.sh](https://github.com/AutolabJS/AutolabJS/blob/dev/tests/
    For example, data for `scoreboard` tests is located in `data/scoreboard` directory.
 1. Similarly, if any helper scripts are needed for a test, they are located in a directory called `helper_scripts`.
 
+### Call graph
+(a Graphviz-based call graph with dot file embedded in the wiki page)
+
 
 ## Deployment Tests
 
@@ -57,45 +96,13 @@ The main file for running functional tests is located at [tests/deployment_tests
 The `extract_run.sh` will be appropriately rigged to aid in the structure for deployment tests.     
 All the remaining conventions followed in functional tests are also followed for deployment tests.
 
-## Refactoring functional tests
-
-1. A separate directory `test_modules` will include all the test files that are deemed necessary for multiple types for test. In this case, for functional and deployment tests. This directory will be located at `tests/test_modules`.
-The new structure would be as follows:
-```
-  tests/
-    functional_tests/
-      data/
-      helper_scripts/ 
-      ...test files
-
-    deployment_tests/
-      data/
-      helper_scripts/
-      ...test files
-
-    unit_tests/
-      data/
-      helper_scripts/  
-      ...test files
-
-    test_modules/
-      data/
-      helper_scripts/ 
-      ...test files
-
-    ...Other files
-
-```     
+### Call graph
+(a Graphviz-based call graph with dot file embedded in the wiki page)
 
 
-1. The `install.sh` script will handle all the installation on travis. This will not be run for the deployment tests.
+### Post-Install Checklist
 
-1. A package.json file if required will be present inside the subdirectories for different types of tests.
-
-<br>
-
-### The mapping for post install checklist
-
+The mapping for post install checklist
 1. `Test`: 
       1. Create a lab author account on Gitlab. 
       2. Create few student accounts on Gitlab. The student code used will be the ones from `unit tests` and `io 
@@ -150,6 +157,18 @@ The new structure would be as follows:
 
    `Checks completed`:
      - [x] Concurrent submission requests are handled by different execution nodes and evaluations are parallel. 
+
+
+
+## Refactoring functional tests
+
+1. A separate directory `test_modules` will include all the test files that are deemed necessary for multiple types for test. In this case, for functional and deployment tests. This directory will be located at `tests/test_modules`.
+
+1. The `install.sh` script will handle all the installation on travis. This will not be run for the deployment tests.
+
+1. A package.json file if required will be present inside the subdirectories for different types of tests.
+
+<br>
 
 To summarize the above tests, modules that need to be common for functional and deployment tests would be:
 1. unit_tests.bats
