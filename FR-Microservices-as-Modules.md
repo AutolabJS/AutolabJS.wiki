@@ -1,0 +1,12 @@
+At the moment, we are treating each microservice (Main Server, Load Balancer and Execution Node) as a standalone application. It might be advantageous to split the existing code base of each of these microservices into two parts.
+
+#### Configurable library module
+The configurable library module can receive the configuration parameters for the environment and complementary services. It does not depend on any hard coded environment parameters.
+
+The library must be cleaning up after itself. At the moment, there is no such clean up (mostly release of resources such as sockets) after the service exits.
+
+#### Launch script
+The launch script is responsible for reading configuration parameters from file system, creating proper configuration objects, importing the microservice library and then launching the service.  
+
+---
+Certainly libraries such as **mocha** seemlessly work in both the library and the cli modes. We can learn much from their coding structure.
