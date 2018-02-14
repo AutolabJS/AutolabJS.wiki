@@ -59,6 +59,7 @@ Show an architectural diagram with
 1. Vogels, W. (2009). "Eventually consistent". Communications of the ACM. 52: 40.
 1. Transactions in micro services - [discussion on y-combinator](https://news.ycombinator.com/item?id=7995130), [eventual consistency](https://programmaticponderings.com/2017/05/15/eventual-consistency-decoupling-microservices-with-spring-amqp-and-rabbitmq/), [stackoverflow](https://stackoverflow.com/questions/43212533/eventual-consistency-in-microservice-based-architecture-temporarily-limits-funct)    
 1. [Life beyond Distributed Transactions: an Apostate’s Opinion](http://www-db.cs.wisc.edu/cidr/cidr2007/papers/cidr07p15.pdf)
+1. [Twelve Factor Apps](https://12factor.net/)
 1. [TLS Seminar](https://tlseminar.github.io/) by Prof David Evans
 1. Distributed synchronization architecture implemented in [Open Cobalt](http://www.opencobalt.net/about/synchronization-architecture) and [Croquet](https://en.wikipedia.org/wiki/Croquet_Project)
 1. Croquet - A collaborative system architecture [paper](http://liacs.leidenuniv.nl/~verbeekfj/courses/hci/Croquet2003-paper.pdf)
