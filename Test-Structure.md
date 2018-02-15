@@ -418,7 +418,7 @@ test.sh (runs all the deployment tests)
 The post install checklist is taken as a list of actions that should be successful after a new installation of AutolabJS. This is hence treated as the list of deployment tests.
 
 The mapping for post install checklist
-1. `Test`: 
+1. `DemoLabCheck`: 
       1. Create a lab author account on Gitlab. 
       2. Create few student accounts on Gitlab. The student code used will be the ones from `unit tests` and `io 
          tests`.
@@ -429,44 +429,52 @@ The mapping for post install checklist
      - [x] Active demo lab setup on mainserver and on gitlab     
      - [x] Demo lab evaluation setup working for you and your students     
 
-1. `Test`: 
+1. `GitLabChecks`: 
       1. Unit tests for `gitlab.js`     
 
    `Checks completed`:
      - [x] Students able to register, sign-in, and commit to gitlab
 
-1. `Test`:
+1. `ScoreboardChecks`:
      1. Scoreboard tests similar to functional tests      
 
    `Checks completed`:
      - [x] Scoreboard updated accordingly, when submission requests are made
 
-1. `Test`:
+1. `ContainerCheck`:
      1. Check working status of all the docker containers using `$sudo docker ps -a` and existence of `autolab-restart.sh` at the right location.     
 
    `Checks completed`:
      - [x] Healthy status of all the separate components
 
-1. `Test`:
+1. `WebsiteCheck`:
      1. Running of website load tests     
 
    `Checks completed`:
      - [x] Website up and running as expected
      - [x] Execution nodes status verified
 
-1. `Test`:
+1. `GitLab_EN_CloningCheck`:
      1. Cloning a test repo from all the execution nodes      
 
    `Checks completed`:
      - [x] All execution nodes are configured with Gitlab
 
-1. `Test`:
+1. `ContainerLocaleCheck`:
      1. Run an evaluation with special characters in the submission      
 
    `Checks completed`:
      - [x] Docker containers are up with utf-8 locale and do not fail for the submission
 
-1. `Test`:
+1. `ConcurrentEvaluationsCheck`:
+     1. Submit concurrent evaluation requests to verify concurrency of execution. 
+     2. This would be done with the `execution_node.bats` test module.     
+
+   `Checks completed`:
+     - [x] Concurrent submission requests are handled by different execution nodes and evaluations are parallel. 
+
+
+1. `LoadCheck`:
      1. Submit concurrent evaluation requests to verify concurrency of execution. 
      2. This would be done with the `execution_node.bats` test module.     
 
