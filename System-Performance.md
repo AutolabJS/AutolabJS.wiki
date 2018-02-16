@@ -1,0 +1,29 @@
+The desirable performance plots are given below.
+
+1. System throughput for the following cases.
+    1. null case of (near zero execution time)
+    1. lab with one second execution time
+    1. lab with two second execution time
+    1. lab with ten second execution time
+
+    The labs are to be created in C, CPP, Java, Python with a simple sleep function call of specified duration. The throughput indicates the steady state number of jobs AutolabJS can execute with a given number of execution nodes. Ultimately, all of these plots must approximate to the equation:     
+    no of requests per second = (3 * number of execution nodes) / (4 * evaluation time per request)
+
+
+1. Component throughput of main server and load balancer for the following cases.
+    1. null case of (near zero execution time)
+
+
+1. System resource consumption for the following cases.
+    1. null case of (near zero execution time)
+    1. lab with one second execution time
+    1. lab with two second execution time
+    1. lab with ten second execution time
+
+    The labs are to be created in C, CPP, Java, Python with a simple sleep function call of specified duration. The resources to be tracked are: aggregate cpu load, and aggregate memory used. It is better to obtain the resource usage numbers at per container level.
+
+
+1. Live performance of the system.
+    1. For one sample DSA lab, collect the lab source code, estimated evaluation time, worst case evaluation time and all the student submissions.
+    1. Collect all the logs of the system.
+    Based on the logs, draw a plot with time on x-axis and three parameters on y-axis: available number of execution nodes, evaluation time quantiles, latest evaluation time (for the last n evaluations where n is equal to the number of execution nodes), queuing time quantiles, latest queuing time (for the last 6 user requests)
