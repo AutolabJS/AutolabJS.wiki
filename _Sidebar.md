@@ -14,6 +14,7 @@
 + [Branch History](https://github.com/AutolabJS/AutolabJS/wiki/Branch-History)  
 + [Architecture](https://github.com/AutolabJS/AutolabJS/wiki/Application-Architecture)   
     + [Proposed Architecture](https://github.com/AutolabJS/AutolabJS/wiki/Proposed-Architecture)    
++ [System Performance](https://github.com/AutolabJS/AutolabJS/wiki/System-Performance)
 + [Feature Requests](https://github.com/AutolabJS/AutolabJS/wiki/Feature-Requests)    
     + [FR Notes](https://github.com/AutolabJS/AutolabJS/wiki/FR-Notes)
     + [Design Notes](https://github.com/AutolabJS/AutolabJS/wiki/Design-Notes)   
