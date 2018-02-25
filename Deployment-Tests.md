@@ -49,16 +49,8 @@ The `~/AutolabJS` directory contains a git repository and `~/autolabjs-install` 
        `crontab -e`
     1. Enter a job in the file to run the restart script every minute.    
        `   * * * * *	bash /root/autolab-restart.sh`
-1. In case of installation failure due to incorrect configuration, please see the [FAQ](https://github.com/AutolabJS/AutolabJS/wiki/v0.3.0-Administrator-FAQs) page to see if you can resolve the error. If not, you can run the following commands to uninstall AutolabJS.    
-    1. The uninstall command is:    
-      `sudo ansible-playbook -i inventory uninstall.yml`    
-   The username and the password to be provided are the credentials of root user  (or sudoer) of the machine.
-
-    1. Remove the autolab installation directory completely.    
-       `cd  #go to home directory`    
-       `rm -rf /opt/autolabjs`    
-    1. Repeat the installation steps-(10) to (15) given above to install AutolabJS again.
-
-1. Installation creates containers for main server, load balancer, execution node, data base and Gitlab. For further information on managing these containers see [container maintenance](https://github.com/AutolabJS/AutolabJS/wiki/v0.3.0-Container-Maintenance) page.
-
-
+1.Run the deployment tests.    
+    ```
+    > cd ~/autolabjs-install/tests/deployment_tests
+    > bash test.sh
+    ```
