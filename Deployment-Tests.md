@@ -1,6 +1,6 @@
 The saved image contains pre-installed docker images, and AutolabJS repository.
 
-`~/AutolabJS` contains a git repository and `~/autolabjs-install` contains the source code the will be used for installation.
+`~/AutolabJS` contains a git repository and `~/autolabjs-install` is a temporary directory that will be used for installation.
 
 Copy a commit of the repository to `autolabjs-install`.
 ```shell
@@ -15,18 +15,12 @@ Copy a commit of the repository to `autolabjs-install`.
 1. Specify the installation directory by changing the `INSTALL_DIR` variable in `setup.conf` file. If unchanged, the installation defaults to `/opt/autolabjs` directory.
 1. Copy AutolabJS codebase to installation base directory.    
     ```shell
-    > cd autolabjs-install/
+    > cd autolabjs-install/deploy
     > bash copy.sh 
     ```
 1. All the further steps in the installation procedure need to be executed from the installation directory. Go to installation directory.    
     `cd /opt/autolabjs`
-1. AutolabJS uses docker containers for implementing microservices. Docker containers are bulky and require significant download time. This step helps you download the docker container images.    
-  `cd ../docker-images`    
-  `bash docker-pull.sh`    
-    The script should download three docker containers. If the download of container images fails due to network issues, you can re-run the `bash docker-pull.sh` command repeatedly until all the three container images are downloaded.
-1. Build the docker containers of AutolabJS components by installing the required dependencies on the containers downloaded in the previous step.    
-  `bash docker_build.sh`      
-    The image building step can fail due to network errors. You can run the `bash docker_build.sh` as many times as you need until all the required docker images have been built. You can check the successful completion of this step by running the following command and checking the expected output.    
+1. Check for the existence of docker images of AutolabJS components.    
   `sudo docker images`    
     The expected output is as follows.
     ```
@@ -37,6 +31,7 @@ Copy a commit of the repository to `autolabjs-install`.
     gitlab/gitlab-ce    ce:10.1.4-ce.0      ...
     mysql               latest              ...
     ```
+    If the images do not exist, please follow the steps-7 and 8 of [installation](https://github.com/AutolabJS/AutolabJS/wiki/v0.3.0-Deployment-on-Single-Machine) to import and build the necessary docker images.
 1. Go to `deploy/` directory.    
   `cd ../deploy`
 1. Configure the autolab components by editing the configuration files in `configs/<component>`. Note that you need to use domain names for IP address of the machines wherever required. In case a domain name is not allocated to the machine, you can use the private IP address for installation. Unless you have special requirements, you can use the default host(name) and port numbers.    
