@@ -39,17 +39,8 @@ The `~/AutolabJS` directory contains a git repository and `~/autolabjs-install` 
 1. Run the ansible-playbook:    
    `sudo ansible-playbook -i inventory playbook-single.yml`    
    The password to be provided is that of root user  (or sudoer) of the machine.
-1. Ansible installs all the components of Autolab. If the previous step executes successfully, the **installation is complete**.
-1. Add cron job to restart the autolab components automatically.
-    1. Login as root    
-       `sudo su`
-    1. Copy restart script to root account    
-       `cp deploy/autolab-restart.sh /root/`
-    1. Open crontab editor as root user    
-       `crontab -e`
-    1. Enter a job in the file to run the restart script every minute.    
-       `   * * * * *	bash /root/autolab-restart.sh`
-1.Run the deployment tests.    
+1. Ansible installs all the components of Autolab. If the previous step executes successfully, the **installation is complete**.     
+1. Run the deployment tests.    
     ```
     > cd ~/autolabjs-install/tests/deployment_tests
     > bash test.sh
