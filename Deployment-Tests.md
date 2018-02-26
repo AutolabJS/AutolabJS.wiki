@@ -9,7 +9,7 @@ The `~/AutolabJS` directory contains a git repository and `~/autolabjs-install` 
     ```
 1. Copy AutolabJS codebase to installation base directory.    
     ```shell
-    > cd autolabjs-install/deploy
+    > cd ../autolabjs-install/deploy
     > bash copy.sh 
     ```
 1. Check for the existence of docker images of AutolabJS components.    
