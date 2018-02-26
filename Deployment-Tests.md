@@ -39,7 +39,7 @@ The `~/AutolabJS` directory contains a git repository and `~/autolabjs-install` 
 1. Run the ansible-playbook:    
    `sudo ansible-playbook -i inventory playbook-single.yml`    
    The password to be provided is that of root user  (or sudoer) of the machine.
-1. Ansible installs all the components of Autolab. If the previous step executes successfully, the **installation is complete**.     
+1. Ansible installs all the components of Autolab. If the previous step executes successfully, the **installation is complete**.
 1. Run the deployment tests.    
     ```
     > cd ~/autolabjs-install/tests/deployment_tests
