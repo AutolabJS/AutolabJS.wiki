@@ -34,6 +34,7 @@ The `~/AutolabJS` directory contains a git repository and `~/autolabjs-install` 
 
     <Machine_IP> ansible_connection=local ansible_python_interpreter=/usr/bin/python2 gitlab_password=<gitlab_password>
     ``` 
+1. Change the gitlab IP in `deploy/configs/gitlab/gitlab.json` to the <machine_IP> given in the previous step.
 1. Execute the AutolabJS setup script to install node packages and create SSL certificates.    
  `bash setup.sh`
 1. Run the ansible-playbook:    
