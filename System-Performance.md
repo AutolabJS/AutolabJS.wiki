@@ -27,3 +27,8 @@ The desirable performance plots are given below.
     1. For one sample DSA lab, collect the lab source code, estimated evaluation time, worst case evaluation time and all the student submissions.
     1. Collect all the logs of the system.
     Based on the logs, draw a plot with time on x-axis and three parameters on y-axis: available number of execution nodes, evaluation time quantiles, latest evaluation time (for the last n evaluations where n is equal to the number of execution nodes), queuing time quantiles, latest queuing time (for the last 6 user requests)
+
+1. Peak performance of the system
+    1. For one sample DSA lab, create one sample student submission and measure the evaluation time in seconds. Let us call this time, (T).
+    1. Every 'T' seconds, submit 'k' evaluation requests to autolab setup where 'k' is equal to the number of execution nodes. Repeat the procedure for 100 iterations.
+    1. Measure the following metrics: job queue length, number of failed evaluations, percentage quantiles of evaluation time.
