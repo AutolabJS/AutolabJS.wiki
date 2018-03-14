@@ -1,3 +1,7 @@
+**NOTE:** This page explains the deployment tests of AutolabJS for developers who should have all the dependencies and docker images preinstalled.
+
+---
+
 The `~/AutolabJS` directory contains a git repository and `~/autolabjs-install` is a temporary directory that will be used for installation.
 
 1. Copy a commit of the repository to `autolabjs-install`.
