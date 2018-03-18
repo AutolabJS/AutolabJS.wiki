@@ -32,7 +32,7 @@ The same convention has to be strictly followed.
    test should be done in the `case "UNIT"` before calling 
    > mocha -u bdd -R spec ./test/     
 
-   Remember, if the setup changes anything, the same must be reversed back in the teardwon section, i.e. after 
+   Remember, if the setup changes anything, the same must be reversed back in the teardown section, i.e. after 
    calling the mocha script.         
 1. Finally, in the `package.json` file for `xyz.js`, which will be included in the `abc/` directory will have a 
    `test` object in the `scripts` section. The file should contain the following lines:
@@ -76,6 +76,10 @@ The below table highlights the main components and the path to their test files.
 | **Execution Node (EN)** | [execution_nodes/execute_node.js](https://github.com/AutolabJS/AutolabJS/blob/dev/execution_nodes/execute_node.js) | [execution_nodes/test/execute_nodeTest.js](https://github.com/AutolabJS/AutolabJS/blob/dev/execution_nodes/test/execute_nodeTest.js) |
 | **util**/logger module | [util/logger.js](https://github.com/AutolabJS/AutolabJS/blob/dev/util/logger.js) | [util/test/loggerTest.js](https://github.com/AutolabJS/AutolabJS/blob/dev/util/test/loggerTest.js) |
 |  **util**/environmentCheck module | [util/environmentCheck.js](https://github.com/AutolabJS/AutolabJS/blob/dev/util/environmentCheck.js) | [util/test/environmentCheckTest.js](https://github.com/AutolabJS/AutolabJS/blob/dev/util/test/environmentCheckTest.js) |
+
+
+All these tests can be run using the below command from the AutolabJS home directory.
+   > TEST_TYPE="unit_tests" bash tests/test_runner.sh
 
 ### Call graph
 
