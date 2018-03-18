@@ -21,7 +21,10 @@
     + [Fancy Features](https://github.com/AutolabJS/AutolabJS/wiki/Fancy-Features)    
 + Testing AutolabJS
     + [Test Structure](https://github.com/AutolabJS/AutolabJS/wiki/Test-Structure)
+    + [Unit Tests](https://github.com/AutolabJS/AutolabJS/wiki/Unit-Tests)
+    + [Functional Tests](https://github.com/AutolabJS/AutolabJS/wiki/Functional-Tests)
     + [Deployment Tests](https://github.com/AutolabJS/AutolabJS/wiki/Deployment-Tests)
+    + [Running Deployment Tests](https://github.com/AutolabJS/AutolabJS/wiki/Running-Deployment-Tests)
     + [Testing Tutorials](https://github.com/AutolabJS/autolabcli/wiki/Testing-in-JavaScript)
 + [Gitlab API](https://github.com/AutolabJS/AutolabJS/wiki/Gitlab-API-calls-using-POSTMAN)
 + [Refactoring Suggestions](https://github.com/AutolabJS/AutolabJS/wiki/Refactoring-Suggestions)    
