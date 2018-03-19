@@ -15,14 +15,11 @@ The [extract_run_test.sh](https://github.com/AutolabJS/AutolabJS/blob/dev/tests/
    Hence, the temporary directory for `scoreboard` tests is `/tmp/scoreboard`.
 1. The setup of a test copies the necessary files to/from the required location, and creates the necessary temporary directory for the tests.
 1. The teardown of a test reverses any change made during the test and deletes the temporary directory for the tests.
-1. The submissions are created using the [submit.js](https://github.com/AutolabJS/AutolabJS/blob/dev/tests/test_modules/submit.js)
-   script, which sends an evaluation request to the AutolabJS server.
-1. The submission requests, which include the student solutions and the lab author solution is copied to the temporary 
-   test directory from the directory [docs/examples](https://github.com/AutolabJS/AutolabJS/blob/dev/docs/examples). 
-   Here, either of `unit_tests` or`io_tests` are copied during the setup phase of a test.
+1. The evaluation requests are sent to AutolabJS server using the [submit.js] (https://github.com/AutolabJS/AutolabJS/blob/dev/tests/test_modules/submit.js) script.
+1. The submission requests, which include the student solutions and the lab author solution is copied to the temporary test directory from the directory [docs/examples](https://github.com/AutolabJS/AutolabJS/blob/dev/docs/examples). Here, either of `unit_tests` or`io_tests` are copied during the setup phase of a test.
 1. All additional data required for the tests are located in a subdirectory named `data`. 
    For example, data for `scoreboard` tests is located in `tests/functional_tests/data/scoreboard` directory.
-1. Similarly, if any helper scripts are needed for a test, they are located in a directory called `helper_scripts`.
+1. Similarly, if any helper scripts are needed for a test, they are located in a directory called `helper_scripts`.    
    For example, helper scripts for `scoreboard` tests is located in `tests/functional_tests/helper_scripts/scoreboard` directory.
 
 ### Writing a new functional test
