@@ -22,7 +22,7 @@ The [extract_run_test.sh](https://github.com/AutolabJS/AutolabJS/blob/dev/tests/
 1. Similarly, if any helper scripts are needed for a test, they are located in a directory called `helper_scripts`.    
    For example, helper scripts for `scoreboard` tests is located in `tests/functional_tests/helper_scripts/scoreboard` directory.
 
-### Writing a new functional test
+### Writing a New Functional Test
 
 1. Firstly, follow all the conventions above.
 1. If you have a bats test file, follow this step. In case you only have a shell script as a test file go to step 6. To start with, say you have a file named `abc.bats`, which has the tests for verifying `abc` functionality.
@@ -40,13 +40,13 @@ The [extract_run_test.sh](https://github.com/AutolabJS/AutolabJS/blob/dev/tests/
    and shell script file, along with the directory names for the data and helper_scripts should be same.
 1. The test_runner `test.sh`  at `tests/functional_tests/test.sh` will automatically discover this file and run the test.
  
-### Running Functional tests    
+### Running Functional Tests    
 Functional tests can be run by a single script located at `tests/functional_tests/test.sh`.The functional tests can also be run using the below command from the AutolabJS home directory.    
 ```shell
 > TEST_TYPE="functional_tests" bash tests/test_runner.sh     
 ```
 
-### Call graph of Functional Tests
+### Call Graph of Functional Tests
 The detailed call graph for functional tests is shown below.
  All filenames and paths are with respect to the `tests/` directory.
 
