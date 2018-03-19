@@ -53,20 +53,29 @@ The detailed call graph for functional tests is shown below.
 
 ```
 functional_tests/test.sh (runs all the functional tests)
+  | creates 
+  |-------> process_pid.txt (stores the process pids of MS, LB and EN components)
   | uses
   |-------> functional_tests/env.conf
-  | creates 
-  |-------> process_pid.txt (deleted after the test completes)
   | runs
   |-------> functional_tests/setup.sh
   |         | runs
   |         |-------> test_modules/init.sh
   |         |         | uses
   |         |         |-------> test_modules/package.json
+  |
+  |-------> {launches MS, LB and EN components and preserves their process IDs in process_pid.txt}
+  | runs
+  |-------> {discovers tests in functional_tests/shell/ directory and runs them}
   | runs
   |-------> functional_tests/teardown.sh
   |         | deletes 
   |         |-------> process_pid.txt 
+```
+
+The tests discovered by `functional_tests/test.sh` shell script are as follows.
+```
+functional_tests/test.sh (runs all the functional tests)
   | runs
   |-------> functional_tests/shell/website_load.sh
   |         | runs
@@ -182,9 +191,5 @@ functional_tests/test.sh (runs all the functional tests)
   |-------> functional_tests/shell/socket_events.sh
   |         | runs
   |         |-------> functional_tests/bats/socket_events.bats
-  |
-  | runs
-  |-------> test.js
-  |
 ```
 
