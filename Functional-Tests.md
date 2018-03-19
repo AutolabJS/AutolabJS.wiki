@@ -5,15 +5,15 @@ Functional testing is primarily used to verify that a piece of software is provi
 The main file for running functional tests is located at [tests/functional_tests/test.sh](https://github.com/AutolabJS/AutolabJS/blob/dev/tests/functional_tests/test.sh).      
 The [extract_run_test.sh](https://github.com/AutolabJS/AutolabJS/blob/dev/tests/extract_run_test.sh) is rigged to emulate the behavior of Gitlab clone and evaluates the submission.
 
-**Conventions**:
+### Conventions for Writing Functional Tests
+
 1. The functional tests use [BATS](https://www.npmjs.com/package/bats) testing module and shell scripts.
 1. Every test category has its own `.bats` file. For example: [scoreboard.bats](https://github.com/AutolabJS/AutolabJS/blob/dev/tests/test_modules/bats/scoreboard.bats).
 1. All the tests are run in the `/tmp` directory.
 1. A subdirectory is created for each subsection of tests in the `/tmp` directory.     
    For example: for running functional tests for `scoreboard`, we create a directory named `scoreboard`.      
    Hence, the temporary directory for `scoreboard` tests is `/tmp/scoreboard`.
-1. The setup of a test copies the necessary files to/from the required location, and creates the necessary temporary 
-   directory for the tests.
+1. The setup of a test copies the necessary files to/from the required location, and creates the necessary temporary directory for the tests.
 1. The teardown of a test reverses any change made during the test and deletes the temporary directory for the tests.
 1. The submissions are created using the [submit.js](https://github.com/AutolabJS/AutolabJS/blob/dev/tests/test_modules/submit.js)
    script, which sends an evaluation request to the AutolabJS server.
@@ -25,29 +25,30 @@ The [extract_run_test.sh](https://github.com/AutolabJS/AutolabJS/blob/dev/tests/
 1. Similarly, if any helper scripts are needed for a test, they are located in a directory called `helper_scripts`.
    For example, helper scripts for `scoreboard` tests is located in `tests/functional_tests/helper_scripts/scoreboard` directory.
 
-**Writing a new functional test**
+### Writing a new functional test
+
 1. Firstly, follow all the conventions above.
-1. If you have a bats test file, follow this step. In case you only have a shell script as a test file go to step  
-   6. To start with, say you have a file named `abc.bats`, which has the tests for of `abc` functionality.
+1. If you have a bats test file, follow this step. In case you only have a shell script as a test file go to step 6. To start with, say you have a file named `abc.bats`, which has the tests for verifying `abc` functionality.
 1. We put this file in the directory, `tests/functional_tests/bats/` directory. Hence we now have a file at
    `tests/functional_tests/bats/abc.bats`.
 1. Write a shell script that calls this bats file. All the setup before running the bats tests should be done in 
    this shell script before running the bats test. Remember, if the setup changes anything, the same must be 
    reversed back in the teardown section, i.e. after calling the bats script.
 1. To call the bats script, use the following command:
-   > $BATS abc.bats          
-
+    ```
+   > $BATS abc.bats
+    ```          
    Here, $BATS is already declared as an environment variable. 
 1. Place this shell script in the shell directory, with the name `abc.sh`. Remember, the filename for bats file 
    and shell script file, along with the directory names for the data and helper_scripts should be same.
 1. The test_runner `test.sh`  at `tests/functional_tests/test.sh` will automatically discover this file and run the test.
  
-**Running Functional tests**:
+### Running Functional tests    
 1. Functional tests can be run by a single script located at `tests/functional_tests/test.sh`.
    It can also be run using the below command from the AutolabJS home directory.
    > TEST_TYPE="functional_tests" bash tests/test_runner.sh     
 
-### Call graph
+### Call graph of Functional Tests
 The detailed call graph for functional tests is shown below.
  All filenames and paths are with respect to the `tests/` directory.
 
