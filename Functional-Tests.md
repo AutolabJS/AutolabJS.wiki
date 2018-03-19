@@ -119,8 +119,6 @@ functional_tests/test.sh (runs all the functional tests)
   |         | runs
   |         |-------> helper_scripts/scoreboard/scoreboard_test_setup.sh
   |         | runs
-  |         |-------> helper_scripts/scoreboard/scoreboard_test_teardown.sh
-  |         | runs
   |         |-------> test_modules/bats/scoreboard.bats
   |         |         | uses
   |         |         |-------> test_modules/data/scoreboard/15charID.json
@@ -140,6 +138,8 @@ functional_tests/test.sh (runs all the functional tests)
   |         |         |-------> test_modules/data/scoreboard/labs.json
   |         |         | uses
   |         |         |-------> test_modules/data/scoreboard/savecode.sh
+  |         | runs
+  |         |-------> helper_scripts/scoreboard/scoreboard_test_teardown.sh
   |
   | runs
   |-------> functional_tests/shell/missing_files.sh
