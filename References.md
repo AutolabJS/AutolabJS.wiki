@@ -181,7 +181,9 @@ JS Promises - [Bluebird](https://github.com/petkaantonov/bluebird)
 npm documentation - [commandline options](https://stackoverflow.com/questions/11580961/sending-command-line-arguments-to-npm-script), [tutorial](http://www.marcusoft.net/2015/08/npm-scripting-configs-and-arguments.html)    
 [State of Java Script survey](https://stateofjs.com/)    
 [npmtrends](http://www.npmtrends.com/) - package popularity comparator    
+[validator](https://github.com/chriso/validator.js) - string validation package    
 [ipaddr](https://www.npmjs.com/package/ipaddr.js/) - IP address manipulation and validation package    
+[tldjs](https://github.com/oncletom/tld.js) - DNS name validation and manipulation    
 [microservices](https://github.com/mfornos/awesome-microservices#nodejs) - microservices libraries for node js    
 [awesome nodejs libraries](https://github.com/sindresorhus/awesome-nodejs)    
 [awesome serverless computing](https://github.com/anaibol/awesome-serverless)    
