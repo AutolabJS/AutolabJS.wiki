@@ -5,6 +5,29 @@ Functional testing is primarily used to verify that a piece of software is provi
 The main file for running functional tests is located at [tests/functional_tests/test.sh](https://github.com/AutolabJS/AutolabJS/blob/dev/tests/functional_tests/test.sh).      
 The [extract_run_test.sh](https://github.com/AutolabJS/AutolabJS/blob/dev/tests/extract_run_test.sh) is rigged to emulate the behavior of Gitlab clone and evaluates the submission.
 
+The structure for functional tests is shown below:
+```
+  tests/
+
+    functional_tests/
+      data/
+      helper_scripts/
+      shell/
+      bats/
+      env.conf
+      test.sh
+      ...other files
+
+    test_modules/
+      data/
+      helper_scripts/
+      bats/ 
+      ...test files
+
+```
+
+The files in test_modules are common to both deployment and functional tests. The same conventions and directory structure is to be used in both the directories.
+
 ### Conventions for Writing Functional Tests
 
 1. The functional tests use [BATS](https://www.npmjs.com/package/bats) testing module and shell scripts.
@@ -39,11 +62,50 @@ The [extract_run_test.sh](https://github.com/AutolabJS/AutolabJS/blob/dev/tests/
    Here, $BATS is already declared as an environment variable. 
 1. Place this shell script in the shell directory, with the name `abc.sh`. Remember, the filename for bats file 
    and shell script file, along with the directory names for the data and helper_scripts should be same. 
-    Hence we now have a file at `tests/functional_tests/shell/abc.sh`.
-1. The test_runner `test.sh`  at `tests/functional_tests/test.sh` will automatically discover this file and run the test.
- 
+   Hence we now have a file at `tests/functional_tests/shell/abc.sh`.
+1. The test_runner `test.sh`  at `tests/functional_tests/test.sh` will automatically discover this file and run the  
+   test.     
+
+
+The following diagram summarizes the above explanation, regarding the placement of files and also gives an existing example for the same.
+
+```
+functional_tests
+|
+|--------> bats
+|          |--------> abc.bats
+|--------> shell
+|          |--------> abc.sh
+|--------> data
+|          |--------> abc
+|          |           |--------> {data files for tests for abc module}
+|--------> helper_scripts
+|          |--------> abc
+|          |           |--------> abc_setup.sh
+|          |           |--------> abc_teardown.sh
+|          |           |--------> {other helper_scripts for tests for abc module}
+```
+
+
+An example of this structure is: scoreboard tests.
+
+Shell File -> [tests/functional_tests/shell/scoreboard.sh](https://github.com/AutolabJS/AutolabJS/blob/dev/tests/functional_tests/shell/scoreboard.sh)     
+
+Bats File -> [tests/test_modules/bats/scoreboard.bats](https://github.com/AutolabJS/AutolabJS/blob/dev/tests/test_modules/bats/scoreboard.bats)     
+
+Setup -> [tests/test_modules/helper_scripts/scoreboard/scoreboard_test_setup.sh](https://github.com/AutolabJS/AutolabJS/blob/dev/tests/test_modules/helper_scripts/scoreboard/scoreboard_test_setup.sh)     
+
+Teardown -> [tests/test_modules/helper_scripts/scoreboard/scoreboard_test_teardown.sh](https://github.com/AutolabJS/AutolabJS/blob/dev/tests/test_modules/helper_scripts/scoreboard/scoreboard_test_teardown.sh)     
+
+Helper Scripts Directory -> [tests/test_modules/helper_scripts/scoreboard](https://github.com/AutolabJS/AutolabJS/blob/dev/tests/test_modules/helper_scripts/scoreboard)     
+
+Data Directory -> [tests/test_modules/data/scoreboard](https://github.com/AutolabJS/AutolabJS/blob/dev/tests/test_modules/data/scoreboard)      
+
+
+Note: Since we have scoreboard tests to be used both for functional and deployment tests, we have used files from 
+test_modules directory.
 ### Running Functional Tests    
-Functional tests can be run by a single script located at `tests/functional_tests/test.sh`.The functional tests can also be run using the below command from the AutolabJS home directory.    
+Functional tests can be run by a single script located at `tests/functional_tests/test.sh`. The functional tests can also be run using the below command from the AutolabJS home directory.    
 ```shell
 > TEST_TYPE="functional_tests" bash tests/test_runner.sh     
 ```
@@ -51,7 +113,7 @@ Functional tests can be run by a single script located at `tests/functional_test
 ### Call Graph of Functional Tests
 The detailed call graph for functional tests is shown below.
  All filenames and paths are with respect to the `tests/` directory.
-
+ All the necessary directory setup and dependencies are installed by [install.sh](https://github.com/AutolabJS/AutolabJS/blob/dev/tests/install.sh). 
 ```
 functional_tests/test.sh (runs all the functional tests)
   | creates 
@@ -60,10 +122,6 @@ functional_tests/test.sh (runs all the functional tests)
   |-------> functional_tests/env.conf
   | runs
   |-------> functional_tests/helper_scripts/setup.sh
-  |         | runs
-  |         |-------> test_modules/init.sh {installs the necessary dependencies in test_modules directory}
-  |         |         | uses
-  |         |         |-------> test_modules/package.json
   |
   |-------> {launches MS, LB and EN components and preserves their process IDs in process_pid.txt}
   | runs
