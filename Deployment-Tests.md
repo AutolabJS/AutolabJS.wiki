@@ -4,6 +4,27 @@ Deployment tests verify that once the software is installed, it is ready for use
  
 The main file for running functional tests is located at [tests/deployment_tests/test.sh](https://github.com/AutolabJS/AutolabJS/blob/dev/tests/deployment_tests/test.sh).           
 
+```
+  tests/
+
+    deployment_tests/
+      data/
+      helper_scripts/
+      shell/
+      bats/
+      test/
+      env.conf
+      test.sh
+      ...other files
+
+    test_modules/
+      data/
+      helper_scripts/
+      bats/ 
+      ...test files
+```     
+The files in test_modules are common to both deployment and functional tests. The same conventions and directory structure is to be used in both the directories.
+
 **Conventions**:
 1. The deployment tests use [BATS](https://www.npmjs.com/package/bats) testing module and shell scripts and can also use mocha chai sinon testing as well.
 1. Every test category may or may not have its own `.bats` file. For example: [docker_locale.bats](https://github.com/AutolabJS/AutolabJS/blob/dev/tests/deployment_tests/bats/docker_locale.bats).
@@ -47,6 +68,41 @@ The main file for running functional tests is located at [tests/deployment_tests
    Hence we now have a file at `tests/functional_tests/shell/abc.sh`.
 1. The test_runner `test.sh` at `tests/deployment_tests/test.sh` will automatically discover this file and run the test.
  
+
+The following diagram summarizes the above explanation, regarding the placement of files and also gives an existing example for the same.
+
+```
+deployment_tests
+|
+|--------> bats
+|          |--------> abc.bats
+|--------> shell
+|          |--------> abc.sh
+|--------> data
+|          |--------> abc
+|          |           |--------> {data files for tests for abc module}
+|--------> helper_scripts
+|          |--------> abc
+|          |           |--------> abc_setup.sh
+|          |           |--------> abc_teardown.sh
+|          |           |--------> {other helper_scripts for tests for abc module}
+```
+
+
+An example of this structure is: docker locale tests.
+
+Shell File -> [tests/deployment_tests/shell/docker_locale.sh](https://github.com/AutolabJS/AutolabJS/blob/dev/tests/deployment_tests/shell/docker_locale.sh)     
+
+Bats File -> [tests/deployment_tests/bats/docker_locale.bats](https://github.com/AutolabJS/AutolabJS/blob/dev/tests/deployment_tests/bats/docker_locale.bats)     
+
+Setup -> [tests/deployment_tests/helper_scripts/docker_locale/docker_locale_setup.sh](https://github.com/AutolabJS/AutolabJS/blob/dev/tests/deployment_tests/helper_scripts/docker_locale/docker_locale_setup.sh)     
+
+Teardown -> [tests/deployment_tests/helper_scripts/docker_locale/docker_locale_teardown.sh](https://github.com/AutolabJS/AutolabJS/blob/dev/tests/deployment_tests/helper_scripts/docker_locale/docker_locale_teardown.sh)     
+
+Helper Scripts Directory -> [tests/deployment_tests/helper_scripts/docker_locale](https://github.com/AutolabJS/AutolabJS/blob/dev/tests/deployment_tests/helper_scripts/docker_locale)     
+
+Data Directory -> [tests/deployment_tests/data/docker_locale](https://github.com/AutolabJS/AutolabJS/blob/dev/tests/deployment_tests/data/docker_locale)      
+
 
 **Running deployment tests**:
 1. Deployment tests can be run by a single script located at `tests/deployment_tests/test.sh`.   
