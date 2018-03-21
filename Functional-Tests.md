@@ -13,8 +13,8 @@ The [extract_run_test.sh](https://github.com/AutolabJS/AutolabJS/blob/dev/tests/
 1. A subdirectory is created for each subsection of tests in the `/tmp` directory.     
    For example: for running functional tests for `scoreboard`, we create a directory named `scoreboard`.      
    Hence, the temporary directory for `scoreboard` tests is `/tmp/scoreboard`.
-1. The setup of a test copies the necessary files to/from the required location, and creates the necessary temporary directory for the tests.
-1. The teardown of a test reverses any change made during the test and deletes the temporary directory for the tests.
+1. The setup of a test copies the necessary files to/from the required location, and creates the necessary temporary directory for the tests. For example: [scoreboard tests setup](https://github.com/AutolabJS/AutolabJS/blob/dev/tests/test_modules/helper_scripts/scoreboard/scoreboard_test_setup.sh)
+1. The teardown of a test reverses any change made during the test and deletes the temporary directory for the tests. For example: [scoreboard tests teardown](https://github.com/AutolabJS/AutolabJS/blob/dev/tests/test_modules/helper_scripts/scoreboard/scoreboard_test_teardown.sh)
 1. The evaluation requests are sent to AutolabJS server using the [submit.js](https://github.com/AutolabJS/AutolabJS/blob/dev/tests/test_modules/submit.js) script.
 1. The submission requests, which include the student solutions and the lab author solution is copied to the temporary test directory from the directory [docs/examples](https://github.com/AutolabJS/AutolabJS/blob/dev/docs/examples). Here, either of `unit_tests` or`io_tests` are copied during the setup phase of a test.
 1. All additional data required for the tests are located in a subdirectory named `data`. 
@@ -25,6 +25,7 @@ The [extract_run_test.sh](https://github.com/AutolabJS/AutolabJS/blob/dev/tests/
 ### Writing a New Functional Test
 
 1. Firstly, follow all the conventions above.
+1. Have a look at writing tests for [BATS](https://github.com/sstephenson/bats)
 1. If you have a bats test file, follow this step. In case you only have a shell script as a test file go to step 6. To start with, say you have a file named `abc.bats`, which has the tests for verifying `abc` functionality.
 1. We put this file in the directory, `tests/functional_tests/bats/` directory. Hence we now have a file at
    `tests/functional_tests/bats/abc.bats`.
@@ -37,7 +38,8 @@ The [extract_run_test.sh](https://github.com/AutolabJS/AutolabJS/blob/dev/tests/
     ```          
    Here, $BATS is already declared as an environment variable. 
 1. Place this shell script in the shell directory, with the name `abc.sh`. Remember, the filename for bats file 
-   and shell script file, along with the directory names for the data and helper_scripts should be same.
+   and shell script file, along with the directory names for the data and helper_scripts should be same. 
+    Hence we now have a file at `tests/functional_tests/shell/abc.sh`.
 1. The test_runner `test.sh`  at `tests/functional_tests/test.sh` will automatically discover this file and run the test.
  
 ### Running Functional Tests    
@@ -57,9 +59,9 @@ functional_tests/test.sh (runs all the functional tests)
   | uses
   |-------> functional_tests/env.conf
   | runs
-  |-------> functional_tests/setup.sh
+  |-------> functional_tests/helper_scripts/setup.sh
   |         | runs
-  |         |-------> test_modules/init.sh
+  |         |-------> test_modules/init.sh {installs the necessary dependencies in test_modules directory}
   |         |         | uses
   |         |         |-------> test_modules/package.json
   |
@@ -67,7 +69,7 @@ functional_tests/test.sh (runs all the functional tests)
   | runs
   |-------> {discovers tests in functional_tests/shell/ directory and runs them}
   | runs
-  |-------> functional_tests/teardown.sh
+  |-------> functional_tests/helper_scripts/teardown.sh
   |         | deletes 
   |         |-------> process_pid.txt 
 ```
