@@ -5,16 +5,16 @@ Deployment tests verify that once the software is installed, it is ready for use
 The main file for running functional tests is located at [tests/deployment_tests/test.sh](https://github.com/AutolabJS/AutolabJS/blob/dev/tests/deployment_tests/test.sh).           
 
 **Conventions**:
-1. The functional tests use [BATS](https://www.npmjs.com/package/bats) testing module and shell scripts.
+1. The deployment tests use [BATS](https://www.npmjs.com/package/bats) testing module and shell scripts and can also use mocha chai sinon testing as well.
 1. Every test category may or may not have its own `.bats` file. For example: [docker_locale.bats](https://github.com/AutolabJS/AutolabJS/blob/dev/tests/deployment_tests/bats/docker_locale.bats).
 1. All the tests are run in the `/tmp` directory.
 1. A subdirectory is created for each subsection of tests in the `/tmp` directory.     
    For example: for running functional tests for `docker_locale`, we create a directory named `docker_locale`.      
    Hence, the temporary directory for `docker_locale` tests is `/tmp/docker_locale`.
 1. The setup of a test copies the necessary files to/from the required location, and creates the necessary 
-   temporary directory for the tests.
+   temporary directory for the tests. For example [docker locale check setup](https://github.com/AutolabJS/AutolabJS/blob/dev/tests/deployment_tests/helper_scripts/docker_locale/docker_locale_setup.sh)
 1. The teardown of a test reverses any change made during the test and deletes the temporary directory for the 
-   tests.
+   tests. For example [docker locale check teardown](https://github.com/AutolabJS/AutolabJS/blob/dev/tests/deployment_tests/helper_scripts/docker_locale/docker_locale_teardown.sh)
 1. The submissions are created using the [submit.js](https://github.com/AutolabJS/AutolabJS/blob/dev/tests/test_modules/submit.js)
 1. The gitlab operations are handled by [gitlab.js](https://github.com/AutolabJS/AutolabJS/blob/dev/tests/deployment_tests/gitlab.js)
    script, which sends an evaluation request to the AutolabJS server.
@@ -30,6 +30,7 @@ The main file for running functional tests is located at [tests/deployment_tests
 
 **Writing a new deployment test**
 1. Firstly, follow all the conventions above.
+1. Have a look at writing tests for [BATS](https://github.com/sstephenson/bats)
 1. If you have a bats test file, follow this step. In case you only have a shell script as a test file go to step  
    6. To start with, say you have a file named `abc.bats`, which has the tests for of `abc` functionality.
 1. We put this file in the directory, `tests/deployment_tests/bats/` directory. Hence we now have a file at
@@ -43,6 +44,7 @@ The main file for running functional tests is located at [tests/deployment_tests
    Here, $BATS is already declared as an environment variable. 
 1. Place this shell script in the shell directory, with the name `abc.sh`. Remember, the filename for bats file 
    and shell script file, along with the directory names for the data and helper_scripts should be same.
+   Hence we now have a file at `tests/functional_tests/shell/abc.sh`.
 1. The test_runner `test.sh` at `tests/deployment_tests/test.sh` will automatically discover this file and run the test.
  
 
@@ -62,21 +64,32 @@ tests/deployment_tests/test.sh (runs all the deployment tests)
   |-------> tests/deployment_tests/env.conf
   |
   | creates
-  |-------> backup/ (to backup the files changed during the tests)
+  |-------> backup/ {to backup the files changed during the tests}
   |         | stores
   |         |-------> deploy/configs/main_server/labs.json
   |
+  | runs
+  |-------> {discovers tests in deployment_tests/shell/ directory and runs them}
+  |
   | uses
-  |-------> tests/deployment_tests/package.json
+  |-------> tests/deployment_tests/package.json {installs the necessary npm packages}
   |
   | runs
-  |-------> tests/test_modules/init.sh
+  |-------> tests/test_modules/init.sh {installs the necessary dependencies in test_modules directory}
   |         | uses
-  |         |-------> tests/test_modules/package.json
+  |         |-------> tests/test_modules/package.json 
   |
   | runs
-  |-------> tests/deployment_tests/helper_scripts/cleanup.sh
+  |-------> tests/deployment_tests/helper_scripts/setup.sh {setup needed for the tests}
   |
+  | runs
+  |-------> tests/deployment_tests/helper_scripts/cleanup.sh {revert any changes made by the tests}
+  |
+```     
+
+The tests discovered by `deployment_tests/test.sh` shell script are as follows.
+```
+tests/deployment_tests/test.sh (runs all the deployment tests)
   | runs
   |-------> tests/deployment_tests/shell/concurrent_eval.sh
   |         | runs
