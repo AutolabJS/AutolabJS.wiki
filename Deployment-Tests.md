@@ -131,12 +131,9 @@ tests/deployment_tests/test.sh (runs all the deployment tests)
   |-------> tests/deployment_tests/package.json {installs the necessary npm packages}
   |
   | runs
-  |-------> tests/test_modules/init.sh {installs the necessary dependencies in test_modules directory}
-  |         | uses
-  |         |-------> tests/test_modules/package.json 
-  |
-  | runs
   |-------> tests/deployment_tests/helper_scripts/setup.sh {setup needed for the tests}
+  |         | runs
+  |         |-------> scripts/npm_install.sh {installs the necessary npm dependencies}
   |
   | runs
   |-------> tests/deployment_tests/helper_scripts/cleanup.sh {revert any changes made by the tests}
