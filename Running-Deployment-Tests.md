@@ -47,6 +47,6 @@ The `~/AutolabJS` directory contains a git repository and `~/autolabjs-install` 
 1. Ansible installs all the components of Autolab. If the previous step executes successfully, the **installation is complete**.
 1. Run the deployment tests.    
     ```
-    > cd ~/autolabjs-install/tests/deployment_tests
-    > bash test.sh
+    > cd ~/autolabjs-install/
+    > bash tests/deployment_tests/test.sh
     ```
