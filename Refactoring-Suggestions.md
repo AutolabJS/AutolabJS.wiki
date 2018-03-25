@@ -33,6 +33,12 @@
   eg. var isValidLab
 * Verify clients using proper https/ssl certificates.
 * Refactoring double declaration of checkConnection request to a single function.
+* We have the admin portal that is used for updating course and lab configurations. However, the main server loads the configuration files at start up and does not read these config files again.    
+    We need to force the main_server to execute the configuration file reading after configuration update in the admin portal.
+* The [config.json](https://github.com/AutolabJS/AutolabJS/blob/master/deploy/configs/main_server/conf.json) of main server has gitlab credentials even though they are not needed. See [issue #138](https://github.com/AutolabJS/AutolabJS/issues/138).
+* Dynamic reloading of instructor, course and lab configurations. See [issue #52](https://github.com/AutolabJS/AutolabJS/issues/52).
+* Confirmation message before deleting a lab via admin portal. See [issue #62](https://github.com/AutolabJS/AutolabJS/issues/62)
+
 
 
 ### Load Balancer ###
@@ -41,7 +47,6 @@
 * Modifying the use of core modules sys and exec. 
 * Refactoring double declaration of checkConnection request to a single function.
 * Use of ca certificates for two way verification of the https request between the client and the request responder.
-* Returning of status response in json format instead of string.
 * Job-id inclusion for nodes and job queues.
 * All API calls must be converted from simplex to duplex.
 * Allowing only configured nodes to be added via the addNode request.
@@ -52,9 +57,16 @@
     1. interactions with the MySQL
     1. Communication with the main server and execution nodes    
     These can probably placed in three different modules.
+* Each execution node has a scores.json file which has the socket configuration of the execution node. This information is passed to load balancer along with every evaluation result.
+The node details received in the evaluation result are taken by the load balancer and added to the node_queue array without any checking. This problem needs to be fixed by mapping each socket connection to a execution node. The results received on a socket imply a response from the corresponding execution node.
+* Periodic health checks on all execution nodes and removal of non-functioning execution nodes. See [issue #79](https://github.com/AutolabJS/AutolabJS/issues/79)
+
+
 
 ### Execution Nodes ###
 
+* Update execute.sh script to send back phrases as test status. See [issue #63](https://github.com/AutolabJS/AutolabJS/issues/63).
+* The compile.sh of execution nodes give error in removing test log. See [issue #156](https://github.com/AutolabJS/AutolabJS/issues/156).
 * Removal of repeated and unused lines, along with the TESTING flags throughout the execution node.
 * Integrate PM2 module in place of "exec".
 * Proper use of path.join.
