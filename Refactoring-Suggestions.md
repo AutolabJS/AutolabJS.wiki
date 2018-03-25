@@ -18,7 +18,8 @@
 * Detect and use free ports for all the components. See [issue #82](https://github.com/AutolabJS/AutolabJS/issues/82)
 * Retry connections to other components instead of failing and exiting. Some example inter-component connections are: load balancer <--> execution nodes, load balancer <--> main server, load balancer, main server <--> MySQL, load balancer, execution nodes --> gitlab. See [issue #65](https://github.com/AutolabJS/AutolabJS/issues/65),
  [issue #82](https://github.com/AutolabJS/AutolabJS/issues/82)
-
+* HTTPS connection timeouts. See [issue #84](https://github.com/AutolabJS/AutolabJS/issues/84)
+* Impose validation and duplicate detection conditions on lab names. See [issue #104](https://github.com/AutolabJS/AutolabJS/issues/104), [issue #231](https://github.com/AutolabJS/AutolabJS/issues/231)
 
 ### Main Server ###
 
@@ -36,6 +37,7 @@
 * Refactoring double declaration of checkConnection request to a single function.
 * We have the admin portal that is used for updating course and lab configurations. However, the main server loads the configuration files at start up and does not read these config files again.    
     We need to force the main_server to execute the configuration file reading after configuration update in the admin portal.
+* The lab DB tables need user id number as primary key. See [issue #265](https://github.com/AutolabJS/AutolabJS/issues/265)
 * The [config.json](https://github.com/AutolabJS/AutolabJS/blob/master/deploy/configs/main_server/conf.json) of main server has gitlab credentials even though they are not needed. See [issue #138](https://github.com/AutolabJS/AutolabJS/issues/138).
 * Dynamic reloading of instructor, course and lab configurations. See [issue #52](https://github.com/AutolabJS/AutolabJS/issues/52).
 * Confirmation message before deleting a lab via admin portal. See [issue #62](https://github.com/AutolabJS/AutolabJS/issues/62)
@@ -61,6 +63,7 @@
 * Each execution node has a scores.json file which has the socket configuration of the execution node. This information is passed to load balancer along with every evaluation result.
 The node details received in the evaluation result are taken by the load balancer and added to the node_queue array without any checking. This problem needs to be fixed by mapping each socket connection to a execution node. The results received on a socket imply a response from the corresponding execution node.
 * Periodic health checks on all execution nodes and removal of non-functioning execution nodes. See [issue #79](https://github.com/AutolabJS/AutolabJS/issues/79)
+* Allow only authorized execution nodes to be added to the load balancer. See [issue #246](https://github.com/AutolabJS/AutolabJS/issues/246)
 
 
 
@@ -68,6 +71,8 @@ The node details received in the evaluation result are taken by the load balance
 
 * Update execute.sh script to send back phrases as test status. See [issue #63](https://github.com/AutolabJS/AutolabJS/issues/63).
 * The compile.sh of execution nodes give error in removing test log. See [issue #156](https://github.com/AutolabJS/AutolabJS/issues/156).
+* all execution nodes use the same SSL certificate for HTTPS API service. See [issue #202](https://github.com/AutolabJS/AutolabJS/issues/202)
+* Convert test_info.txt file into a yaml file. For a discussion on fragility of test_info.txt, see [issue #178](https://github.com/AutolabJS/AutolabJS/issues/178). The suggested yaml file would contain settings for allowed languages, time limits, quality settings, test types etc.
 * Removal of repeated and unused lines, along with the TESTING flags throughout the execution node.
 * Integrate PM2 module in place of "exec".
 * Proper use of path.join.
