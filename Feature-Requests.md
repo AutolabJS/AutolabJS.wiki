@@ -4,7 +4,7 @@ The desirable features for the AutoLabJS software are listed below in the descen
     1. Parallelize the container building work to reduce the installation time. Ansible [`async`](http://docs.ansible.com/ansible/latest/playbooks_async.html) and `poll` commands.
     1. Upgrade to GitLab API v4.
     1. Dynamic generation of keys for new execution nodes.
-    1. The install script needs to consider the possibility of rerun and skip steps that have already been completed. We need to use the conditional execution feature of Ansible ([include...when](http://docs.ansible.com/ansible/latest/include_module.html): clause of a task) in order to have this feature in place.
+    1. The install script needs to consider the possibility of rerun and skip steps that have already been completed. We need to use the conditional execution feature of Ansible ([import...when](http://docs.ansible.com/ansible/latest/playbooks_conditionals.html#id9): clause of a task) in order to have this feature in place.
 
 1. Timeout (3 minutes) pending evaluations in all the autolab components; timeouts avoid deadlocks. Autolabcli already has the timeout incorporated in it.
 1. After every evaluation in an execution node, the *results/* directory need to be committed back to the student repository.
