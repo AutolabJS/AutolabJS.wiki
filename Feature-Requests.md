@@ -11,6 +11,7 @@ The desirable features for the AutoLabJS software are listed below in the descen
 1. Show server time in the top-menu with a clock ticking. Use moment.js on the client side to fulfill this requirement.
 1. status check on execution nodes to avoid problems during reboot of load balancer. See issue [78](https://github.com/AutolabJS/AutolabJS/issues/78).
 1. We can install and configure ufw firewall with the necessary port openings for AutolabJS. The firewall setting management must be integrated into ansible-playbook.
+1. We can use the [ansible provisioning system inside vagrant](https://www.vagrantup.com/docs/provisioning/ansible.html) to create a repeatable, easy to deploy development and installation environment. At present, [vagrant.sh](https://github.com/prasadtalasila/JavaAutolab/blob/master/deploy/dev_setup/vagrant.sh) is doing that job.
 1. Configure gitlab api rate limits to enable rapid batch processing of course enrolment.
 1. Create a generic submit() function for submitting a job to another component. Such a generic function can be reused in all the AutolabJS components. See issue [109](https://github.com/AutolabJS/AutolabJS/issues/109)
 1. Make the repository structure semantically close with language names from drop-down menu of submit page. We can provide folder name in the brackets language name in the drop down menu.    
@@ -56,7 +57,8 @@ The desirable features for the AutoLabJS software are listed below in the descen
 1. Security audit of the application.
 1. Provide support for different testing strategies using testing libraries like JUnit, Mockito and Cucumber.    
 1. Prevent concurrent submissions of the same code (Issue #19). Express.js has a rate limiting middleware for doing this.       
-1. Follow express [security best practices](https://expressjs.com/en/advanced/best-practice-security.html). 
+1. Follow express [security best practices](https://expressjs.com/en/advanced/best-practice-security.html).     
+1. The execution_node.js forks and executes a parameterized shell script. See the [corresponding code](https://github.com/prasadtalasila/JavaAutolab/blob/dev/execution_nodes/execute_node.js#L48). Sanity checking on the shell script parameters is required.
 1. Right now, each test requires separate compilation and run. If all tests belong to JUnit, we can use/refactor [JUnit](https://github.com/junit-team/junit) and [JUnitParams](https://github.com/Pragmatists/JUnitParams) to complete testing much more quickly. See JUnit runners, theories and results classes/packages. They are enormously helpful in cutting down the Java testing time by at least 80%.
 1. Refactor the code base to be microservices architecture compliant. Before refactoring the architecture, select appropriate ER model for the database and move to a lighter, scalable database than MySQL. PostgreSQL may be an appropriate DB for persistence with redis being the cache. While doing this, we need to keep in mind the need to distribute the execution node to the student. We also need to think about the possibility of refactoring load balancer into two sub-components: one is load balancer which can be taken care of by HAProxy and other is the controller which is application specific.
 1. Private scoreboard - give instructor an option to hide the scoreboard. In case of hidden scoreboard, summary statistical view can be provided for students.
