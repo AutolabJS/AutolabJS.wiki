@@ -13,6 +13,7 @@
 
 ### Overall Application ###
 
+* Create one config file and its parser for the entire AutolabJS project. See [issue #268](https://github.com/AutolabJS/AutolabJS/issues/268).
 * Reformat travis.yml as per clinical bioportal repository.
 * We need configuration consolidation and validation. See [issue #74](https://github.com/AutolabJS/AutolabJS/issues/74), [issue #250](https://github.com/AutolabJS/AutolabJS/issues/250).
 * Detect and use free ports for all the components. See [issue #82](https://github.com/AutolabJS/AutolabJS/issues/82)
