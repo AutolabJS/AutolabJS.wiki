@@ -42,6 +42,18 @@ The same convention has to be strictly followed.
      "coverage": "nyc --reporter=lcov --reporter=text-lcov -s npm test --silent && nyc report --reporter=lcov > coverage.lcov"
      },
    ``` 
+The final directory structure would be as follows:
+ 
+```
+abc/
+|--------> xyz.js {module to be tested}
+|--------> test/
+|          |--------> xyzTest.js {unit tests of the xyz module}
+|          |--------> test.sh {runner script for all type of component specific tests}
+|--------> package.json {contains the test, and coverage scripts running command in the scripts section}
+|--------> other files
+```     
+
 
 **Running Unit tests**:
 1. Every component subdirectory has a `test.sh` file, which can be customized to run independent tests on the specific component.     
@@ -92,7 +104,7 @@ unit_tests/test.sh (runs all the unit tests)
   | runs
   |-------> load_balancer/package.json (TEST_TYPE='UNIT' npm run coverage --silent)
   |         | runs
-  |         |-------> load_balancer/test.sh
+  |         |-------> load_balancer/test/test.sh
   |         |         | runs
   |         |         |-------> load_balancer/test/load_balancerTest.js
   |         |         |         | tests
@@ -104,7 +116,7 @@ unit_tests/test.sh (runs all the unit tests)
   | runs               
   |-------> main_server/package.json (TEST_TYPE='UNIT' npm run coverage --silent)
   |         | runs
-  |         |-------> main_server/test.sh
+  |         |-------> main_server/test/test.sh
   |         |         | runs
   |         |         |-------> main_server/test/main_serverTest.js
   |         |         |         | tests
@@ -120,7 +132,7 @@ unit_tests/test.sh (runs all the unit tests)
   |
   |-------> execution_nodes/package.json (TEST_TYPE='UNIT' npm run coverage --silent)
   |         | runs
-  |         |-------> execution_nodes/test.sh
+  |         |-------> execution_nodes/test/test.sh
   |         |         | runs
   |         |         |-------> execution_nodes/test/execute_nodeTest.js
   |         |         |         | tests
@@ -128,7 +140,7 @@ unit_tests/test.sh (runs all the unit tests)
   |
   |-------> util/package.json (TEST_TYPE='UNIT' npm run coverage --silent)
   |         | runs
-  |         |-------> util/test.sh
+  |         |-------> util/test/test.sh
   |         |         | runs
   |         |         |-------> util/test/loggerTest.js
   |         |         |         | tests
