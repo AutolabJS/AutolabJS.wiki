@@ -14,9 +14,10 @@
 ### Overall Application ###
 
 * Reformat travis.yml as per clinical bioportal repository.
-
-
-
+* We need configuration consolidation and validation. See [issue #74](https://github.com/AutolabJS/AutolabJS/issues/74), [issue #250](https://github.com/AutolabJS/AutolabJS/issues/250).
+* Detect and use free ports for all the components. See [issue #82](https://github.com/AutolabJS/AutolabJS/issues/82)
+* Retry connections to other components instead of failing and exiting. Some example inter-component connections are: load balancer <--> execution nodes, load balancer <--> main server, load balancer, main server <--> MySQL, load balancer, execution nodes --> gitlab. See [issue #65](https://github.com/AutolabJS/AutolabJS/issues/65),
+ [issue #82](https://github.com/AutolabJS/AutolabJS/issues/82)
 
 
 ### Main Server ###
@@ -38,7 +39,7 @@
 * The [config.json](https://github.com/AutolabJS/AutolabJS/blob/master/deploy/configs/main_server/conf.json) of main server has gitlab credentials even though they are not needed. See [issue #138](https://github.com/AutolabJS/AutolabJS/issues/138).
 * Dynamic reloading of instructor, course and lab configurations. See [issue #52](https://github.com/AutolabJS/AutolabJS/issues/52).
 * Confirmation message before deleting a lab via admin portal. See [issue #62](https://github.com/AutolabJS/AutolabJS/issues/62)
-
+* Configurable html links on website. See [issue #123](https://github.com/AutolabJS/AutolabJS/issues/123)
 
 
 ### Load Balancer ###
@@ -81,7 +82,7 @@ The node details received in the evaluation result are taken by the load balance
 * Use of lines 132-136.
 * Move server listen to top.
 * Handle all scenarios of response to the request.
-
+* cleaning up of unnecessary steps in docker-entrypoint.sh of execution node container. see [issue #188](https://github.com/AutolabJS/AutolabJS/issues/188)
 
 
 
