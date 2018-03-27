@@ -48,5 +48,6 @@ The `~/AutolabJS` directory contains a git repository and `~/autolabjs-install` 
 1. Run the deployment tests.    
     ```
     > cd ~/autolabjs-install/
-    > bash tests/deployment_tests/test.sh
+    > bash tests/deployment_tests/test.sh | tee test.log
+    > grep 'not ok' test.log
     ```
