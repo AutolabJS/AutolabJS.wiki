@@ -220,7 +220,7 @@ node plugin systems - [Architect](https://github.com/c9/architect), comparison -
 [architect](https://github.com/c9/architect) - a plug-in management system for Node.js, [tutorial](https://medium.com/@ohbytheway/architecture-using-architect-8c8bb7d0277a), [presentation](https://www.slideshare.net/sergimansilla/architecting-large-nodejs-applications-14912706)    
 [survey of node.js plugin frameworks](https://mario.fyi/dependency-injection-in-node-js-and-other-architectural-patterns/)    
 [broadway](https://github.com/indexzero/broadway) - most-popular plug-in system for node.js.
-
+[defaults](https://www.npmjs.com/package/defaults) - A simple one level options merge utility
 
 ## Secure VMs ##
 https://susestudio.com/    
