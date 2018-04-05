@@ -222,6 +222,7 @@ node plugin systems - [Architect](https://github.com/c9/architect), comparison -
 [survey of node.js plugin frameworks](https://mario.fyi/dependency-injection-in-node-js-and-other-architectural-patterns/)    
 [broadway](https://github.com/indexzero/broadway) - most-popular plug-in system for node.js.
 [defaults](https://www.npmjs.com/package/defaults) - A simple one level options merge utility
+TOML - Simple ini-style config language [github](https://github.com/toml-lang/toml), [toml-node](https://github.com/BinaryMuse/toml-node)    
 
 ## Secure VMs ##
 https://susestudio.com/    
