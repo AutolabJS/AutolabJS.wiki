@@ -24,6 +24,7 @@ MIT tools:
 [electron](https://electron.atom.io/) - cross platform desktop apps (use for installation), GUI for autolabcli, [review](http://www.codemag.com/article/1603041)    
 signal - an open source secure communication library and application [github](https://github.com/signalapp), [signal-protocol-js](https://github.com/signalapp/libsignal-protocol-javascript), [docs](https://signal.org/docs/)    
 [dat](http://datproject.org/) - distributed, secure P2P file system [node.js module](https://github.com/datproject/dat-node), [website](https://datproject.org/), [dat library and cli](https://github.com/datproject/dat)           
+git servers - [gitolite](https://github.com/sitaramc/gitolite), [NodeJS-Git-Server](https://github.com/stackdot/NodeJS-Git-Server)    
 [ionic framework](http://ionicframework.com/) - build native apps using web technologies    
 [gittorrent](https://github.com/cjb/GitTorrent) - A decentralization of GitHub using BitTorrent and Bitcoin    
 [IPFS](http://ipfs.io/) - A peer-to-peer hypermedia protocol to make the web faster, safer, and more open.    
