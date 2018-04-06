@@ -136,6 +136,7 @@ A more popular framework that is similar to seneca.js is feathers.js - [github](
 [liftoff](https://github.com/js-cli/js-liftoff) - Launch your command line tool with ease.    
 [history](Manage session history with JavaScript) - Manage session history with javascript    
 [simple-git](https://github.com/steveukx/git-js) - light weight interface for running git commands in any node.js application.    
+nodegit - similar to simple-git, but much better [website](http://www.nodegit.org/), [github](https://github.com/nodegit/nodegit)    
 [gitlab])(https://github.com/repo-utils/gitlab) - Gitlab nodejs API Client; not an npm package    
 gitlab - [npm](https://www.npmjs.com/package/gitlab), [code](https://github.com/node-gitlab/node-gitlab)  gitlab api nodejs library    
 [cli-gitlab](https://github.com/mdsb100/cli-gitlab) - a GitLab CLI library; *can learn much from this library code base*    
