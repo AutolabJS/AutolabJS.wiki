@@ -263,7 +263,8 @@ Tests for web content layout in a browser. See [reftests](http://web-platform-te
 [ESLint config generator](http://rapilabs.github.io/eslintrc-generator/)    
 flame graphs - [0x](https://github.com/davidmarkclements/0x), [cpu](https://github.com/mrhooray/torch), [node.js](https://nodejs.org/en/blog/uncategorized/profiling-node-js/), [Brendon Gregg's repo](https://github.com/brendangregg/FlameGraph/), [node-stackvis](https://github.com/joyent/node-stackvis)    
 [standard.js](https://github.com/feross/standard) - JavaScript Style Guide, with linter & automatic code fixer    
-queue and job management - [bull](https://github.com/OptimalBits/bull), [kue](https://github.com/Automattic/kue), [celery](https://github.com/celery/celery), [FlameScope](https://github.com/Netflix/flamescope)    
+queue and job management - [bull](https://github.com/OptimalBits/bull), [kue](https://github.com/Automattic/kue), [celery](https://github.com/celery/celery)    
+[FlameScope](https://github.com/Netflix/flamescope)    
 
 
 ## Telemetry ##
