@@ -57,11 +57,10 @@ http://cloudcoder.org/
 https://github.com/cloudcoderdotorg/CloudCoder    
 http://codemirror.net/    
 https://about.gitlab.com/    
-zeroMQ - [home](http://zeromq.org/), [message matching](http://zeromq.org/whitepapers:message-matching), [comparison with RabbitMQ](https://news.ycombinator.com/item?id=9634801), [competitors](https://softwaremill.com/mqperf/), [node.js library](https://www.npmjs.com/package/zmq), [review](https://medium.com/@denizozger/finding-the-right-node-js-websocket-implementation-b63bfca0539)    
-[Redis vs ZeroMQ](https://gist.github.com/hmartiro/85b89858d2c12ae1a0f9)    
+zeroMQ - [home](http://zeromq.org/), [message matching](http://zeromq.org/whitepapers:message-matching), [comparison with RabbitMQ](https://news.ycombinator.com/item?id=9634801), [competitors](https://softwaremill.com/mqperf/), [node.js library](https://www.npmjs.com/package/zmq), [review](https://medium.com/@denizozger/finding-the-right-node-js-websocket-implementation-b63bfca0539), [Redis vs ZeroMQ](https://gist.github.com/hmartiro/85b89858d2c12ae1a0f9)    
+(Lesson: use zeroMQ for distributed messaging)    
 [deepstream](https://github.com/deepstreamIO/deepstream.io) - real-time messaging library        
 [SocketCluster](https://github.com/SocketCluster/socketcluster)    
-(Lesson: use zeroMQ for distributed messaging)    
 JSON Web Tokens - [tutorial1](https://medium.com/vandium-software/5-easy-steps-to-understanding-json-web-tokens-jwt-1164c0adfcec), [tutorial2](https://scotch.io/tutorials/the-anatomy-of-a-json-web-token), [node-jsonwebtoken](https://github.com/auth0/node-jsonwebtoken), [njwt](https://github.com/jwtk/njwt), [jsonwebtoken](https://www.jsonwebtoken.io/), [jwt](https://jwt.io/)    
 [lowdb](https://github.com/typicode/lowdb) - JSON based DB storing to file system (perfect for configuration)    
 http://alternativeto.net/software/gitlab/    
