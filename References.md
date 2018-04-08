@@ -225,7 +225,7 @@ node plugin systems - [Architect](https://github.com/c9/architect), comparison -
 [broadway](https://github.com/indexzero/broadway) - most-popular plug-in system for node.js.    
 [defaults](https://www.npmjs.com/package/defaults) - A simple one level options merge utility    
 TOML - Simple ini-style config language [github](https://github.com/toml-lang/toml), [toml-node](https://github.com/BinaryMuse/toml-node)     
-Comparison of config formats - [review](https://www.zionandzion.com/json-vs-xml-vs-toml-vs-cson-vs-yaml/), [FAQ](https://github.com/crdoconnor/strictyaml/blob/master/FAQ.rst), [toml vs yaml example](https://gist.github.com/cdsousa/9c98897595177ed322b24643af4b68ce)    
+Comparison of config formats - [review](https://www.zionandzion.com/json-vs-xml-vs-toml-vs-cson-vs-yaml/), [editorial review](http://www.drdobbs.com/web-development/after-xml-json-then-what/240151851), [FAQ](https://github.com/crdoconnor/strictyaml/blob/master/FAQ.rst), [toml vs yaml example](https://gist.github.com/cdsousa/9c98897595177ed322b24643af4b68ce)    
 (lesson: use YAML for AutolabJS Config and let the custom ConfigParser read YAML and generate JSON config for all the AutolabJS components)
 
 ## Secure VMs ##
