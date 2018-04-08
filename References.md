@@ -61,6 +61,7 @@ zeroMQ - [home](http://zeromq.org/), [message matching](http://zeromq.org/whitep
 [Redis vs ZeroMQ](https://gist.github.com/hmartiro/85b89858d2c12ae1a0f9)    
 [deepstream](https://github.com/deepstreamIO/deepstream.io) - real-time messaging library        
 [SocketCluster](https://github.com/SocketCluster/socketcluster)    
+(Lesson: use zeroMQ for distributed messaging)    
 JSON Web Tokens - [tutorial1](https://medium.com/vandium-software/5-easy-steps-to-understanding-json-web-tokens-jwt-1164c0adfcec), [tutorial2](https://scotch.io/tutorials/the-anatomy-of-a-json-web-token), [node-jsonwebtoken](https://github.com/auth0/node-jsonwebtoken), [njwt](https://github.com/jwtk/njwt), [jsonwebtoken](https://www.jsonwebtoken.io/), [jwt](https://jwt.io/)    
 [lowdb](https://github.com/typicode/lowdb) - JSON based DB storing to file system (perfect for configuration)    
 http://alternativeto.net/software/gitlab/    
@@ -224,7 +225,9 @@ node plugin systems - [Architect](https://github.com/c9/architect), comparison -
 [survey of node.js plugin frameworks](https://mario.fyi/dependency-injection-in-node-js-and-other-architectural-patterns/)    
 [broadway](https://github.com/indexzero/broadway) - most-popular plug-in system for node.js.    
 [defaults](https://www.npmjs.com/package/defaults) - A simple one level options merge utility    
-TOML - Simple ini-style config language [github](https://github.com/toml-lang/toml), [toml-node](https://github.com/BinaryMuse/toml-node)    
+TOML - Simple ini-style config language [github](https://github.com/toml-lang/toml), [toml-node](https://github.com/BinaryMuse/toml-node)     
+Comparison of config formats - [review](https://www.zionandzion.com/json-vs-xml-vs-toml-vs-cson-vs-yaml/), [FAQ](https://github.com/crdoconnor/strictyaml/blob/master/FAQ.rst), [toml vs yaml example](https://gist.github.com/cdsousa/9c98897595177ed322b24643af4b68ce)    
+(lesson: use YAML for AutolabJS Config and let the custom ConfigParser read YAML and generate JSON config for all the AutolabJS components)
 
 ## Secure VMs ##
 https://susestudio.com/    
