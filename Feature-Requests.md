@@ -19,7 +19,8 @@ The desirable features for the AutoLabJS software are listed below in the descen
 1. Provision for explicit specification of author solutions repository. See [issue #46](https://github.com/AutolabJS/AutolabJS/issues/46).
 1. The project components (main_server.js, load_balancer.js and execution_server.js) currently uses too much of low-level logic. We can create application-specific objects and use the [lodash](https://lodash.com/docs/) library to manage all the data structures.
 1. During refactoring, consolidating all HTTPS options to one library object. See issue [118](https://github.com/AutolabJS/AutolabJS/issues/118).
-1. Rename MySQL DB to AutolabJS. See issue [176](https://github.com/AutolabJS/AutolabJS/issues/176).
+1. We can use [glances](https://nicolargo.github.io/glances/) to monitor the AutolabJS server. A tutorial on setup and monitoring steps for AutolabJS would be helpful.    
+It might be better to put the glances installation in [dependencies.yml]() and have an Ansible script to manage the glances.
 1. Give helpful debug log messages for two frequent mistakes -- missing file, missing directory, improper evaluation setup etc. See issue [185](https://github.com/AutolabJS/AutolabJS/issues/185).    
 1. Preserve the last entered form settings on the submit form page. This would reduce the submission work for the student. Use cookies for this feature. See libraries - [cookies.js](https://developer.mozilla.org/en-US/docs/Web/API/Document/cookie/Simple_document.cookie_framework), [scott hamper](https://www.npmjs.com/package/cookies-js).    
 1. Return the evaluation time along with each result. Also store this evaluation time in the database.
