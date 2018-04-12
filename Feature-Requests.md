@@ -8,6 +8,12 @@ The desirable features for the AutoLabJS software are listed below in the descen
 
 1. Timeout (3 minutes) pending evaluations in all the autolab components; timeouts avoid deadlocks. Autolabcli already has the timeout incorporated in it.
 1. User cancels an evaluation request. See [issue #125](https://github.com/AutolabJS/AutolabJS/issues/125)
+1. The code for checking the lab status (on main server) should consider four different states of a lab:     
+    **scheduled**: the lab is yet to start; hence, does not accept evaluations (status = 0, penalty = 0)    
+    **current**: the lab is in progress and any evaluation would be recorded to scoreboard (status = 1, penalty = 0)    
+    **late**: the lab has finished, but accepts late submissions with penalty (status = 2, penalty != 0)     
+    **expired**: the lab is finished and will no longer record the results of evaluations to scoreboard; the software still permits evaluations of students (status = 0, penalty = 0)      
+    The evaluation is to be submitted only if the lab belongs to current, late or expired. Conversely, the evaluation should not be permitted for scheduled labs.
 1. After every evaluation in an execution node, the *results/* directory need to be committed back to the student repository.
 1. Show server time in the top-menu with a clock ticking. Use moment.js on the client side to fulfill this requirement.
 1. status check on execution nodes to avoid problems during reboot of load balancer. See issue [78](https://github.com/AutolabJS/AutolabJS/issues/78).
