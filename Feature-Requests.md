@@ -1,12 +1,5 @@
 The desirable features for the AutoLabJS software are listed below in the descending order of priority.    
 
-1. Updates to Ansible installation setup.
-    1. Parallelize the container building work to reduce the installation time. Ansible [`async`](http://docs.ansible.com/ansible/latest/playbooks_async.html) and `poll` commands.
-    1. Upgrade to GitLab API v4.
-    1. Dynamic generation of keys for new execution nodes.
-    1. The install script needs to consider the possibility of rerun and skip steps that have already been completed. We need to use the conditional execution feature of Ansible ([import...when](http://docs.ansible.com/ansible/latest/playbooks_conditionals.html#id9): clause of a task) in order to have this feature in place.
-    1. Consider suggestions made in [issue #260](https://github.com/AutolabJS/AutolabJS/issues/260) to improve the Ansible setup
-
 1. Timeout (3 minutes) pending evaluations in all the autolab components; timeouts avoid deadlocks. Autolabcli already has the timeout incorporated in it.
 1. User cancels an evaluation request. See [issue #125](https://github.com/AutolabJS/AutolabJS/issues/125)
 1. The code for checking the lab status (on main server) should consider four different states of a lab:     
@@ -23,6 +16,13 @@ The desirable features for the AutoLabJS software are listed below in the descen
 1. Configure gitlab api rate limits to enable rapid batch processing of course enrolment.
 1. Create a generic submit() function for submitting a job to another component. Such a generic function can be reused in all the AutolabJS components. See issue [109](https://github.com/AutolabJS/AutolabJS/issues/109)
 1. Make the repository structure semantically close with language names from drop-down menu of submit page. We can provide folder name in the brackets language name in the drop down menu.    
+1. Write configparsers. One configparser is to take in a complete config in yml file and generate separate json configs for all the AutolabJS installation and run-time; use [nconf](https://github.com/indexzero/nconf) package for global config parser. Another configparser is to read json configs and help run the AutolabJS components; Use [rc](https://github.com/dominictarr/rc) for the second config parser.
+1. Updates to Ansible installation setup. 
+    1. Parallelize the container building work to reduce the installation time. Ansible [`async`](http://docs.ansible.com/ansible/latest/playbooks_async.html) and `poll` commands.
+    1. Upgrade to GitLab API v4.
+    1. Dynamic generation of keys for new execution nodes.
+    1. The install script needs to consider the possibility of rerun and skip steps that have already been completed. We need to use the conditional execution feature of Ansible ([import...when](http://docs.ansible.com/ansible/latest/playbooks_conditionals.html#id9): clause of a task) in order to have this feature in place.
+    1. Consider suggestions made in [issue #260](https://github.com/AutolabJS/AutolabJS/issues/260) to improve the Ansible setup
 1. Provision for explicit specification of author solutions repository. See [issue #46](https://github.com/AutolabJS/AutolabJS/issues/46).
 1. The project components (main_server.js, load_balancer.js and execution_server.js) currently uses too much of low-level logic. We can create application-specific objects and use the [lodash](https://lodash.com/docs/) library to manage all the data structures.
 1. During refactoring, consolidating all HTTPS options to one library object. See issue [118](https://github.com/AutolabJS/AutolabJS/issues/118).
