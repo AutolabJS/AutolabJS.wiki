@@ -60,7 +60,7 @@ https://github.com/cloudcoderdotorg/CloudCoder
 http://codemirror.net/    
 https://about.gitlab.com/    
 [gogs](https://gogs.io/) - Gogs is a painless self-hosted Git service. [github](https://github.com/gogits/gogs), [api docs](https://github.com/gogits/go-gogs-client/wiki), [nodejs-client](https://github.com/unfoldingWord-dev/node-gogs-client)    
-
+[GitBlit](http://gitblit.com/) - Java-based git server    
      
 
 zeroMQ - [home](http://zeromq.org/), [message matching](http://zeromq.org/whitepapers:message-matching), [comparison with RabbitMQ](https://news.ycombinator.com/item?id=9634801), [competitors](https://softwaremill.com/mqperf/), [node.js library](https://www.npmjs.com/package/zmq), [review](https://medium.com/@denizozger/finding-the-right-node-js-websocket-implementation-b63bfca0539), [Redis vs ZeroMQ](https://gist.github.com/hmartiro/85b89858d2c12ae1a0f9)    
@@ -280,7 +280,8 @@ queue and job management - [bull](https://github.com/OptimalBits/bull), [kue](ht
 ## Telemetry ##
 statsd - metrics collection server [code](https://github.com/etsy/statsd), [polyglot support](https://github.com/etsy/statsd/wiki)    
 [graphite](http://graphiteapp.org/) - graphing of time series data collected by statsd    
-
+[store.js](https://github.com/marcuswestin/store.js) - cross-browser storage engine    
+[pkg](https://github.com/zeit/pkg) - Package your Node.js project into an executable    
 
 ## Java Libraries ##
 [List of open source Java tools / libraries](https://java-source.net/), see [Code Analyzers](https://java-source.net/open-source/code-analyzers), [Code Beautifiers](https://java-source.net/open-source/code-beautifiers), [Code Coverage Tools](https://java-source.net/open-source/code-coverage), [Profilers](https://java-source.net/open-source/profilers)    
@@ -300,3 +301,5 @@ JavaScript: The Good Parts - [Crawford website](http://javascript.crockford.com/
 Pro Javascript Performance Monitoring and Visualization, Tom Barker    
 [ES6 features](http://es6-features.org)    
 [modern-js-cheatsheet](https://github.com/mbeaudru/modern-js-cheatsheet)    
+[idiomatic js](https://github.com/rwaldron/idiomatic.js)    
+[HTTP API Design](https://geemus.gitbooks.io/http-api-design/content/en/index.html)    
