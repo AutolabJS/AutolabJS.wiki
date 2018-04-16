@@ -24,6 +24,7 @@ MIT tools:
 [electron](https://electron.atom.io/) - cross platform desktop apps (use for installation), GUI for autolabcli, [review](http://www.codemag.com/article/1603041)    
 signal - an open source secure communication library and application [github](https://github.com/signalapp), [signal-protocol-js](https://github.com/signalapp/libsignal-protocol-javascript), [docs](https://signal.org/docs/)    
 [dat](http://datproject.org/) - distributed, secure P2P file system [node.js module](https://github.com/datproject/dat-node), [website](https://datproject.org/), [dat library and cli](https://github.com/datproject/dat)           
+[IPFS](https://github.com/ipfs) - P2P secure hypermedia, file distribution system and name lookup system    
 git servers - [gitolite](https://github.com/sitaramc/gitolite), [NodeJS-Git-Server](https://github.com/stackdot/NodeJS-Git-Server)    
 [ionic framework](http://ionicframework.com/) - build native apps using web technologies    
 [gittorrent](https://github.com/cjb/GitTorrent) - A decentralization of GitHub using BitTorrent and Bitcoin    
@@ -57,6 +58,7 @@ http://cloudcoder.org/
 https://github.com/cloudcoderdotorg/CloudCoder    
 http://codemirror.net/    
 https://about.gitlab.com/    
+[gogs](https://gogs.io/) - Gogs is a painless self-hosted Git service. [github](https://github.com/gogits/gogs)    
 zeroMQ - [home](http://zeromq.org/), [message matching](http://zeromq.org/whitepapers:message-matching), [comparison with RabbitMQ](https://news.ycombinator.com/item?id=9634801), [competitors](https://softwaremill.com/mqperf/), [node.js library](https://www.npmjs.com/package/zmq), [review](https://medium.com/@denizozger/finding-the-right-node-js-websocket-implementation-b63bfca0539), [Redis vs ZeroMQ](https://gist.github.com/hmartiro/85b89858d2c12ae1a0f9)    
 (Lesson: use zeroMQ for distributed messaging)    
 [deepstream](https://github.com/deepstreamIO/deepstream.io) - real-time messaging library        
