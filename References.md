@@ -86,7 +86,8 @@ loki.js - lightweight NoSQL DB for Node.js and Browser [website](https://github.
 ## Test Generators ##
 https://randoop.github.io/randoop/    
 http://www.evosuite.org/    
-[Stackoverflow comparison](http://stackoverflow.com/questions/2131935/automatic-generation-of-unit-tests-for-java)
+[Stackoverflow comparison](http://stackoverflow.com/questions/2131935/automatic-generation-of-unit-tests-for-java)    
+[artillery](https://artillery.io/) - load testing of servers including socket.io and websocket servers; reviews - [1](https://www.techracers.com/performance-test-nodejs-socket-io-artillery), [2](https://artillery.io/blog/load-testing-socketio-with-artillery)    
    
 ## Docker, Vagrant, Ansible, Kubernetes ##
 https://docs.docker.com/engine/reference/commandline/    
@@ -167,7 +168,6 @@ good logging practices - [from Java world](https://stackify.com/java-logging-bes
 debug - most popular JS logging module [github](https://github.com/visionmedia/debug) [npm](https://www.npmjs.com/package/debug)    
 [morgan - HTTP request logger](https://www.npmjs.com/package/morgan)    
 [sequelize](http://docs.sequelizejs.com/en/v3/) - ORM library    
-[dotenv](https://github.com/motdotla/dotenv), [dotenv-safe](https://github.com/rolodato/dotenv-safe) - load environment variables from config file    
 [crypto-js](https://github.com/brix/crypto-js) - javascript library of crypto standards    
 [node-sodium](https://github.com/paixaop/node-sodium), [libsodium](https://github.com/jedisct1/libsodium.js) - nodejs wrappers for NaCl library    
 OpenPGP in JS - [code](https://github.com/openpgpjs/openpgpjs), [website](https://openpgpjs.org/)    
