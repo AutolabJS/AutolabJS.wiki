@@ -42,6 +42,7 @@ https://github.com/siemens/jailhouse
 https://github.com/ajaxorg/ace    
 https://kubernetes.io    
 https://dcos.io/    
+[typeahead](https://github.com/twitter/typeahead.js) - useful text box suggestions during install setup    
 http://techgenix.com/kubernetes-alternatives/    
 https://github.com/hashicorp/nomad    
 https://stackoverflow.com/questions/29198840/marathon-vs-kubernetes-vs-docker-swarm-on-dc-os-with-docker-containers    
