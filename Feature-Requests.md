@@ -1,5 +1,6 @@
 The desirable features for the AutoLabJS software are listed below in the descending order of priority.    
 
+1. Use [nodemon](https://github.com/remy/nodemon) to help restart the AutolabJS components upon reconfiguration. The suggested command is: `nodemon --watch <config_dir> --watch <code_dir> main_server.js`. This only requires changing the last command in docker-entrypoint.sh scripts.    
 1. Timeout (3 minutes) pending evaluations in all the autolab components; timeouts avoid deadlocks. Autolabcli already has the timeout incorporated in it.
 1. User cancels an evaluation request. See [issue #125](https://github.com/AutolabJS/AutolabJS/issues/125)
 1. The code for checking the lab status (on main server) should consider four different states of a lab:     
