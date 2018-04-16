@@ -58,7 +58,10 @@ http://cloudcoder.org/
 https://github.com/cloudcoderdotorg/CloudCoder    
 http://codemirror.net/    
 https://about.gitlab.com/    
-[gogs](https://gogs.io/) - Gogs is a painless self-hosted Git service. [github](https://github.com/gogits/gogs)    
+[gogs](https://gogs.io/) - Gogs is a painless self-hosted Git service. [github](https://github.com/gogits/gogs), [api docs](https://github.com/gogits/go-gogs-client/wiki), [nodejs-client](https://github.com/unfoldingWord-dev/node-gogs-client)    
+
+     
+
 zeroMQ - [home](http://zeromq.org/), [message matching](http://zeromq.org/whitepapers:message-matching), [comparison with RabbitMQ](https://news.ycombinator.com/item?id=9634801), [competitors](https://softwaremill.com/mqperf/), [node.js library](https://www.npmjs.com/package/zmq), [review](https://medium.com/@denizozger/finding-the-right-node-js-websocket-implementation-b63bfca0539), [Redis vs ZeroMQ](https://gist.github.com/hmartiro/85b89858d2c12ae1a0f9)    
 (Lesson: use zeroMQ for distributed messaging)    
 [deepstream](https://github.com/deepstreamIO/deepstream.io) - real-time messaging library        
@@ -295,3 +298,4 @@ Head First JavaScript
 JavaScript: The Good Parts - [Crawford website](http://javascript.crockford.com/), [video](https://www.youtube.com/watch?v=v2ifWcnQs6M&list=PL62E185BB8577B63D)    
 Pro Javascript Performance Monitoring and Visualization, Tom Barker    
 [ES6 features](http://es6-features.org)    
+[modern-js-cheatsheet](https://github.com/mbeaudru/modern-js-cheatsheet)    
