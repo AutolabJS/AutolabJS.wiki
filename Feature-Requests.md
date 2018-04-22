@@ -9,6 +9,7 @@ The desirable features for the AutoLabJS software are listed below in the descen
     **late**: the lab has finished, but accepts late submissions with penalty (status = 2, penalty != 0)     
     **expired**: the lab is finished and will no longer record the results of evaluations to scoreboard; the software still permits evaluations of students (status = 0, penalty = 0)      
     The evaluation is to be submitted only if the lab belongs to current, late or expired. Conversely, the evaluation should not be permitted for scheduled labs.
+1. We can use Alpine Linux to reduce the container image sizes. See [alpine-node](https://hub.docker.com/r/mhart/alpine-node/), [alpine-java](https://hub.docker.com/r/anapsix/alpine-java/) and [alpine-mysql]().    
 1. After every evaluation in an execution node, the *results/* directory need to be committed back to the student repository.
 1. Show server time in the top-menu with a clock ticking. Use moment.js on the client side to fulfill this requirement.
 1. status check on execution nodes to avoid problems during reboot of load balancer. See issue [78](https://github.com/AutolabJS/AutolabJS/issues/78).
@@ -29,6 +30,7 @@ The desirable features for the AutoLabJS software are listed below in the descen
 1. During refactoring, consolidating all HTTPS options to one library object. See issue [118](https://github.com/AutolabJS/AutolabJS/issues/118).
 1. We can use [glances](https://nicolargo.github.io/glances/) to monitor the AutolabJS server. A tutorial on setup and monitoring steps for AutolabJS would be helpful.    
 It might be better to put the glances installation in [dependencies.yml]() and have an Ansible script to manage the glances.
+1. Replace MySQL with either [mariadb](https://hub.docker.com/r/_/mariadb/) or [postgres](https://hub.docker.com/_/postgres/).
 1. Give helpful debug log messages for two frequent mistakes -- missing file, missing directory, improper evaluation setup etc. See issue [185](https://github.com/AutolabJS/AutolabJS/issues/185).    
 1. Preserve the last entered form settings on the submit form page. This would reduce the submission work for the student. Use cookies for this feature. See libraries - [cookies.js](https://developer.mozilla.org/en-US/docs/Web/API/Document/cookie/Simple_document.cookie_framework), [scott hamper](https://www.npmjs.com/package/cookies-js).    
 1. Return the evaluation time along with each result. Also store this evaluation time in the database.
