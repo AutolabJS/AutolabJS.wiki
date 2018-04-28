@@ -125,7 +125,7 @@ https://github.com/tumf/ansible-unit-test
 
 
 ## Node ##
-[process manager for node apps](https://github.com/keymetrics/pm2)
+process managers for node apps - [pm2](https://github.com/keymetrics/pm2), [hotel](https://github.com/typicode/hotel), [alfred-hotel](https://github.com/exah/alfred-hotel)    
 [Node.js tutorial](https://www.tutorialspoint.com/nodejs/index.htm)    
 
 
@@ -210,7 +210,7 @@ Node.js frameworks - [compilation](http://nodeframework.com/), [review](http://w
 load balancers - [node-http-proxy](https://github.com/nodejitsu/node-http-proxy), [bouncy](https://github.com/substack/bouncy), [websockets+node-http-proxy](http://goldfirestudios.com/blog/136/Horizontally-Scaling-Node.js-and-WebSockets-with-Redis), [scaling review](http://adrianmejia.com/blog/2016/03/23/how-to-scale-a-nodejs-app-based-on-number-of-users/), [reddit opinions](https://www.reddit.com/r/node/comments/40nkh5/what_is_currently_the_way_to_go_if_you_want_to/)      
 Scaling node.js apps - [slides](https://speakerdeck.com/modulus/planning-for-the-horizontal-scaling-node-dot-js-applications), [video](https://www.youtube.com/watch?v=TsOySquMh3A), [standard options](http://cjihrig.com/blog/scaling-node-js-applications/)    
 Service discovery - [seaport](https://github.com/substack/seaport)     
-Find and list free ports - [find-free-port](https://github.com/mhzed/find-free-port), [get-port](https://github.com/sindresorhus/get-port/blob/master/index.js)    
+Find and list free ports - [find-free-port](https://github.com/mhzed/find-free-port), [get-port](https://github.com/sindresorhus/get-port/blob/master/index.js), [minihost](https://github.com/typicode/minihost)    
 [browserify](http://browserify.org/) - for having require in browser code    
 SQL libraries - [sequelize](https://github.com/sequelize/sequelize), [pg](https://github.com/brianc/node-postgres), [mysql](https://github.com/mysqljs/mysql)    
 [highlight.js](https://highlightjs.org/) - LaTeX minted equivalent for node.js and browser    
