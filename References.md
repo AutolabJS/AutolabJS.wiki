@@ -275,6 +275,9 @@ flame graphs - [0x](https://github.com/davidmarkclements/0x), [cpu](https://gith
 [standard.js](https://github.com/feross/standard) - JavaScript Style Guide, with linter & automatic code fixer    
 queue and job management - [bull](https://github.com/OptimalBits/bull), [kue](https://github.com/Automattic/kue), [celery](https://github.com/celery/celery)    
 [FlameScope](https://github.com/Netflix/flamescope)    
+flow - Static type checker for javascript [web](https://flow.org/), [github](https://github.com/facebook/flow)    
+[unstated](https://github.com/jamiebuilds/unstated) - state management for react apps     
+
 
 
 ## Telemetry ##
