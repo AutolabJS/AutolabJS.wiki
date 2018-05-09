@@ -2,6 +2,23 @@ The desirable features for the AutoLabJS software are listed below in the descen
 
 1. Create a regular MySQL user with rights over the AutolabJS database. Using `root` database user is a HUGE HUGE security hole. 
 1. Use [nodemon](https://github.com/remy/nodemon) to help restart the AutolabJS components upon reconfiguration. The suggested command is: `nodemon --watch <config_dir> --watch <code_dir> main_server.js`. This only requires changing the last command in docker-entrypoint.sh scripts.    
+1. Right now, we have a dedicated `log/` directory. Along the similar lines, can we have a dedicated `data/` directory? Such a directory can have the following sub-directories.
+    ```
+    {{ install_dir }}/data/
+        submissions/       #lab submissions
+        gitlab             #gitlab data
+        mysql              #mysql data
+    ```
+    Moving data to this directory makes the following directories to contain pure code and keys.
+    ```
+    {{ install_dir }}/
+        main_server/
+        load_balancer/
+        execution_nodes/
+    ```
+    Once we move out the keys, we can have the pure code directories that can be easily updated.
+
+1. We are forced to use sequential execution of Ansible playbook because of access to RootCA serial file. We need to restore the property of concurrent Ansible installation.
 1. Timeout (3 minutes) pending evaluations in all the autolab components; timeouts avoid deadlocks. Autolabcli already has the timeout incorporated in it.
 1. User cancels an evaluation request. See [issue #125](https://github.com/AutolabJS/AutolabJS/issues/125)
 1. The code for checking the lab status (on main server) should consider four different states of a lab:     
@@ -11,6 +28,7 @@ The desirable features for the AutoLabJS software are listed below in the descen
     **expired**: the lab is finished and will no longer record the results of evaluations to scoreboard; the software still permits evaluations of students (status = 0, penalty = 0)      
     The evaluation is to be submitted only if the lab belongs to current, late or expired. Conversely, the evaluation should not be permitted for scheduled labs.
 1. We can use Alpine Linux to reduce the container image sizes. See [alpine-node](https://hub.docker.com/r/mhart/alpine-node/), [alpine-java](https://hub.docker.com/r/anapsix/alpine-java/) and [alpine-mysql]().    
+1. Migrate the tests/install.sh away from keys.sh to Ansible playbook-based (keys.yml) install.    
 1. After every evaluation in an execution node, the *results/* directory need to be committed back to the student repository.
 1. Show server time in the top-menu with a clock ticking. Use moment.js on the client side to fulfill this requirement.
 1. status check on execution nodes to avoid problems during reboot of load balancer. See issue [78](https://github.com/AutolabJS/AutolabJS/issues/78).
