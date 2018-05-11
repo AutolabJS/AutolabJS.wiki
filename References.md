@@ -234,6 +234,7 @@ node plugin systems - [Architect](https://github.com/c9/architect), comparison -
 TOML - Simple ini-style config language [github](https://github.com/toml-lang/toml), [toml-node](https://github.com/BinaryMuse/toml-node)     
 Comparison of config formats - [review](https://www.zionandzion.com/json-vs-xml-vs-toml-vs-cson-vs-yaml/), [editorial review](http://www.drdobbs.com/web-development/after-xml-json-then-what/240151851), [FAQ](https://github.com/crdoconnor/strictyaml/blob/master/FAQ.rst), [toml vs yaml example](https://gist.github.com/cdsousa/9c98897595177ed322b24643af4b68ce)    
 (lesson: use YAML for AutolabJS Config and let the custom ConfigParser read YAML and generate JSON config for all the AutolabJS components)
+[isomorphic-git](https://github.com/isomorphic-git/isomorphic-git) - pure JS implementation of git for node and browsers     
 
 ## Secure VMs ##
 https://susestudio.com/    
