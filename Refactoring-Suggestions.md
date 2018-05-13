@@ -31,6 +31,7 @@
     1. A labs.js to rename a lab, request a revaluation etc. and to show active status, penalty, scoreboard etc.(read from labs.json)
     1. An admin.js (already present) keeping in mind the limited access a normal user should have.
 * All API calls must be converted from simplex to duplex.
+* Refactor the socket.io service interface of the main server to HTTP REST interface. See [issue #300](https://github.com/AutolabJS/AutolabJS/issues/300)    
 * Improve Cookie Generation.
 * Rename flag and other temporary variables to something which is easier to understand. 
   eg. var isValidLab
