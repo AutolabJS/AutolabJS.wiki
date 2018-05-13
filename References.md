@@ -1,4 +1,5 @@
 ## Reference Architectures ##
+Submitty - an open source programming assignment submission system [website](http://submitty.org/), [github](https://github.com/Submitty/Submitty)    
 http://web-cat.org/cta13     
 http://web-cat.org/    
 http://web-cat.org/group/web-cat    
