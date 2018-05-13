@@ -1,3 +1,5 @@
+The idea is to have a master config file which will be either in [TOML](https://github.com/toml-lang/toml) or ini configuration format. This file will be used by the `configgenerator` module to generate the configuration files for all the modules. The output of `configgenerator` can be in json format.
+
 Consider the following libraries for Config Parser and Generator.
 1. [node-convict](https://github.com/mozilla/node-convict) - a configuration management library from Mozilla. The code quality seems good. (npm install convict)
 1. [node-config](https://github.com/lorenwest/node-config) - another popular configuration manager; a bit outdated software development model. (npm install config) 
