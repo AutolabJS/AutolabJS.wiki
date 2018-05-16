@@ -23,3 +23,8 @@ Assumptions when devising a mechanism for addition/removal of nodes -
             add node to queue
 
 4. Use Docker swarm for dynamic creation and destruction of execution nodes.
+
+### References
+1. See the plugin architecture of **botpress**    
+    [botpress](https://botpress.io/) - wordpress-like bot creation framework [github]
+1. node plugin systems - [Architect](https://github.com/c9/architect), comparison - [1](https://mario.fyi/dependency-injection-in-node-js-and-other-architectural-patterns/), [2](https://medium.com/@ohbytheway/architecture-using-architect-8c8bb7d0277a)    
