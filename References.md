@@ -22,6 +22,7 @@ MIT tools:
 
 ## Complementary Code Components ##
 [Codalab](https://github.com/codalab) - platform for executing code for reproducible research; can use parts of this project in ours.    
+[botpress](https://botpress.io/) - wordpress-like bot creation framework [github](https://github.com/botpress/botpress)    
 [electron](https://electron.atom.io/) - cross platform desktop apps (use for installation), GUI for autolabcli, [review](http://www.codemag.com/article/1603041)    
 signal - an open source secure communication library and application [github](https://github.com/signalapp), [signal-protocol-js](https://github.com/signalapp/libsignal-protocol-javascript), [docs](https://signal.org/docs/)    
 [dat](http://datproject.org/) - distributed, secure P2P file system [node.js module](https://github.com/datproject/dat-node), [website](https://datproject.org/), [dat library and cli](https://github.com/datproject/dat)           
