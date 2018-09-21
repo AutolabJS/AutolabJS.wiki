@@ -1,5 +1,10 @@
 The desirable features for the AutoLabJS software are listed below in the descending order of priority.    
 
+1. Create a load shedding / management module that can manage peak loads. The system works under two modes: normal and peak mode. In peak mode, the following limits will be placed on the number of evaluation requests submitted,
+    * A maximum of k (with k >= 1) requests per user in one peak session.
+    * A maximum outstanding requests of l (l < max. possible supported requests) at any time. All new requests beyond this point are promptly denied.
+    * No acceptance of new requests while an evaluation request is pending.
+
 1. Create a regular MySQL user with rights over the AutolabJS database. Using `root` database user is a HUGE HUGE security hole. 
 1. Use [nodemon](https://github.com/remy/nodemon) to help restart the AutolabJS components upon reconfiguration. The suggested command is: `nodemon --watch <config_dir> --watch <code_dir> main_server.js`. This only requires changing the last command in docker-entrypoint.sh scripts.    
 1. Right now, we have a dedicated `log/` directory. Along the similar lines, can we have a dedicated `data/` directory? Such a directory can have the following sub-directories.
