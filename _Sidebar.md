@@ -12,6 +12,7 @@
 
 ### Developer Documentation ###
 + [Coding Standards](https://github.com/AutolabJS/AutolabJS/wiki/Coding-Standards)
++ [Development Workflow](https://github.com/AutolabJS/AutolabJS/wiki/Development-Workflow)
 + [Branch History](https://github.com/AutolabJS/AutolabJS/wiki/Branch-History)  
 + [Architecture](https://github.com/AutolabJS/AutolabJS/wiki/Application-Architecture)   
     + [Proposed Architecture](https://github.com/AutolabJS/AutolabJS/wiki/Proposed-Architecture)    
