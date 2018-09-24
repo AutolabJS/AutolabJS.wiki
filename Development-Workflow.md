@@ -1,0 +1,1 @@
+Suggested development workflow for future developers of AutolabJS.
