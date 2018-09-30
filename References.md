@@ -176,6 +176,7 @@ good logging practices - [from Java world](https://stackify.com/java-logging-bes
 debug - most popular JS logging module [github](https://github.com/visionmedia/debug) [npm](https://www.npmjs.com/package/debug)    
 [morgan - HTTP request logger](https://www.npmjs.com/package/morgan)    
 [sequelize](http://docs.sequelizejs.com/en/v3/) - ORM library    
+[keyv](https://github.com/lukechilds/keyv) - Simple key-value storage with support for redis, mongo, sqlite, mysql, postgres     
 [crypto-js](https://github.com/brix/crypto-js) - javascript library of crypto standards    
 [node-sodium](https://github.com/paixaop/node-sodium), [libsodium](https://github.com/jedisct1/libsodium.js) - nodejs wrappers for NaCl library    
 OpenPGP in JS - [code](https://github.com/openpgpjs/openpgpjs), [website](https://openpgpjs.org/)    
