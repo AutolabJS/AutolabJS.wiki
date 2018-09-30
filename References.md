@@ -131,6 +131,7 @@ process managers for node apps - [pm2](https://github.com/keymetrics/pm2), [hote
 
 
 ## JS Libraries ##
+[awesome-nodejs](https://github.com/sindresorhus/awesome-nodejs)    
 [Commander - commandline interfaces in node.js](https://github.com/tj/commander.js)    
 other CLI libraries for node.js - vorpal.js, vantage.js, caporal.js.   
 [inquirer](https://github.com/sboudrias/Inquirer.js) - A collection of common interactive command line user interfaces.    
