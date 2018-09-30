@@ -70,7 +70,6 @@ zeroMQ - [home](http://zeromq.org/), [message matching](http://zeromq.org/whitep
 [deepstream](https://github.com/deepstreamIO/deepstream.io) - real-time messaging library        
 [SocketCluster](https://github.com/SocketCluster/socketcluster)    
 JSON Web Tokens - [tutorial1](https://medium.com/vandium-software/5-easy-steps-to-understanding-json-web-tokens-jwt-1164c0adfcec), [tutorial2](https://scotch.io/tutorials/the-anatomy-of-a-json-web-token), [node-jsonwebtoken](https://github.com/auth0/node-jsonwebtoken), [njwt](https://github.com/jwtk/njwt), [jsonwebtoken](https://www.jsonwebtoken.io/), [jwt](https://jwt.io/)    
-[lowdb](https://github.com/typicode/lowdb) - JSON based DB storing to file system (perfect for configuration)    
 http://alternativeto.net/software/gitlab/    
 [Buildkite](https://buildkite.com/) - OSS alternative to Gitlab CI-runner    
 https://github.com/education/classroom-desktop    
@@ -176,7 +175,8 @@ good logging practices - [from Java world](https://stackify.com/java-logging-bes
 debug - most popular JS logging module [github](https://github.com/visionmedia/debug) [npm](https://www.npmjs.com/package/debug)    
 [morgan - HTTP request logger](https://www.npmjs.com/package/morgan)    
 [sequelize](http://docs.sequelizejs.com/en/v3/) - ORM library    
-[keyv](https://github.com/lukechilds/keyv) - Simple key-value storage with support for redis, mongo, sqlite, mysql, postgres     
+[keyv](https://github.com/lukechilds/keyv) - Simple key-value storage with support for cache, redis, mongo, sqlite, mysql, postgres     
+[lowdb](https://github.com/typicode/lowdb) - JSON based DB storing to file system (perfect for configuration)    
 [crypto-js](https://github.com/brix/crypto-js) - javascript library of crypto standards    
 [node-sodium](https://github.com/paixaop/node-sodium), [libsodium](https://github.com/jedisct1/libsodium.js) - nodejs wrappers for NaCl library    
 OpenPGP in JS - [code](https://github.com/openpgpjs/openpgpjs), [website](https://openpgpjs.org/)    
@@ -239,6 +239,7 @@ TOML - Simple ini-style config language [github](https://github.com/toml-lang/to
 Comparison of config formats - [review](https://www.zionandzion.com/json-vs-xml-vs-toml-vs-cson-vs-yaml/), [editorial review](http://www.drdobbs.com/web-development/after-xml-json-then-what/240151851), [FAQ](https://github.com/crdoconnor/strictyaml/blob/master/FAQ.rst), [toml vs yaml example](https://gist.github.com/cdsousa/9c98897595177ed322b24643af4b68ce)    
 (lesson: use YAML for AutolabJS Config and let the custom ConfigParser read YAML and generate JSON config for all the AutolabJS components)
 [isomorphic-git](https://github.com/isomorphic-git/isomorphic-git) - pure JS implementation of git for node and browsers     
+[js-git](https://github.com/creationix/js-git) and [js-github](https://github.com/creationix/js-github)    
 
 ## Secure VMs ##
 https://susestudio.com/    
