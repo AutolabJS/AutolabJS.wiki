@@ -36,7 +36,7 @@ The desirable features for the AutoLabJS software are listed below in the descen
 1. We can use Alpine Linux to reduce the container image sizes. See [alpine-node](https://hub.docker.com/r/mhart/alpine-node/), [alpine-java](https://hub.docker.com/r/anapsix/alpine-java/) and [alpine-mysql]().    
 1. Migrate the tests/install.sh away from keys.sh to Ansible playbook-based (keys.yml) install.    
 1. After every evaluation in an execution node, the *results/* directory need to be committed back to the student repository.
-1. Show server time in the top-menu with a clock ticking. Use moment.js on the client side to fulfill this requirement.
+1. Show server time in the top-menu with a clock ticking. Use moment.js (or) [luxon](https://github.com/moment/luxon) on the client side to fulfill this requirement.
 1. status check on execution nodes to avoid problems during reboot of load balancer. See issue [78](https://github.com/AutolabJS/AutolabJS/issues/78).
 1. We can install and configure ufw firewall with the necessary port openings for AutolabJS. The firewall setting management must be integrated into ansible-playbook.
 1. We can use the [ansible provisioning system inside vagrant](https://www.vagrantup.com/docs/provisioning/ansible.html) to create a repeatable, easy to deploy development and installation environment. At present, [vagrant.sh](https://github.com/prasadtalasila/JavaAutolab/blob/master/deploy/dev_setup/vagrant.sh) is doing that job.
