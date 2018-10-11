@@ -173,7 +173,7 @@ cucumber [github](https://github.com/cucumber/cucumber-js) [website](https://cuc
 [winston](https://github.com/winstonjs/winston) - multi-transport logger    
 [express-winston](https://github.com/bithavoc/express-winston) - winston logger for express server    
 good logging practices - [from Java world](https://stackify.com/java-logging-best-practices/), [node.js world](https://blog.risingstack.com/node-js-logging-tutorial/)    
-debug - most popular JS logging module [github](https://github.com/visionmedia/debug) [npm](https://www.npmjs.com/package/debug)    
+debug - most popular JS logging module [github](https://github.com/visionmedia/debug) [npm](https://www.npmjs.com/package/debug), [njsTrace](https://github.com/ValYouW/njsTrace)    
 [morgan - HTTP request logger](https://www.npmjs.com/package/morgan)    
 [sequelize](http://docs.sequelizejs.com/en/v3/) - ORM library    
 [keyv](https://github.com/lukechilds/keyv) - Simple key-value storage with support for cache, redis, mongo, sqlite, mysql, postgres     
