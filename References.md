@@ -89,6 +89,8 @@ GitLab may be heavily for some installations. For lightweight alternatives, see 
 loki.js - lightweight NoSQL DB for Node.js and Browser [website](https://github.com/techfort/LokiJS) and [GitHub](https://github.com/techfort/LokiJS)    
 [Blessed](https://github.com/chjj/blessed) - ncurses like terminal library for node.js.      
 [plagiarism detector in python](https://github.com/dilawar/sniffer)    
+[fx](https://github.com/antonmedv/fx) - CLI json prettifier and explorer written in JS    
+
 
 ## Test Generators ##
 https://randoop.github.io/randoop/    
