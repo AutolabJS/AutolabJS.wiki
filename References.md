@@ -23,14 +23,15 @@ MIT tools:
 ## Complementary Code Components ##
 [Codalab](https://github.com/codalab) - platform for executing code for reproducible research; can use parts of this project in ours.    
 [botpress](https://botpress.io/) - wordpress-like bot creation framework [github](https://github.com/botpress/botpress)    
-[electron](https://electron.atom.io/) - cross platform desktop apps (use for installation), GUI for autolabcli, [review](http://www.codemag.com/article/1603041)    
+[pkg](https://github.com/zeit/pkg) - A packaging system to produce binary from node.js application. This can be used to simplify the deployment of all the AutolabJS components, especially the execution nodes.    
 signal - an open source secure communication library and application [github](https://github.com/signalapp), [signal-protocol-js](https://github.com/signalapp/libsignal-protocol-javascript), [docs](https://signal.org/docs/)    
 [dat](http://datproject.org/) - distributed, secure P2P file system [node.js module](https://github.com/datproject/dat-node), [website](https://datproject.org/), [dat library and cli](https://github.com/datproject/dat)           
-[IPFS](https://github.com/ipfs) - P2P secure hypermedia, file distribution system and name lookup system    
+[IPFS](https://github.com/ipfs) - P2P secure hypermedia, file distribution system and name lookup system. A peer-to-peer hypermedia protocol to make the web faster, safer, and more open.    
 git servers - [gitolite](https://github.com/sitaramc/gitolite), [NodeJS-Git-Server](https://github.com/stackdot/NodeJS-Git-Server)    
 [ionic framework](http://ionicframework.com/) - build native apps using web technologies    
 [gittorrent](https://github.com/cjb/GitTorrent) - A decentralization of GitHub using BitTorrent and Bitcoin    
-[IPFS](http://ipfs.io/) - A peer-to-peer hypermedia protocol to make the web faster, safer, and more open.    
+[carlo](https://github.com/GoogleChromeLabs/carlo) - Web view for Node applications via Google Chrome    
+[electron](https://electron.atom.io/) - cross platform desktop apps (use for installation), GUI for autolabcli, [review](http://www.codemag.com/article/1603041)    
 [Blockstack](https://blockstack.org) - Distributed P2P web with distributed DNS, PKI    [Blockstack-core](https://github.com/blockstack/blockstack-core), [blockstack organization](https://github.com/blockstack)    
 docker-node: [github](https://github.com/nodejs/docker-node), [docker hub](https://hub.docker.com/_/node/)    
 [Netflix Conductor](https://netflix.github.io/conductor/) - process workflow orchestrator for microservices    
