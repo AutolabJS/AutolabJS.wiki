@@ -1,5 +1,6 @@
 The desirable features for the AutoLabJS software are listed below in the descending order of priority.    
 
+1. Use [consul](https://www.consul.io/) for service discovery and configuration distribution.
 1. Create a load shedding / management module that can manage peak loads. The system works under two modes: normal and peak mode. In peak mode, the following limits will be placed on the number of evaluation requests submitted,
     * A maximum of k (with k >= 1) requests per user in one peak session.
     * A maximum outstanding requests of h (h < max. possible supported requests) at any time. All new requests beyond this point are promptly denied.
@@ -56,7 +57,9 @@ The desirable features for the AutoLabJS software are listed below in the descen
 1. The project components (main_server.js, load_balancer.js and execution_server.js) currently uses too much of low-level logic. We can create application-specific objects and use the [lodash](https://lodash.com/docs/) library to manage all the data structures.
 1. During refactoring, consolidating all HTTPS options to one library object. See issue [118](https://github.com/AutolabJS/AutolabJS/issues/118).
 1. We can use [glances](https://nicolargo.github.io/glances/) to monitor the AutolabJS server. A tutorial on setup and monitoring steps for AutolabJS would be helpful.    
-It might be better to put the glances installation in [dependencies.yml]() and have an Ansible script to manage the glances.
+It might be better to put the glances installation in [dependencies.yml](https://github.com/AutolabJS/AutolabJS/blob/dev/deploy/plays/dependencies.yml) and have an Ansible script to manage the glances.    
+    In case glances is not found useful, try [collectd](https://collectd.org/).
+1. Use [statsd](https://github.com/etsy/statsd) for metric collection. See for a [list of clients](https://github.com/etsy/statsd/wiki). Remember that [prometheus](https://github.com/prometheus/prometheus) and [its client](https://www.npmjs.com/package/prom-client) are way more popular and well maintained than statsd.
 1. Replace MySQL with either [mariadb](https://hub.docker.com/r/_/mariadb/) or [postgres](https://hub.docker.com/_/postgres/).
 1. Give helpful debug log messages for two frequent mistakes -- missing file, missing directory, improper evaluation setup etc. See issue [185](https://github.com/AutolabJS/AutolabJS/issues/185).    
 1. Preserve the last entered form settings on the submit form page. This would reduce the submission work for the student. Use cookies for this feature. See libraries - [cookies.js](https://developer.mozilla.org/en-US/docs/Web/API/Document/cookie/Simple_document.cookie_framework), [scott hamper](https://www.npmjs.com/package/cookies-js).    
