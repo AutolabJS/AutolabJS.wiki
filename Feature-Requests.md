@@ -2,9 +2,10 @@ The desirable features for the AutoLabJS software are listed below in the descen
 
 ## Installation ##
 1. Write configparsers. One configparser is to take in a complete config in yml file and generate separate json configs for all the AutolabJS installation and run-time; use [nconf](https://github.com/indexzero/nconf) package for global config parser. Another configparser is to read json configs and help run the AutolabJS components; Use [rc](https://github.com/dominictarr/rc) for the second config parser.
-1. Use [consul](https://www.consul.io/) for service discovery and configuration distribution.
+    * For now, the job has been done with Ansible's Jinja2 templates.
 1. Add the [restart script](https://github.com/AutolabJS/AutolabJS/blob/master/deploy/autolab-restart.sh) to init.d / rc.d system service so that it can automatically start autolab components in correct order.     
-1. Create a regular MySQL user with rights over the AutolabJS database. Using `root` database user is a HUGE HUGE security hole. 
+1. We can install and configure ufw firewall with the necessary port openings for AutolabJS. The firewall setting management must be integrated into ansible-playbook.
+1. Ansible playbook to check the port availability at the beginning of the installation setup. 
 1. Use [nodemon](https://github.com/remy/nodemon) to help restart the AutolabJS components upon reconfiguration. The suggested command is: `nodemon --watch <config_dir> --watch <code_dir> main_server.js`. This only requires changing the last command in docker-entrypoint.sh scripts.    
 1. Right now, we have a dedicated `log/` directory. Along the similar lines, can we have a dedicated `data/` directory? Such a directory can have the following sub-directories.
     ```
@@ -24,10 +25,14 @@ The desirable features for the AutoLabJS software are listed below in the descen
 
 1. Change the install location of node modules. This is possible using `npm config`. For a tutorial, see [here](https://www.sitepoint.com/beginners-guide-node-package-manager/). If we can reuse node modules across containers, that saves us a lot of space and install time.
 1. Automated update script. Again, this would ideally be an Ansible package.
+1. Simplified, one step installation procedure along the lines of docker installation script (see issue [131](https://github.com/AutolabJS/AutolabJS/issues/131)). The installation and dynamic configuration of [Eclipse Che](https://www.eclipse.org/che/) and [CodaLab](https://github.com/codalab/codalab-competitions) are worth emulating.    
+1. A script to check for installation problems. This verification script would be run immediately after installation, addition of new execution nodes or with reconfiguration of any of the AutolabJS components. This would ideally be an [Ansible Tower](https://www.ansible.com/tower)-based package.
+1. graceful failure and restart of development installation script (see issue [132](https://github.com/AutolabJS/AutolabJS/issues/132)).    
+1. Use [consul](https://www.consul.io/) for service discovery and configuration distribution.
+1. Create a regular MySQL user with rights over the AutolabJS database. Using `root` database user is a HUGE HUGE security hole. 
 1. We are forced to use sequential execution of Ansible playbook because of access to RootCA serial file. We need to restore the property of concurrent Ansible installation.
 1. We can use Alpine Linux to reduce the container image sizes. See [alpine-node](https://hub.docker.com/r/mhart/alpine-node/), [alpine-java](https://hub.docker.com/r/anapsix/alpine-java/) and [alpine-mysql]().    
 1. Migrate the tests/install.sh away from keys.sh to Ansible playbook-based (keys.yml) install.    
-1. We can install and configure ufw firewall with the necessary port openings for AutolabJS. The firewall setting management must be integrated into ansible-playbook.
 1. We can use the [ansible provisioning system inside vagrant](https://www.vagrantup.com/docs/provisioning/ansible.html) to create a repeatable, easy to deploy development and installation environment. At present, [vagrant.sh](https://github.com/prasadtalasila/JavaAutolab/blob/master/deploy/dev_setup/vagrant.sh) is doing that job.
 1. Configure gitlab api rate limits to enable rapid batch processing of course enrolment.
 1. Updates to Ansible installation setup. 
@@ -42,9 +47,6 @@ It might be better to put the glances installation in [dependencies.yml](https:/
 1. Use [statsd](https://github.com/etsy/statsd) for metric collection. See for a [list of clients](https://github.com/etsy/statsd/wiki). Remember that [prometheus](https://github.com/prometheus/prometheus) and [its client](https://www.npmjs.com/package/prom-client) are way more popular and well maintained than statsd.
 1. Replace MySQL with either [mariadb](https://hub.docker.com/r/_/mariadb/) or [postgres](https://hub.docker.com/_/postgres/).
 1. Move environment variables of docker containers to either Dockerfile using ENV command or to docker-entrypoint.sh script. See documentation for [ENV](https://docs.docker.com/engine/reference/builder/#env) and [docker-entrypoint](https://docs.docker.com/engine/userguide/eng-image/dockerfile_best-practices/#entrypoint) approaches.
-1. Simplified, one step installation procedure along the lines of docker installation script (see issue [131](https://github.com/AutolabJS/AutolabJS/issues/131)). The installation and dynamic configuration of [Eclipse Che](https://www.eclipse.org/che/) and [CodaLab](https://github.com/codalab/codalab-competitions) are worth emulating.    
-1. A script to check for installation problems. This verification script would be run immediately after installation, addition of new execution nodes or with reconfiguration of any of the AutolabJS components. This would ideally be an [Ansible Tower](https://www.ansible.com/tower)-based package.
-1. graceful failure and restart of development installation script (see issue [132](https://github.com/AutolabJS/AutolabJS/issues/132)).    
 1. An *orchestrator/agent* component in a computer that runs execution nodes. The orchestrator can create / start / stop / destroy the execution nodes on demand from load balancer. This orchestrator is to be implemented using either [docker-compose](https://github.com/docker/compose) or [ansible](https://github.com/ansible/ansible/)    
 1. A portable *orchestrator/agent* component put on a live Linux distribution with a ready to run status. The security requirements must still be satisfied. Checkout CoreOS containerized linux for this purpose.    
 1. Provision for environment variables where ever needed. No hard coding of filenames. Even magic constants, if any, will become environment variables.
@@ -57,7 +59,9 @@ It might be better to put the glances installation in [dependencies.yml](https:/
 1. Create a load shedding / management module that can manage peak loads. The system works under two modes: normal and peak mode. In peak mode, the following limits will be placed on the number of evaluation requests submitted,
     * A maximum of k (with k >= 1) requests per user in one peak session.
     * A maximum outstanding requests of h (h < max. possible supported requests) at any time. All new requests beyond this point are promptly denied.
-    * No acceptance of new requests while an evaluation request is pending.
+    * No acceptance of new requests while an evaluation request is pending.    
+
+   For now, a simple hack would be to provide a stock response from load balancer when the queue size reaches a maximum configured limit. The response can be a template answer which can be generated.
 1. The status result from load balancer sometimes takes too long to gather. It may be better to run this periodically in the load balancer and store the result in a node-cache / local variable. When ever status request comes, we can serve the result from this cached value.
 1. Timeout (3 minutes) pending evaluations in all the autolab components; timeouts avoid deadlocks. Autolabcli already has the timeout incorporated in it.
 1. User cancels an evaluation request. See [issue #125](https://github.com/AutolabJS/AutolabJS/issues/125)
