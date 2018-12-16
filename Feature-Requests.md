@@ -1,8 +1,7 @@
 The desirable features for the AutoLabJS software are listed below in the descending order of priority.    
 
 ## Installation ##
-1. Write configparsers. One configparser is to take in a complete config in yml file and generate separate json configs for all the AutolabJS installation and run-time; use [nconf](https://github.com/indexzero/nconf) package for global config parser. Another configparser is to read json configs and help run the AutolabJS components; Use [rc](https://github.com/dominictarr/rc) for the second config parser.
-    * For now, the job has been done with Ansible's Jinja2 templates.
+1. Write configparsers using Ansible's Jinja2 templates. Ansible [AWX](https://github.com/ansible/awx) project can be used to receive user configuration inputs and then deploy AutolabJS. If we want to program even the user input collection, we can use either [Tower CLI](https://github.com/ansible/tower-cli) or [Ansible Runner](https://github.com/ansible/ansible-runner). Ansible AWX is a mix of Node.js server with Python libraries for instrumenting the Ansible backend. Even if we write a solution from scratch, it would be a poorly maintained version of the same architecture and tech stack. Where ever you can, remember to reuse the roles from [Ansible Galaxy](https://github.com/ansible/galaxy).
 1. Add the [restart script](https://github.com/AutolabJS/AutolabJS/blob/master/deploy/autolab-restart.sh) to init.d / rc.d system service so that it can automatically start autolab components in correct order.     
 1. We can install and configure ufw firewall with the necessary port openings for AutolabJS. The firewall setting management must be integrated into ansible-playbook.
 1. Ansible playbook to check the port availability at the beginning of the installation setup. 
@@ -52,6 +51,7 @@ It might be better to put the glances installation in [dependencies.yml](https:/
 1. Provision for environment variables where ever needed. No hard coding of filenames. Even magic constants, if any, will become environment variables.
 1. One click option to put the software in maintenance mode and bring the software back to active mode. The modes to be supported are: active, maintenance, shutdown.
 1. Add valid SSL certificates from [letsencrypt](https://letsencrypt.org/).    
+1. Write configparsers. One configparser is to take in a complete config in yml file and generate separate json configs for all the AutolabJS installation and run-time; use [nconf](https://github.com/indexzero/nconf) package for global config parser. Another configparser is to read json configs and help run the AutolabJS components; Use [rc](https://github.com/dominictarr/rc) for the second config parser.
 
 
 
