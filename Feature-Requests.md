@@ -1,12 +1,12 @@
 The desirable features for the AutoLabJS software are listed below in the descending order of priority.    
 
 ## Installation ##
-1. Write configparsers using Ansible's Jinja2 templates. Ansible [AWX](https://github.com/ansible/awx) project can be used to receive user configuration inputs and then deploy AutolabJS. If we want to program even the user input collection, we can use either [Tower CLI](https://github.com/ansible/tower-cli) or [Ansible Runner](https://github.com/ansible/ansible-runner). Ansible AWX is a mix of Node.js server with Python libraries for instrumenting the Ansible backend. Even if we write a solution from scratch, it would be a poorly maintained version of the same architecture and tech stack. Where ever you can, remember to reuse the roles from [Ansible Galaxy](https://github.com/ansible/galaxy). See [doc links](https://www.reddit.com/r/ansible/comments/8v76ns/ansible_awx_training_course_videos/) for AWX.    
-   If we want a simpler graphical setup than AWX, then [ara](https://github.com/openstack/ara) is an option. Do remember to read the security pitfalls of AWX on [hackernews](https://news.ycombinator.com/item?id=15450594).
-1. Add the [restart script](https://github.com/AutolabJS/AutolabJS/blob/master/deploy/autolab-restart.sh) to init.d / rc.d system service so that it can automatically start autolab components in correct order.     
 1. We can install and configure ufw firewall with the necessary port openings for AutolabJS. The firewall setting management must be integrated into ansible-playbook.
 1. Ansible playbook to check the port availability at the beginning of the installation setup. 
+1. Ansible playbook to setup the cron job at the end of the installation setup. 
+1. Add the [restart script](https://github.com/AutolabJS/AutolabJS/blob/master/deploy/autolab-restart.sh) to init.d / rc.d system service so that it can automatically start autolab components in correct order.     
 1. Use [nodemon](https://github.com/remy/nodemon) to help restart the AutolabJS components upon reconfiguration. The suggested command is: `nodemon --watch <config_dir> --watch <code_dir> main_server.js`. This only requires changing the last command in docker-entrypoint.sh scripts.    
+   We have to be careful about hot reconfiguration. A restart will discard all the pending evaluations.
 1. Right now, we have a dedicated `log/` directory. Along the similar lines, can we have a dedicated `data/` directory? Such a directory can have the following sub-directories.
     ```
     {{ install_dir }}/data/
@@ -26,6 +26,8 @@ The desirable features for the AutoLabJS software are listed below in the descen
 1. Change the install location of node modules. This is possible using `npm config`. For a tutorial, see [here](https://www.sitepoint.com/beginners-guide-node-package-manager/). If we can reuse node modules across containers, that saves us a lot of space and install time.
 1. Automated update script. Again, this would ideally be an Ansible package.
 1. Simplified, one step installation procedure along the lines of docker installation script (see issue [131](https://github.com/AutolabJS/AutolabJS/issues/131)). The installation and dynamic configuration of [Eclipse Che](https://www.eclipse.org/che/) and [CodaLab](https://github.com/codalab/codalab-competitions) are worth emulating.    
+1. Write configparsers using Ansible's Jinja2 templates. Ansible [AWX](https://github.com/ansible/awx) project can be used to receive user configuration inputs and then deploy AutolabJS. If we want to program even the user input collection, we can use either [Tower CLI](https://github.com/ansible/tower-cli) or [Ansible Runner](https://github.com/ansible/ansible-runner). Ansible AWX is a mix of Node.js server with Python libraries for instrumenting the Ansible backend. Even if we write a solution from scratch, it would be a poorly maintained version of the same architecture and tech stack. Where ever you can, remember to reuse the roles from [Ansible Galaxy](https://github.com/ansible/galaxy). See [doc links](https://www.reddit.com/r/ansible/comments/8v76ns/ansible_awx_training_course_videos/) for AWX.    
+   If we want a simpler graphical setup than AWX, then [ara](https://github.com/openstack/ara) is an option. Do remember to read the security pitfalls of AWX on [hackernews](https://news.ycombinator.com/item?id=15450594).
 1. A script to check for installation problems. This verification script would be run immediately after installation, addition of new execution nodes or with reconfiguration of any of the AutolabJS components. This would ideally be an [Ansible Tower](https://www.ansible.com/tower)-based package.
 1. graceful failure and restart of development installation script (see issue [132](https://github.com/AutolabJS/AutolabJS/issues/132)).    
 1. Use [consul](https://www.consul.io/) for service discovery and configuration distribution.
