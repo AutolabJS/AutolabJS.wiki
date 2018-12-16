@@ -1,6 +1,7 @@
 The desirable features for the AutoLabJS software are listed below in the descending order of priority.    
 
 ## Installation ##
+1. Migrate the hyperlinks of AutolabJS website to inventory and convert the webpage into a Jinja2 template. Auto construct the links to the latest and/or local correct versions.
 1. Where ever possible, configure hosts using `ansible_hostname` Ansible variable. Also use the same technique to avoid replacing the gitlab alias of Gitlab with that of IP address.
 1. We can install and configure ufw firewall with the necessary port openings for AutolabJS. The firewall setting management must be integrated into ansible-playbook.
 1. Ansible playbook to check the port availability at the beginning of the installation setup. 
