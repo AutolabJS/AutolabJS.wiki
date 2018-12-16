@@ -1,7 +1,8 @@
 The desirable features for the AutoLabJS software are listed below in the descending order of priority.    
 
 ## Installation ##
-1. Write configparsers using Ansible's Jinja2 templates. Ansible [AWX](https://github.com/ansible/awx) project can be used to receive user configuration inputs and then deploy AutolabJS. If we want to program even the user input collection, we can use either [Tower CLI](https://github.com/ansible/tower-cli) or [Ansible Runner](https://github.com/ansible/ansible-runner). Ansible AWX is a mix of Node.js server with Python libraries for instrumenting the Ansible backend. Even if we write a solution from scratch, it would be a poorly maintained version of the same architecture and tech stack. Where ever you can, remember to reuse the roles from [Ansible Galaxy](https://github.com/ansible/galaxy).
+1. Write configparsers using Ansible's Jinja2 templates. Ansible [AWX](https://github.com/ansible/awx) project can be used to receive user configuration inputs and then deploy AutolabJS. If we want to program even the user input collection, we can use either [Tower CLI](https://github.com/ansible/tower-cli) or [Ansible Runner](https://github.com/ansible/ansible-runner). Ansible AWX is a mix of Node.js server with Python libraries for instrumenting the Ansible backend. Even if we write a solution from scratch, it would be a poorly maintained version of the same architecture and tech stack. Where ever you can, remember to reuse the roles from [Ansible Galaxy](https://github.com/ansible/galaxy). See [doc links](https://www.reddit.com/r/ansible/comments/8v76ns/ansible_awx_training_course_videos/) for AWX.    
+   If we want a simpler graphical setup than AWX, then [ara](https://github.com/openstack/ara) is an option. Do remember to read the security pitfalls of AWX on [hackernews](https://news.ycombinator.com/item?id=15450594).
 1. Add the [restart script](https://github.com/AutolabJS/AutolabJS/blob/master/deploy/autolab-restart.sh) to init.d / rc.d system service so that it can automatically start autolab components in correct order.     
 1. We can install and configure ufw firewall with the necessary port openings for AutolabJS. The firewall setting management must be integrated into ansible-playbook.
 1. Ansible playbook to check the port availability at the beginning of the installation setup. 
@@ -21,7 +22,7 @@ The desirable features for the AutoLabJS software are listed below in the descen
         execution_nodes/
     ```
     Once we move out the keys, we can have the pure code directories that can be easily updated.
-
+1. Upgrade the travis setup to [Ubuntu Xenial 16.04](https://blog.travis-ci.com/2018-11-08-xenial-release).
 1. Change the install location of node modules. This is possible using `npm config`. For a tutorial, see [here](https://www.sitepoint.com/beginners-guide-node-package-manager/). If we can reuse node modules across containers, that saves us a lot of space and install time.
 1. Automated update script. Again, this would ideally be an Ansible package.
 1. Simplified, one step installation procedure along the lines of docker installation script (see issue [131](https://github.com/AutolabJS/AutolabJS/issues/131)). The installation and dynamic configuration of [Eclipse Che](https://www.eclipse.org/che/) and [CodaLab](https://github.com/codalab/codalab-competitions) are worth emulating.    
@@ -94,7 +95,7 @@ It might be better to put the glances installation in [dependencies.yml](https:/
 1. Keep track of AutolabJS services using [ELK Stack](http://logz.io/learn/complete-guide-elk-stack/). Add gitlab live check to status page. Gitlab has health check token and status check URLs for all the components available on https://<base-url>/admin/health_check.    
 1. We have a clean data and execution environment separation for Gitlab container. That is, one gitlab container can be thrown away and another one can be spawned with no loss of data. Such a clean separation is missing for other containers. Once separation exists, the components would run even with old containers and updating the components would be as easy as restarting a container.    
 1. Use ORM module in load balancer to interact with DB. A good use of ORM module would also protect the software against SQL injection attacks. See [Sequelize.js](http://docs.sequelizejs.com/en/v3/). Also migrate from MySQL to PostgreSQL. PostgreSQL supports JSON data type.
-1. Log support with various log-levels using [winston library](https://github.com/winstonjs/winston).
+1. Log support with various log-levels using [util/logger.js](https://github.com/AutolabJS/AutolabJS/blob/dev/util/logger.js) which is based on [winston library](https://github.com/winstonjs/winston).
 1. _lab name_, _commit hash_ and _programming language_ columns in scoreboard. The scoreboard would also have title showing the lab name. If possible, we can store the user names in the lab table. These user names can be queried from the Gitlab using Gitlab API. Once the user names are available, they can be displayed on the score board. The downloaded scoreboard csv must have all the columns displayed on the website.
 1. Simplify the directory structure for basic labs like "C Programming" and "Data Structures and Algorithms". If there is a lab composer for instructor, that would be useful.
 1. Document source code using [jsdoc](http://usejsdoc.org/).
