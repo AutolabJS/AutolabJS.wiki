@@ -4,6 +4,7 @@
 
 ### User Documentation ###
 + [Product Features](https://github.com/AutolabJS/AutolabJS/wiki/Product-Features)    
++ [AutolabJS v0.5.0 (unstable)](https://github.com/AutolabJS/AutolabJS/wiki/v0.5.0)
 + [AutolabJS v0.4.0](https://github.com/AutolabJS/AutolabJS/wiki/v0.4.0)
 + [AutolabJS v0.3.0](https://github.com/AutolabJS/AutolabJS/wiki/v0.3.0)
 + [AutolabJS v0.2.1](https://github.com/AutolabJS/AutolabJS/wiki/v0.2.1)
