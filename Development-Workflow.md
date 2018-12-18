@@ -26,7 +26,7 @@ Note: A new PR should have a passing build and the coverage should not drop.
 Remember that every commit should be meaningful and satisfies the requirements. Have a look at the [contribution guide](https://github.com/AutolabJS/AutolabJS/blob/master/CONTRIBUTING.md). 
 
 Remember to adhere to the [coding standards](https://github.com/AutolabJS/AutolabJS/wiki/Coding-Standards).
-and follow the [code of conduct](https://github.com/AutolabJS/AutolabJS/blob/master/CODE_OF_CONDUCT.md).
+and follow the [code of conduct](https://github.com/AutolabJS/AutolabJS/blob/master/CODE_OF_CONDUCT.md). We use [Fork, branch and PR](https://www.gun.io/blog/how-to-github-fork-branch-and-pull-request) model of code development.
 
 To give a brief overview of how to start you can start, you can follow the steps below in the given order: 
 
@@ -50,7 +50,7 @@ To give a brief overview of how to start you can start, you can follow the steps
 1. Alternatively, to start working without installation, you can open the    
    AutolabJS directory using your preferred IDE.  
 
-1. Once you are done making the changes to the code base, you can first         review your changes using the command
+1. Once you are done making the changes to the code base, you can first review your changes using the command
     ```shell
     git status
     ```
@@ -64,7 +64,7 @@ To give a brief overview of how to start you can start, you can follow the steps
     ```shell
     git commit -m <commit message>
     ```
-    Make sure to have a meaningful `commit message`. 
+    Make sure to have a meaningful `commit message`. Please see [this article](https://chris.beams.io/posts/git-commit/) on writing good commit messages.
 
 1. Finally you can push the commit to GitHub using the command 
     ```shell
