@@ -58,7 +58,15 @@ It might be better to put the glances installation in [dependencies.yml](https:/
 1. One click option to put the software in maintenance mode and bring the software back to active mode. The modes to be supported are: active, maintenance, shutdown.
 1. Add valid SSL certificates from [letsencrypt](https://letsencrypt.org/).    
 1. Write configparsers. One configparser is to take in a complete config in yml file and generate separate json configs for all the AutolabJS installation and run-time; use [nconf](https://github.com/indexzero/nconf) package for global config parser. Another configparser is to read json configs and help run the AutolabJS components; Use [rc](https://github.com/dominictarr/rc) for the second config parser.
-
+1. Ideal installation / update setup using vorpal.js.
+   ```shell
+   > pip install autolabjs-admin
+   >autolabjs-admin download <version>
+   >autolabjs-admin configure
+   >autolabjs-admin install-deps
+   >autolabjs-admin install
+   >autolabjs-admin install enodes
+   ```
 
 
 ## Other Improvements ##
