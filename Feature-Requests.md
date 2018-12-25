@@ -7,6 +7,7 @@ The desirable features for the AutoLabJS software are listed below in the descen
 1. Ansible playbook to check the port availability at the beginning of the installation setup. 
 1. Ansible playbook to setup the cron job at the end of the installation setup. 
 1. Add the [restart script](https://github.com/AutolabJS/AutolabJS/blob/master/deploy/autolab-restart.sh) to init.d / rc.d system service so that it can automatically start autolab components in correct order.     
+1. Fix the problems in the deployment tests. See the [issue #317](https://github.com/AutolabJS/AutolabJS/issues/317).
 1. Use [nodemon](https://github.com/remy/nodemon) to help restart the AutolabJS components upon reconfiguration. The suggested command is: `nodemon --watch <config_dir> --watch <code_dir> main_server.js`. This only requires changing the last command in docker-entrypoint.sh scripts.    
    We have to be careful about hot reconfiguration. A restart will discard all the pending evaluations.
 1. Right now, we have a dedicated `log/` directory. Along the similar lines, can we have a dedicated `data/` directory? Such a directory can have the following sub-directories.
