@@ -246,6 +246,7 @@ Comparison of config formats - [review](https://www.zionandzion.com/json-vs-xml-
 [isomorphic-git](https://github.com/isomorphic-git/isomorphic-git) - pure JS implementation of git for node and browsers     
 [js-git](https://github.com/creationix/js-git) and [js-github](https://github.com/creationix/js-github)    
 [assemble](https://github.com/assemble/assemble) - a [waf](https://waf.io/)-like build tool for web projects    
+[micromatch](https://github.com/micromatch/micromatch) - regular expressions (regex) matching library for JS    
 
 
  
