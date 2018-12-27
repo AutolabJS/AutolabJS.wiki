@@ -245,7 +245,10 @@ Comparison of config formats - [review](https://www.zionandzion.com/json-vs-xml-
 (lesson: use YAML for AutolabJS Config and let the custom ConfigParser read YAML and generate JSON config for all the AutolabJS components)
 [isomorphic-git](https://github.com/isomorphic-git/isomorphic-git) - pure JS implementation of git for node and browsers     
 [js-git](https://github.com/creationix/js-git) and [js-github](https://github.com/creationix/js-github)    
+[assemble](https://github.com/assemble/assemble) - a [waf](https://waf.io/)-like build tool for web projects    
 
+
+ 
 ## Secure VMs ##
 https://susestudio.com/    
 https://www.turnkeylinux.org/nodejs    
