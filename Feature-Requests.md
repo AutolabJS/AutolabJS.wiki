@@ -62,11 +62,17 @@ It might be better to put the glances installation in [dependencies.yml](https:/
 1. Ideal installation / update setup using vorpal.js.
    ```shell
    > pip install autolabjs-admin
-   >autolabjs-admin download <version>
-   >autolabjs-admin configure
-   >autolabjs-admin install-deps
-   >autolabjs-admin install
-   >autolabjs-admin install enodes
+   > autolabjs-admin download <version>
+   > autolabjs-admin configure
+   > autolabjs-admin install-deps
+   > autolabjs-admin install
+   > autolabjs-admin uninstall
+   > autolabjs-admin update
+   > autolabjs-admin install enodes
+   > autolabjs-admin restart -s <service_name>
+   > autolabjs-admin stats -s <service_name>
+   > autolabjs-admin logs -s <service_name>`      
+   > autolabjs-admin install --check   #deployment checks
    ```
 
 
