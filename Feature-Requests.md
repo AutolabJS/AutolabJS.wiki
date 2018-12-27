@@ -95,6 +95,7 @@ It might be better to put the glances installation in [dependencies.yml](https:/
 1. After every evaluation in an execution node, the *results/* directory need to be committed back to the student repository.
 1. Show server time in the top-menu with a clock ticking. Use moment.js (or) [luxon](https://github.com/moment/luxon) on the client side to fulfill this requirement.
 1. status check on execution nodes to avoid problems during reboot of load balancer. See issue [78](https://github.com/AutolabJS/AutolabJS/issues/78).
+1. Use the [Events](https://nodejs.org/api/events.html) module of Node.js project to decouple core-logic of an AutolabJS component from the communication module.    
 1. Create a generic submit() function for submitting a job to another component. Such a generic function can be reused in all the AutolabJS components. See issue [109](https://github.com/AutolabJS/AutolabJS/issues/109)
 1. Make the repository structure semantically close with language names from drop-down menu of submit page. We can provide folder name in the brackets language name in the drop down menu.    
 1. Provision for explicit specification of author solutions repository. See [issue #46](https://github.com/AutolabJS/AutolabJS/issues/46).
