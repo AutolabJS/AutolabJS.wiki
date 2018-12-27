@@ -25,7 +25,6 @@ The desirable features for the AutoLabJS software are listed below in the descen
         execution_nodes/
     ```
     Once we move out the keys, we can have the pure code directories that can be easily updated.
-1. Upgrade the travis setup to [Ubuntu Xenial 16.04](https://blog.travis-ci.com/2018-11-08-xenial-release).
 1. Change the install location of node modules. This is possible using `npm config`. For a tutorial, see [here](https://www.sitepoint.com/beginners-guide-node-package-manager/). If we can reuse node modules across containers, that saves us a lot of space and install time.
 1. Automated update script. Again, this would ideally be an Ansible package.
 1. Simplified, one step installation procedure along the lines of docker installation script (see issue [131](https://github.com/AutolabJS/AutolabJS/issues/131)). The installation and dynamic configuration of [Eclipse Che](https://www.eclipse.org/che/) and [CodaLab](https://github.com/codalab/codalab-competitions) are worth emulating.    
