@@ -23,6 +23,7 @@ The desirable features for the AutoLabJS software are listed below in the descen
         execution_nodes/
     ```
     Once we move out the keys, we can have the pure code directories that can be easily updated.
+1. Replace `autolabjs-restart.sh` with an Ansible script that can construct the complete container names.
 1. Change the install location of node modules. This is possible using `npm config`. For a tutorial, see [here](https://www.sitepoint.com/beginners-guide-node-package-manager/). If we can reuse node modules across containers, that saves us a lot of space and install time.
 1. Automated update script. Again, this would ideally be an Ansible package.
 1. Simplified, one step installation procedure along the lines of docker installation script (see issue [131](https://github.com/AutolabJS/AutolabJS/issues/131)). The installation and dynamic configuration of [Eclipse Che](https://www.eclipse.org/che/) and [CodaLab](https://github.com/codalab/codalab-competitions) are worth emulating.    
@@ -49,9 +50,13 @@ It might be better to put the glances installation in [dependencies.yml](https:/
     In case glances is not found useful, try [collectd](https://collectd.org/).
 1. Use [statsd](https://github.com/etsy/statsd) for metric collection. See for a [list of clients](https://github.com/etsy/statsd/wiki). Remember that [prometheus](https://github.com/prometheus/prometheus) and [its client](https://www.npmjs.com/package/prom-client) are way more popular and well maintained than statsd.
 1. Replace MySQL with either [mariadb](https://hub.docker.com/r/_/mariadb/) or [postgres](https://hub.docker.com/_/postgres/).
+1. Write an ansible playbook to create the a bundle for installing execution nodes on a different machine. The bundle must have the following.
+    * Take user input: new server hostname, config of execution nodes in a truncated inventory format
+    * Construct inventory from `single_machine` and user input
+    * Create a zip bundle to be copied to new server for installation. The installation steps should be same as the normal installation steps.
 1. Move environment variables of docker containers to either Dockerfile using ENV command or to docker-entrypoint.sh script. See documentation for [ENV](https://docs.docker.com/engine/reference/builder/#env) and [docker-entrypoint](https://docs.docker.com/engine/userguide/eng-image/dockerfile_best-practices/#entrypoint) approaches.
 1. An *orchestrator/agent* component in a computer that runs execution nodes. The orchestrator can create / start / stop / destroy the execution nodes on demand from load balancer. This orchestrator is to be implemented using either [docker-compose](https://github.com/docker/compose) or [ansible](https://github.com/ansible/ansible/)    
-1. A portable *orchestrator/agent* component put on a live Linux distribution with a ready to run status. The security requirements must still be satisfied. Checkout CoreOS containerized linux for this purpose.    
+1. A portable *orchestrator/agent* component put on a live Linux distribution with a ready to run status. The security requirements must still be satisfied. Checkout CoreOS containerized linux for this purpose.      
 1. Provision for environment variables where ever needed. No hard coding of filenames. Even magic constants, if any, will become environment variables.
 1. One click option to put the software in maintenance mode and bring the software back to active mode. The modes to be supported are: active, maintenance, shutdown.
 1. Add valid SSL certificates from [letsencrypt](https://letsencrypt.org/).    
