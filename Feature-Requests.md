@@ -31,7 +31,7 @@ The desirable features for the AutoLabJS software are listed below in the descen
    If we want a simpler graphical setup than AWX, then [ara](https://github.com/openstack/ara) is an option. Do remember to read the security pitfalls of AWX on [hackernews](https://news.ycombinator.com/item?id=15450594).
 1. A script to check for installation problems. This verification script would be run immediately after installation, addition of new execution nodes or with reconfiguration of any of the AutolabJS components. This would ideally be an [Ansible Tower](https://www.ansible.com/tower)-based package.
 1. graceful failure and restart of development installation script (see issue [132](https://github.com/AutolabJS/AutolabJS/issues/132)).    
-1. Use [consul](https://www.consul.io/) for service discovery and configuration distribution. We can use Ansible's [consul](https://docs.ansible.com/ansible/latest/modules/consul_module.html) module to inject the configuration of AutolabJS into consul during installation. Carefully think about the starting point of configuration: it can either be inventory file or consul static config. Ansible community itself discourages putting config in inventory file, so it may be better to start with static (or generated) config of consul and pull it on demand during installation with Ansible.
+1. Use [consul](https://www.consul.io/) for service discovery and configuration distribution. We can use Ansible's [consul](https://docs.ansible.com/ansible/latest/modules/consul_module.html) module to inject the configuration of AutolabJS into consul during installation. Carefully think about the starting point of configuration: it can either be inventory file or consul static config. Ansible community itself discourages putting config in inventory file, so it may be better to start with static (or generated) config of consul and pull it on demand during installation with Ansible. See the consul [plugin](https://github.com/ansible/ansible/blob/devel/contrib/inventory/consul_io.py) and [inventory](https://github.com/ansible/ansible/blob/devel/contrib/inventory/consul_io.ini).
 1. Create a regular MySQL user with rights over the AutolabJS database. Using `root` database user is a HUGE HUGE security hole. 
 1. We are forced to use sequential execution of Ansible playbook because of access to RootCA serial file. We need to restore the property of concurrent Ansible installation.
 1. We can use Alpine Linux to reduce the container image sizes. See [alpine-node](https://hub.docker.com/r/mhart/alpine-node/), [alpine-java](https://hub.docker.com/r/anapsix/alpine-java/) and [alpine-mysql]().    
@@ -56,7 +56,7 @@ It might be better to put the glances installation in [dependencies.yml](https:/
 1. One click option to put the software in maintenance mode and bring the software back to active mode. The modes to be supported are: active, maintenance, shutdown.
 1. Add valid SSL certificates from [letsencrypt](https://letsencrypt.org/).    
 1. Write configparsers. One configparser is to take in a complete config in yml file and generate separate json configs for all the AutolabJS installation and run-time; use [nconf](https://github.com/indexzero/nconf) package for global config parser. Another configparser is to read json configs and help run the AutolabJS components; Use [rc](https://github.com/dominictarr/rc) for the second config parser.
-1. Ideal installation / update setup using vorpal.js.
+1. Ideal installation / update setup using vorpal.js or purely in python.
    ```shell
    > pip install autolabjs-admin
    > autolabjs-admin download <version>
@@ -71,6 +71,7 @@ It might be better to put the glances installation in [dependencies.yml](https:/
    > autolabjs-admin logs -s <service_name>`      
    > autolabjs-admin install --check   #deployment checks
    ```
+1. Test Ansible roles using [Ansible molecule](https://github.com/ansible/molecule)
 
 
 ## Other Improvements ##
