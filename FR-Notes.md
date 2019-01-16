@@ -2,6 +2,7 @@
 ### Index of notes on feature requests ###
 
 * [AutolabJS Administration](https://github.com/AutolabJS/AutolabJS/wiki/FR-AutolabJS-administration)
+* [Benchmark](https://github.com/AutolabJS/AutolabJS/wiki/FR-Benchmark)
 * [Configuration](https://github.com/AutolabJS/AutolabJS/wiki/FR-Configuration)
 * [Enrollment](https://github.com/AutolabJS/AutolabJS/wiki/FR-Enrollment)
 * [Hot Updates](https://github.com/AutolabJS/AutolabJS/wiki/FR-Hot-Updates)
