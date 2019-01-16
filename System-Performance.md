@@ -32,3 +32,9 @@ The desirable performance plots are given below.
     1. For one sample DSA lab, create one sample student submission and measure the evaluation time in seconds. Let us call this time, (T).
     1. Every 'T' seconds, submit 'k' evaluation requests to autolab setup where 'k' is equal to the number of execution nodes. Repeat the procedure for 100 iterations.
     1. Measure the following metrics: job queue length, number of failed evaluations, percentage quantiles of evaluation time.
+
+
+We can use AutolabCLI to run single and multiple evaluations and see the execution performance of the system. The tools that might help do this step are:
+
+* [bench](https://github.com/Gabriel439/bench)
+* [hyperfine](https://github.com/sharkdp/hyperfine)
