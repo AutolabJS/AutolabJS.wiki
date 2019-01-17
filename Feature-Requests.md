@@ -2,6 +2,8 @@ The desirable features for the AutoLabJS software are listed below in the descen
 
 ## Installation ##
 1. Fix the problems in the deployment tests. See the [issue #317](https://github.com/AutolabJS/AutolabJS/issues/317).
+1. Fix the error in Vagrantfile. See the [issue #327](https://github.com/AutolabJS/AutolabJS/issues/327).
+1. Correct the conventions in SSL config. See the [issue #326](https://github.com/AutolabJS/AutolabJS/issues/326).
 1. Where ever possible, configure hosts using `ansible_hostname` Ansible variable. Also use the same technique to avoid replacing the gitlab alias of Gitlab with that of IP address.
 1. Ansible playbook to check the port availability at the beginning of the installation setup. 
 1. Use [nodemon](https://github.com/remy/nodemon) to help restart the AutolabJS components upon reconfiguration. The suggested command is: `nodemon --watch <config_dir> --watch <code_dir> main_server.js`. This only requires changing the last command in docker-entrypoint.sh scripts.    
@@ -25,7 +27,7 @@ The desirable features for the AutoLabJS software are listed below in the descen
 1. Change the install location of node modules. This is possible using `npm config`. For a tutorial, see [here](https://www.sitepoint.com/beginners-guide-node-package-manager/). If we can reuse node modules across containers, that saves us a lot of space and install time.
 1. Automated update script. Again, this would ideally be an Ansible package.
 1. Simplified, one step installation procedure along the lines of docker installation script (see issue [131](https://github.com/AutolabJS/AutolabJS/issues/131)). The installation and dynamic configuration of [Eclipse Che](https://www.eclipse.org/che/) and [CodaLab](https://github.com/codalab/codalab-competitions) are worth emulating.    
-1. Create vagrant box and post it on hashicorp for easy demos and for use in the development of autolabcli.
+1. Create vagrant box and post it on hashicorp for easy demos and for use in the development of autolabcli. See [this tutorial](https://www.nickhammond.com/packaging-your-vagrant-box/).
 1. Write configparsers using Ansible's Jinja2 templates. Ansible [AWX](https://github.com/ansible/awx) project can be used to receive user configuration inputs and then deploy AutolabJS. If we want to program even the user input collection, we can use either [Tower CLI](https://github.com/ansible/tower-cli) or [Ansible Runner](https://github.com/ansible/ansible-runner). Ansible AWX is a mix of Node.js server with Python libraries for instrumenting the Ansible backend. Even if we write a solution from scratch, it would be a poorly maintained version of the same architecture and tech stack. Where ever you can, remember to reuse the roles from [Ansible Galaxy](https://github.com/ansible/galaxy). See [doc links](https://www.reddit.com/r/ansible/comments/8v76ns/ansible_awx_training_course_videos/) for AWX.    
    If we want a simpler graphical setup than AWX, then [ara](https://github.com/openstack/ara) is an option. Do remember to read the security pitfalls of AWX on [hackernews](https://news.ycombinator.com/item?id=15450594).
 1. A script to check for installation problems. This verification script would be run immediately after installation, addition of new execution nodes or with reconfiguration of any of the AutolabJS components. This would ideally be an [Ansible Tower](https://www.ansible.com/tower)-based package.
