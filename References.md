@@ -46,6 +46,7 @@ https://github.com/siemens/jailhouse
 https://github.com/ajaxorg/ace    
 https://kubernetes.io    
 https://dcos.io/    
+https://ordina-jworks.github.io/docker/2018/09/24/docker-networking-with-weave.html    
 [typeahead](https://github.com/twitter/typeahead.js) - useful text box suggestions during install setup    
 http://techgenix.com/kubernetes-alternatives/    
 https://github.com/hashicorp/nomad    
