@@ -80,6 +80,7 @@ https://github.com/turnkeylinux-apps
 [libsodium](https://github.com/jedisct1/libsodium), [sodium announcement](https://blog.opendns.com/2013/03/06/announcing-sodium-a-new-cryptographic-library/)    
 gitlab - [install tutorial](https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-gitlab-on-ubuntu-16-04), [security](https://about.gitlab.com/2016/04/11/tutorial-securing-your-gitlab-pages-with-tls-and-letsencrypt/)    
 docker - [survey](https://www.datadoghq.com/docker-adoption/)    
+http://www.rancher.io/rancher-os/    
 [travis-ci](https://github.com/travis-ci/travis-ci) has open-source components that are useful to our project. Especially, look at [worker](https://github.com/travis-ci/worker) and [travis-build](https://github.com/travis-ci/travis-build)    
 [Kong](https://github.com/Mashape/kong/) - NGNIX API Gateway with built-in authentication, [review](https://stackshare.io/mashape/how-mashape-manages-over-15000-apis-and-microservices), [website](https://getkong.org/)            
 [Traefik](https://traefik.io/) - reverse proxy and load balancer for microservices and docker containers    
