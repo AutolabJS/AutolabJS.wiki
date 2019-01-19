@@ -82,6 +82,7 @@ gitlab - [install tutorial](https://www.digitalocean.com/community/tutorials/how
 docker - [survey](https://www.datadoghq.com/docker-adoption/)    
 http://www.rancher.io/rancher-os/    
 [travis-ci](https://github.com/travis-ci/travis-ci) has open-source components that are useful to our project. Especially, look at [worker](https://github.com/travis-ci/worker) and [travis-build](https://github.com/travis-ci/travis-build)    
+[linkerd](https://linkerd.io/1/overview/) - another gateway to microservices    
 [Kong](https://github.com/Mashape/kong/) - NGNIX API Gateway with built-in authentication, [review](https://stackshare.io/mashape/how-mashape-manages-over-15000-apis-and-microservices), [website](https://getkong.org/)            
 [Traefik](https://traefik.io/) - reverse proxy and load balancer for microservices and docker containers    
 [Zuul](https://github.com/Netflix/zuul) - Load balancer and dynamic router from Netflix    
