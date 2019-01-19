@@ -28,7 +28,7 @@ MIT tools:
 signal - an open source secure communication library and application [github](https://github.com/signalapp), [signal-protocol-js](https://github.com/signalapp/libsignal-protocol-javascript), [docs](https://signal.org/docs/)    
 [dat](http://datproject.org/) - distributed, secure P2P file system [node.js module](https://github.com/datproject/dat-node), [website](https://datproject.org/), [dat library and cli](https://github.com/datproject/dat)           
 [IPFS](https://github.com/ipfs) - P2P secure hypermedia, file distribution system and name lookup system. A peer-to-peer hypermedia protocol to make the web faster, safer, and more open.    
-git servers - [gitolite](https://github.com/sitaramc/gitolite), [gitolite + ldap authentication](https://spredzy.wordpress.com/2013/01/05/gitolite-openldap/), [NodeJS-Git-Server](https://github.com/stackdot/NodeJS-Git-Server)    
+git servers - [gitolite](https://github.com/sitaramc/gitolite), [gitolite + ldap authentication](https://spredzy.wordpress.com/2013/01/05/gitolite-openldap/), [gitolite config via git repo](https://www.calculate-linux.org/main/en/gitolite), [NodeJS-Git-Server](https://github.com/stackdot/NodeJS-Git-Server)    
 [ionic framework](http://ionicframework.com/) - build native apps using web technologies    
 [gittorrent](https://github.com/cjb/GitTorrent) - A decentralization of GitHub using BitTorrent and Bitcoin    
 [carlo](https://github.com/GoogleChromeLabs/carlo) - Web view for Node applications via Google Chrome    
