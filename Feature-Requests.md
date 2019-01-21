@@ -96,7 +96,7 @@ It might be better to put the glances installation in [dependencies.yml](https:/
     **expired**: the lab is finished and will no longer record the results of evaluations to scoreboard; the software still permits evaluations of students (status = 0, penalty = 0)      
     The evaluation is to be submitted only if the lab belongs to current, late or expired. Conversely, the evaluation should not be permitted for scheduled labs.
 1. After every evaluation in an execution node, the *results/* directory need to be committed back to the student repository.
-1. Show server time in the top-menu with a clock ticking. Use moment.js (or) [luxon](https://github.com/moment/luxon) on the client side to fulfill this requirement.
+1. Show server time in the top-menu with a clock ticking. Use moment.js (or) [luxon](https://github.com/moment/luxon) on the client side to fulfill this requirement. Another possibility is [dayjs](https://github.com/iamkun/dayjs)
 1. status check on execution nodes to avoid problems during reboot of load balancer. See issue [78](https://github.com/AutolabJS/AutolabJS/issues/78).
 1. Use the [Events](https://nodejs.org/api/events.html) module of Node.js project to decouple core-logic of an AutolabJS component from the communication module.    
 1. Create a generic submit() function for submitting a job to another component. Such a generic function can be reused in all the AutolabJS components. See issue [109](https://github.com/AutolabJS/AutolabJS/issues/109)
