@@ -23,6 +23,17 @@
 | Load Sensitivity | Evaluation Completion Time under Load | 0 | NEGATIVE |
 | Scalability | Increased Concurrent Evaluations for Increasing Execution Nodes | Uses all available execution nodes | Uses all available execution nodes |
 
+Order of metrics to improve:
+
+1. **Scalability**
+   * Improve deployment procedures for executionnodes component
+1. **Load Sensitivity**
+   * Maintain fair evaluation completion time under load by using congestion avoidance
+1. Response Time
+   * Concurrent evaluation of test cases
+1. **Responsiveness**
+   * Asynchronous evaluation requests at clients, perhaps in the background
+ 
 
 ### References
 1. Introduction, Pattern Oriented Enterprise Architecture, Martin Fowler.
