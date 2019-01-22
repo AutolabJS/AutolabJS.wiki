@@ -1,3 +1,21 @@
+# System Performance
+(Ref: Introduction, Pattern Oriented Enterprise Architecture, Martin Fowler)
+
+## Metrics
+* Response time is the amount of time it takes for the system to process a request from the outside.
+* Responsiveness is about how quickly the system acknowledges a request as opposed to processing it. 
+* Latency is the minimum time required to get any form of response, even if the work to be done is nonexistent. 
+* Throughput is how much stuff you can do in a given amount of time.
+* Load is a statement of how much stress a system is under, which might be measured in how many users are currently connected to it. 
+* Load sensitivity is an expression of how the response time varies with the load.
+* The capacity of a system is an indication of maximum effective throughput or load. 
+* Scalability is a measure of how adding resources (usually hardware) affects performance. 
+
+
+
+---
+
+# Plots for Distribution
 The desirable performance plots are given below.
 
 1. System throughput for the following cases.
