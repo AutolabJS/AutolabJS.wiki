@@ -87,7 +87,8 @@ It might be better to put the glances installation in [dependencies.yml](https:/
 
    For now, a simple hack would be to provide a stock response from load balancer when the queue size reaches a maximum configured limit. The response can be a template answer which can be generated.
 1. The status result from load balancer sometimes takes too long to gather. It may be better to run this periodically in the load balancer and store the result in a node-cache / local variable. When ever status request comes, we can serve the result from this cached value.
-1. Timeout (3 minutes) pending evaluations in all the autolab components; timeouts avoid deadlocks. Autolabcli already has the timeout incorporated in it.
+1. Timeout (3 minutes) pending evaluations in all the autolab components; timeouts avoid deadlocks. Autolabcli already has the timeout incorporated in it. The timeout at different components should be as follows: client (3 minutes), main server (2 minutes), load balancer (90 seconds) and execution nodes (60 seconds). It is better to make all the timeouts configurable.
+1. Use [netmask](https://www.npmjs.com/package/netmask) to introduce the notion of seating arrangement and network access control to AutolabJS server.
 1. User cancels an evaluation request. See [issue #125](https://github.com/AutolabJS/AutolabJS/issues/125)
 1. The code for checking the lab status (on main server) should consider four different states of a lab:     
     **scheduled**: the lab is yet to start; hence, does not accept evaluations (status = 0, penalty = 0)    
