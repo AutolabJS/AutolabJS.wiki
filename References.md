@@ -195,7 +195,7 @@ Node.js [crypto](https://nodejs.org/api/crypto.html) module
 [Comparison of documentation tools](http://www.fusioncharts.com/blog/2013/12/jsdoc-vs-yuidoc-vs-doxx-vs-docco-choosing-a-javascript-documentation-generator/)    
 [validator.js](https://github.com/chriso/validator.js) - input validation library    
 [ow](https://github.com/sindresorhus/ow) - function arguement validator    
-[Async](http://caolan.github.io/async/)    
+[Async](http://caolan.github.io/async/), [review](https://www.airpair.com/javascript/async-javascript-libraries)    
 HTTP clients - [request](https://github.com/request/request), [request-promise](https://github.com/request/request-promise), [superagent](https://www.npmjs.com/package/superagent)    
 [Delivery](https://www.npmjs.com/package/delivery) for file transfer to and from clients    
 [yargs - option parser](http://yargs.js.org/)    
