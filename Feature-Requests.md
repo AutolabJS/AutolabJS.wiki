@@ -88,7 +88,6 @@ It might be better to put the glances installation in [dependencies.yml](https:/
    For now, a simple hack would be to provide a stock response from load balancer when the queue size reaches a maximum configured limit. The response can be a template answer which can be generated.
 1. The status result from load balancer sometimes takes too long to gather. It may be better to run this periodically in the load balancer and store the result in a node-cache / local variable. When ever status request comes, we can serve the result from this cached value.
 1. Timeout (3 minutes) pending evaluations in all the autolab components; timeouts avoid deadlocks. Autolabcli already has the timeout incorporated in it. The timeout at different components should be as follows: client (3 minutes), main server (2 minutes), load balancer (90 seconds) and execution nodes (60 seconds). It is better to make all the timeouts configurable.
-1. Use [netmask](https://www.npmjs.com/package/netmask) to introduce the notion of seating arrangement and network access control to AutolabJS server.
 1. User cancels an evaluation request. See [issue #125](https://github.com/AutolabJS/AutolabJS/issues/125)
 1. The code for checking the lab status (on main server) should consider four different states of a lab:     
     **scheduled**: the lab is yet to start; hence, does not accept evaluations (status = 0, penalty = 0)    
@@ -131,6 +130,7 @@ It might be better to put the glances installation in [dependencies.yml](https:/
 1. Run travis-ci on localhost so that the unit and functional tests can be run locally. See [issue #251](https://github.com/AutolabJS/AutolabJS/issues/251).
 1. Change the encryption library to libsodium (NaCl). All communication between web application / load balancer / execution nodes must be using symmetric session key.
 1. Subnet access control restriction for each lab. Access logs at one place for both web application / client front end and gitlab. Have a separate module to detect and mitigate DoS attacks. This module acts as a application firewall for the AutoLabJS web application. Any DoS protection module must review the best practices of application firewalls. One of the requirements here would be to translate high-level administrator directives to low-level packet-level firewall filter rules. This is possible using API gateway module such as Kong. Before using Kong API gatway, contemplate its advantages over NGINX use case.        
+   We can also use [netmask](https://www.npmjs.com/package/netmask) npm package to provide the network access control. Use [netmask](https://www.npmjs.com/package/netmask) to introduce the notion of seating arrangement and network access control to AutolabJS server.    
 1. Subject submission to plagiarism check using [jplag](https://github.com/jplag/jplag). JPlag works for C, C++, C#, Java and Scheme languages.    
 1. Security audit of the application.
 1. Provide support for different testing strategies using testing libraries like JUnit, Mockito and Cucumber.    
